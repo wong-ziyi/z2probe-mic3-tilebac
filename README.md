@@ -7,12 +7,12 @@
 Machine Learning for Microscopy Hackathon 3 (MLM3) · Challenge 1.19 (TileBac) · Team Z² Probe · Okayama University, Japan
 
 [![CI](https://img.shields.io/github/actions/workflow/status/wong-ziyi/z2probe-mic3-tilebac/ci.yml?branch=main&label=CI)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/static/v1?label=release&message=v1.1.1&color=0969da)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/tag/v1.1.1)
+[![Release](https://img.shields.io/static/v1?label=release&message=v1.1.1&color=0969da)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/tag/v1.1.2)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2da44e)](LICENSE)
 [![Interactive Explorer](https://img.shields.io/badge/Interactive%20Explorer-Online-8250df)](https://www.wong-ziyi.com/z2probe-mic3-tilebac/)
 [![HF Weights](https://img.shields.io/badge/Weights-Hugging%20Face%2063.17%20MiB-f59e0b)](https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights)
 
-**[Two-Page Paper (PDF)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.1/Z2Probe_Challenge_1_19_Report.pdf)** · **[Two-Minute Video (1080p MP4)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.1/Z2Probe_Challenge_1_19_Video_1080p.mp4)** · **[Interactive Reviewer Explorer](https://www.wong-ziyi.com/z2probe-mic3-tilebac/)** · **[External Weights (HF Hub)](https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights)** · **[Run on Your Own Tile](#quick-start--run-on-your-own-tilebac-tile)**
+**[Two-Page Paper (PDF)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.2/Z2Probe_Challenge_1_19_Report.pdf)** · **[Two-Minute Video (1080p MP4)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.2/Z2Probe_Challenge_1_19_Video_1080p.mp4)** · **[Interactive Reviewer Explorer](https://www.wong-ziyi.com/z2probe-mic3-tilebac/)** · **[External Weights (HF Hub)](https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights)** · **[Run on Your Own Tile](#quick-start--run-on-your-own-tilebac-tile)**
 
 </div>
 
@@ -92,7 +92,7 @@ python scripts/tb_1_19_infer.py \
 | 2 | Break count, missing length & continuity | **Withheld (`null`, reason-coded)** | Explicitly reported as `null` rather than zero because single-view `D_m(408 nm)` (`1.76 IM / 1.89 OM`) and overlap registration (`4.16 px` dev / `8.29 px` review) remain below feasibility; localization coverage (`80.6%`) is never substituted for biological continuity. |
 | 3 | Polar/lateral & IM–OM break co-localization | **Measured dev null + co-localization N/A** | Development polar-vs-lateral contrast was null (`Δd_peri = 0.02 ± 0.79 nm`, `10` maps); biological IM–OM break co-localization is `null` (`NA_NO_QUALIFIED_DETECTOR`). |
 | 4 | Separation, curvature & heterogeneity | **Demonstrated (apparent CTF fringes)** | Review autonomous apparent `d_peri = 29.60 nm/segment` (IQR `25.81–34.33`; `29.63 nm/run`, `H_d = 0.311`, `124/294 = 42.2%` tiles abstaining; classical cell-level `30.15 nm` with ~`6.0 nm` apparent fringe widths) + multi-scale `|κ|` at `102/204/408 nm`. |
-| 5 | Cryo-EM overlay visualization | **Demonstrated + single-tile CLI export** | Real native cryo-EM overlays in Fig. 1b, online Interactive Reviewer Explorer (`4.98 MiB`), and live `overlay.png` export on any user tile via `scripts/tb_1_19_infer.py`. |
+| 5 | Cryo-EM overlay visualization | **Demonstrated + single-tile CLI export** | Real native cryo-EM overlays in Fig. 1b, online Interactive Cryo-EM Predictions Gallery & Popup Inspector (`43` specimens, `6.05 MiB`), and live `overlay.png` export on any user tile via `scripts/tb_1_19_infer.py`. |
 | 6 | Measurement accuracy & reliability | **Demonstrated** | Dual primary + strict `BF1@5px` (`10.64 nm` tolerance), precision/recall shift, naive detector failure audit (`91.7%` intact alerts; `10.6%` calibrated `S(408)`), overlap registration controls, and dev repeatability bounds (`H_d r = 0.17`, `κ r = 0.24`). |
 | 7 | Optional active learning workflow | **Demonstrated (42 runs)** | Structure-aware acquisition on unlabeled images followed by supervised retraining across `6` paired units (`1,200` updates): no consistent BF1 gain over uniform (`3/6` positive, mean `Δ = -0.0030`); exploratory `2.6×` tighter `K = 40` spacing SD (`0.74 vs 1.95 nm`). |
 

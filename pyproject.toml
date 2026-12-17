@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "z2probe-mic3-tilebac"
-version = "1.1.0"
+version = "1.1.2"
 description = "Annotation-free two-stage envelope geometry for bacterial cryo-EM montages (v1.1.0, five external float32 checkpoints) next to the gate-controlled classical v0.1.0 pipeline, with SearchMap-level splits, simple baselines and a CPU-only fail-closed replay of both releases."
 readme = "README.md"
 requires-python = ">=3.10"

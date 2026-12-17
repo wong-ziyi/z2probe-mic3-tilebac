@@ -51,18 +51,27 @@ python scripts/fetch_v11_weights.py \
   --base-url https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights/resolve/88e02f26b2e3d12f21121a7836d0efe1991338fb \
   --out runs/1_19_v11/checkpoints/v11_ensemble
 
-# Run autonomous inference on a native 4096x4096 TileBac micrograph (add --device cuda if GPU available):
+# Run autonomous inference on a native 4096x4096 TileBac micrograph (use DEVICE=cuda if GPU is available):
 make infer IMAGE=/path/to/native_tile.mrc OUT=runs/my_tile DEVICE=cpu
-# Or invoke directly with optional post-prediction reference masks:
+
+# Or invoke the CLI directly (without reference masks):
+python scripts/tb_1_19_infer.py \
+  --image /path/to/native_tile.mrc \
+  --weights runs/1_19_v11/checkpoints/v11_ensemble \
+  --device cpu \
+  --out runs/my_tile
+
+# Optional: add post-prediction accuracy scoring against reference masks:
 python scripts/tb_1_19_infer.py \
   --image /path/to/native_tile.mrc \
   --weights runs/1_19_v11/checkpoints/v11_ensemble \
   --device cpu \
   --out runs/my_tile \
-  [--om-mask /path/to/om_mask.png --im-mask /path/to/im_mask.png]
+  --om-mask /path/to/om_mask.png \
+  --im-mask /path/to/im_mask.png
 ```
 
-*(Backup weight mirror: replace `--base-url` with `https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.1`. Verified live on native `4096×4096` `Tile_30522420_31.mrc` in `6.8 s` on RTX 3090.)*
+*(Backup weight mirror: replace `--base-url` with `https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.2`. Verified live on native `4096×4096` `Tile_30522420_31.mrc` in `6.8 s` on RTX 3090.)*
 
 **Outputs written to `runs/my_tile/`:**
 - `overlay.png` — Colorblind-safe Okabe-Ito cryo-EM overlay (OM colored by local apparent `d_peri`, IM cyan, `200 nm` scale bar, break-status banner).
@@ -77,7 +86,7 @@ python scripts/tb_1_19_infer.py \
 
 ## Challenge 1.19 Seven-Output Coverage & Status
 
-| # | Official Expected Output | Status in `v1.1.1` | Demonstrated Result / Honest Scope |
+| # | Official Expected Output | Status in `v1.1.2` | Demonstrated Result / Honest Scope |
 |---|---|---|---|
 | 1 | Discontinuity detection & localization | **Feasibility ceiling + artefact localization** | Extended zero-prior OM/IM localization (`6/6` review maps won, `0.7623` primary / `0.6287` strict `BF1@5px`) + 5-category taxonomy (`A1` border, `A2` drift, `A5` noise-limited populated; `A3` single-view & `A4` replicated break candidates inactive because median `D_m(408 nm) < 2.58`). |
 | 2 | Break count, missing length & continuity | **Withheld (`null`, reason-coded)** | Explicitly reported as `null` rather than zero because single-view `D_m(408 nm)` (`1.76 IM / 1.89 OM`) and overlap registration (`4.16 px` dev / `8.29 px` review) remain below feasibility; localization coverage (`80.6%`) is never substituted for biological continuity. |

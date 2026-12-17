@@ -260,6 +260,18 @@ def predict_ensemble_4x(models: dict[int, Any], raw_tile: np.ndarray, device: st
     return {key: (total[key] / np.float32(len(FOLDS))).astype(np.float32) for key in PROB_KEYS}
 
 
+def partition_artefact_rows(near_border: np.ndarray, valid: np.ndarray) -> tuple[int, int, int]:
+    """Mutually exclusive per-row geometry partition: A1 (border) -> A2 (non-border invalid) -> A5 (non-border valid)."""
+    nb = np.asarray(near_border, dtype=bool).reshape(-1)
+    vl = np.asarray(valid, dtype=bool).reshape(-1)
+    if nb.shape != vl.shape:
+        raise ValueError(f"Mismatched mask shapes: near_border={nb.shape}, valid={vl.shape}")
+    a1 = int(nb.sum())
+    a2 = int(((~nb) & (~vl)).sum())
+    a5 = int(((~nb) & vl).sum())
+    return a1, a2, a5
+
+
 # ------------------------------------------------------------------ morphometry, ceiling, atlas & AL
 def analyze_snaps(tile_norm: np.ndarray, snaps: list[dict[str, Any]], pixel_nm: float) -> dict[str, Any]:
     """Compute morphometry (EO4), spatial polar/lateral summary (EO3), D_m(L) ceiling (EO1/EO2), and A1-A5 shares."""
@@ -275,11 +287,15 @@ def analyze_snaps(tile_norm: np.ndarray, snaps: list[dict[str, Any]], pixel_nm: 
     all_fw_om: list[float] = []
     all_fw_im: list[float] = []
     dm_vals: dict[str, dict[int, list[float]]] = {"OM": {204: [], 306: [], 408: []}, "IM": {204: [], 306: [], 408: []}}
+    dm_errors: list[str] = []
     polar_dperi: list[float] = []
     lateral_dperi: list[float] = []
     n_total_rows = 0
     n_valid_rows = 0
-    n_border_rows = 0
+    a1_rows = 0
+    a2_rows = 0
+    a5_rows = 0
+    n_abstained_runs = 0
     n_order_err = 0
     overlay_segments: list[tuple[np.ndarray, np.ndarray, np.ndarray]] = []
 
@@ -292,9 +308,13 @@ def analyze_snaps(tile_norm: np.ndarray, snaps: list[dict[str, Any]], pixel_nm: 
         n_total_rows += n
 
         near_border = (om[:, 0] < 32.0) | (om[:, 0] > nx - 33.0) | (om[:, 1] < 32.0) | (om[:, 1] > ny - 33.0)
-        n_border_rows += int(near_border.sum())
 
         if n < floor:
+            r_a1, r_a2, r_a5 = partition_artefact_rows(near_border, np.zeros(n, dtype=bool))
+            a1_rows += r_a1
+            a2_rows += r_a2
+            a5_rows += r_a5
+            n_abstained_runs += 1
             run_records.append({"run_id": j, "n_rows": n, "closed": closed, "status": "ABSTAINED_SHORT_RUN"})
             continue
 
@@ -302,6 +322,7 @@ def analyze_snaps(tile_norm: np.ndarray, snaps: list[dict[str, Any]], pixel_nm: 
         normal = G.outward_normals(xy, closed)
         if float(np.mean(((om - im) * normal).sum(axis=1))) < 0:
             xy, om, im, sep = xy[::-1].copy(), om[::-1], im[::-1], sep[::-1]
+            near_border = near_border[::-1]
             normal = G.outward_normals(xy, closed)
         offset = ndimage.gaussian_filter1d(
             ((im - xy) * normal).sum(axis=1),
@@ -314,11 +335,22 @@ def analyze_snaps(tile_norm: np.ndarray, snaps: list[dict[str, Any]], pixel_nm: 
             stack = G.lwo_crop_stack(tile_norm, xy, normal, offset, extra_margin=MORPH_EXTRA_MARGIN)
             meas = M.measure_envelope(stack.om, stack.im, xy, normal, offset, MORPH_CONFIG, closed=closed, pixel_nm=pixel_nm)
         except (ValueError, FloatingPointError):
+            r_a1, r_a2, r_a5 = partition_artefact_rows(near_border, np.zeros(n, dtype=bool))
+            a1_rows += r_a1
+            a2_rows += r_a2
+            a5_rows += r_a5
+            n_abstained_runs += 1
             run_records.append({"run_id": j, "n_rows": n, "closed": closed, "status": "ABSTAINED_MEASURE_FAILED"})
             continue
 
         valid = np.asarray(meas["valid"], bool)
         n_valid_rows += int(valid.sum())
+        r_a1, r_a2, r_a5 = partition_artefact_rows(near_border, valid)
+        a1_rows += r_a1
+        a2_rows += r_a2
+        a5_rows += r_a5
+        if not valid.any():
+            n_abstained_runs += 1
         if meas.get("ordering_error_fraction") and math.isfinite(float(meas["ordering_error_fraction"])):
             n_order_err += int(round(float(meas["ordering_error_fraction"]) * max(1, int(valid.sum()))))
 
@@ -329,11 +361,13 @@ def analyze_snaps(tile_norm: np.ndarray, snaps: list[dict[str, Any]], pixel_nm: 
             all_dperi.append(float(meas["d_peri_median_nm"]))
         if meas.get("H_d") is not None and math.isfinite(float(meas["H_d"])):
             all_hd.append(float(meas["H_d"]))
-        for k_fw, bucket in (("om_fringe_width_nm", all_fw_om), ("im_fringe_width_nm", all_fw_im)):
-            if k_fw in meas:
-                v_fw = _finite_stat(meas[k_fw], np.median)
-                if v_fw is not None:
-                    bucket.append(v_fw)
+        fw_dict = meas.get("fringe_width_nm")
+        if isinstance(fw_dict, dict):
+            for mem_key, bucket in (("OM", all_fw_om), ("IM", all_fw_im)):
+                if mem_key in fw_dict:
+                    v_fw = _finite_stat(fw_dict[mem_key], np.median)
+                    if v_fw is not None:
+                        bucket.append(v_fw)
 
         kappa: dict[int, np.ndarray] = {}
         for nm in MORPH_KAPPA_NM:
@@ -348,9 +382,10 @@ def analyze_snaps(tile_norm: np.ndarray, snaps: list[dict[str, Any]], pixel_nm: 
 
         # Polar vs lateral when run is a complete closed envelope (EO3)
         pf = M.polar_frame(xy, complete=closed)
-        if pf.get("defined") and pf.get("polar") is not None and pf.get("lateral") is not None:
-            p_mask = np.asarray(pf["polar"], bool) & valid
-            l_mask = np.asarray(pf["lateral"], bool) & valid
+        if pf.get("complete") and pf.get("region") is not None:
+            reg = np.asarray(pf["region"], dtype=object)
+            p_mask = (reg == "polar") & valid
+            l_mask = (reg == "lateral") & valid
             if p_mask.sum() >= 12 and l_mask.sum() >= 12:
                 pv = _finite_stat(d_peri_arr[p_mask], np.median)
                 lv = _finite_stat(d_peri_arr[l_mask], np.median)
@@ -372,8 +407,8 @@ def analyze_snaps(tile_norm: np.ndarray, snaps: list[dict[str, Any]], pixel_nm: 
                             val = entry
                         if val is not None and math.isfinite(float(val)):
                             dm_vals[mem][nm_key].append(float(val))
-                except Exception:
-                    pass
+                except Exception as exc:
+                    dm_errors.append(f"run_{j}_{mem}:{type(exc).__name__}")
 
         starts = [s for s in range(0, n, unit) if min(s + unit, n) - s >= floor]
         for seg_idx, start in enumerate(starts):
@@ -418,43 +453,51 @@ def analyze_snaps(tile_norm: np.ndarray, snaps: list[dict[str, Any]], pixel_nm: 
         and dm_408_om >= D_PRIME_CRITERION and dm_408_im >= D_PRIME_CRITERION
     )
 
-    # A1-A5 interval partition (matching taxonomy.py exact definitions: A3=single-view candidate, A4=replicated)
-    n_nonvalid = max(0, n_total_rows - n_valid_rows)
-    a1_rows = min(n_border_rows, n_total_rows)
-    a2_rows = max(0, n_nonvalid - a1_rows)
-    a5_rows = max(0, n_total_rows - a1_rows - a2_rows)
+    # Mutually exclusive per-row geometry partition (single-tile CLI diagnostic; distinct from cohort taxonomy.py).
+    # A3 and A4 remain inactive (null) until a qualified biological break detector is calibrated.
+    assert a1_rows + a2_rows + a5_rows == n_total_rows
     denom = max(1, n_total_rows)
     atlas = {
+        "scope": "single_tile_geometry_partition_not_cohort_taxonomy",
         "definitions": {
-            "A1": "Tiling, seam, or tile-border hazard",
-            "A2": "Contour drift or insufficient local fringe support",
-            "A3": "Unconfirmed single-view break candidate (inactive when D_m(408 nm) < 2.58)",
-            "A4": "Replicated multi-view break candidate (inactive without qualified overlap registration)",
-            "A5": "Unresolved single-view noise-limited interval",
+            "A1": "Tiling, seam, or tile-border hazard (row within 32 px of tile edge)",
+            "A2": "Non-border row with contour drift, abstained run, or insufficient local fringe support",
+            "A3": "Unconfirmed single-view break candidate (inactive: no calibrated biological detector)",
+            "A4": "Replicated multi-view break candidate (inactive: no qualified overlap registration)",
+            "A5": "Non-border row with valid local fringe support (unresolved single-view noise-limited interval)",
         },
         "total_paired_rows": int(n_total_rows),
-        "populated_categories": ["A1", "A2", "A5"] if not meets_ceiling else ["A1", "A2", "A3", "A5"],
+        "n_abstained_runs": int(n_abstained_runs),
+        "populated_categories": ["A1", "A2", "A5"],
+        "inactive_categories": ["A3", "A4"],
         "counts": {"A1": int(a1_rows), "A2": int(a2_rows), "A3": None, "A4": None, "A5": int(a5_rows)},
         "shares": {
-            "A1": round(a1_rows / denom, 4),
-            "A2": round(a2_rows / denom, 4),
+            "A1": round(a1_rows / denom, 4) if n_total_rows else 0.0,
+            "A2": round(a2_rows / denom, 4) if n_total_rows else 0.0,
             "A3": None,
             "A4": None,
-            "A5": round(a5_rows / denom, 4),
+            "A5": round(a5_rows / denom, 4) if n_total_rows else 0.0,
         },
     }
 
+    polar_measured = bool(polar_dperi and lateral_dperi)
     polar_summary: dict[str, Any] = {
+        "polar_lateral_status": "MEASURED" if polar_measured else "NA_NO_COMPLETE_ENVELOPE",
         "n_complete_envelopes": len(polar_dperi),
         "polar_d_peri_median_nm": _finite_stat(polar_dperi, np.median),
         "lateral_d_peri_median_nm": _finite_stat(lateral_dperi, np.median),
         "delta_polar_minus_lateral_nm": (
             round(float(np.median(polar_dperi) - np.median(lateral_dperi)), 4)
-            if polar_dperi and lateral_dperi else None
+            if polar_measured else None
         ),
         "im_om_break_colocalization": None,
         "im_om_break_colocalization_status": "NA_NO_QUALIFIED_DETECTOR",
     }
+
+    dm_status = (
+        "MEASURED" if (dm_408_om is not None and dm_408_im is not None)
+        else ("COMPUTE_ERROR" if dm_errors else "INSUFFICIENT_SUPPORT")
+    )
 
     return {
         "runs": run_records,
@@ -482,6 +525,8 @@ def analyze_snaps(tile_norm: np.ndarray, snaps: list[dict[str, Any]], pixel_nm: 
         "spatial_characterization": polar_summary,
         "detectability_and_breaks": {
             "criterion_d_prime": D_PRIME_CRITERION,
+            "detectability_status": dm_status,
+            "detectability_errors": dm_errors[:5],
             "modeled_single_view_d_prime": dm_summary,
             "meets_408nm_criterion": meets_ceiling,
             "break_detection_status": "unresolved" if not meets_ceiling else "above_single_view_criterion_uncalibrated",

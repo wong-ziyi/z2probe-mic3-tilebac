@@ -12,7 +12,7 @@ Machine Learning for Microscopy Hackathon 3 (MLM3) · Challenge 1.19 (TileBac) �
 [![Interactive Explorer](https://img.shields.io/badge/Interactive%20Explorer-Online-8250df)](https://www.wong-ziyi.com/z2probe-mic3-tilebac/)
 [![HF Weights](https://img.shields.io/badge/Weights-Hugging%20Face%2063.17%20MiB-f59e0b)](https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights)
 
-**[Two-Page Paper (PDF)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.2/Z2Probe_Challenge_1_19_Report.pdf)** · **[Two-Minute Video (1080p MP4)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.2/Z2Probe_Challenge_1_19_Video_1080p.mp4)** · **[Interactive Reviewer Explorer](https://www.wong-ziyi.com/z2probe-mic3-tilebac/)** · **[External Weights (HF Hub)](https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights)** · **[Run on Your Own Tile](#quick-start--run-on-your-own-tilebac-tile)**
+**[Two-Page Paper (PDF)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.2/Z2Probe_Challenge_1_19_Report.pdf)** · **[Two-Minute Video (YouTube)](https://youtu.be/owLB5iOX3kQ)** · **[Interactive Predictions Gallery (43)](https://www.wong-ziyi.com/z2probe-mic3-tilebac/#predictions)** · **[External Weights (HF Hub)](https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights)** · **[Run on Your Own Tile](#quick-start--run-on-your-own-tilebac-tile)**
 
 </div>
 

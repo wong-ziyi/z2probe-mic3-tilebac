@@ -1,0 +1,358 @@
+# Publishes docs/dashboard/index.html, and nothing else, to GitHub Pages.
+# One-time setup: Settings > Pages > Source: GitHub Actions, and Settings > Environments > github-pages >
+# Deployment branches: main only.
+# Committing the page publishes every image in it. The check below reads text and image metadata. It cannot judge what an
+# image shows: a person must do that, and check its licence, before the commit.
+name: Reviewer Dashboard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - docs/dashboard/**
+      - .github/workflows/pages_dashboard.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # Only the reviewed main branch, also when started by hand. A Pages site is public, so nothing is deployed while the
+    # repository is private.
+    if: ${{ github.ref == 'refs/heads/main' && !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check the page
+        shell: python
+        run: |
+          import base64, html, html.parser, json, os, re, sys, zlib
+
+          # >>> page check. The export copies these lines, up to the closing mark, into the Pages workflow, so the audit and the
+          # workflow apply the same rules. Standard library only: base64, html, html.parser, json, re, zlib.
+          MIB = 1 << 20
+          PNG_BYTES, PNG_SIDE, PNG_PIXELS, PNG_TEXT, PNG_CHUNKS = 4 * MIB, 8192, 64 * MIB, MIB, 1024          # for one image
+          PAGE_IMAGES, PAGE_PIXELS, PAGE_TEXT = 5000, 1024 * MIB, 8 * MIB                                     # for one file
+          PNG_START = 'iVBORw0KGgo'                                                # the base64 spelling of the PNG signature
+
+
+          class BadImage(ValueError):
+              """An image, or the data block of a page, that is not plain, complete and within the limits."""
+
+
+          class OverBudget(BadImage):
+              """One file asks for more work than allowed, so nothing more in it is opened."""
+
+
+          class Budget:
+              """The work left for one file. Every cost is charged before the work is done, for refused images too."""
+
+              def __init__(self):
+                  self.images, self.pixels, self.text = PAGE_IMAGES, PAGE_PIXELS, PAGE_TEXT
+
+              def spend(self, what, amount):
+                  left = getattr(self, what) - amount
+                  if left < 0:
+                      raise OverBudget(f'too much image data in one file ({what})')
+                  setattr(self, what, left)
+
+
+          def need(ok, reason):
+              if not ok:
+                  raise BadImage(reason)
+
+
+          def png_text(kind, body, room, budget):
+              """The fields of a text chunk, decoded. ``room`` is the number of bytes this image may still add."""
+              def take(data, packed=False):
+                  nonlocal room
+                  if packed:
+                      limit, z = min(room, budget.text), zlib.decompressobj()
+                      try:
+                          data = z.decompress(data, limit + 1)                     # never more than one byte over what is left
+                      except zlib.error:
+                          budget.spend('text', limit)                              # how far it got is unknown: charge all of it
+                          raise BadImage('damaged compressed text') from None
+                      need(len(data) > limit or z.eof and not z.unused_data, 'incomplete or trailing compressed text')
+                  budget.spend('text', len(data))
+                  room -= len(data)
+                  need(room >= 0, 'too much text in one image')
+                  return data
+
+              key, nul, rest = body.partition(b'\0')
+              need(nul and 1 <= len(key) <= 79, 'damaged text chunk')
+              if kind == b'tEXt':
+                  return [take(key), take(rest)]
+              if kind == b'zTXt':
+                  need(rest[:1] == b'\0', 'damaged text chunk')
+                  return [take(key), take(rest[1:], True)]
+              parts = rest[2:].split(b'\0', 2)
+              need(rest[:2] in (b'\0\0', b'\1\0') and len(parts) == 3, 'damaged text chunk')
+              return [take(key), take(parts[0]), take(parts[1]), take(parts[2], rest[0] == 1)]
+
+
+          def check_png(data, budget):
+              """Check one PNG file strictly. Returns every byte string in it except the pixels, with text chunks decoded."""
+              need(len(data) <= PNG_BYTES, 'image file too large')
+              need(data[:8] == b'\x89PNG\r\n\x1a\n', 'not a PNG')
+              depths = {0: (1, 2, 4, 8, 16), 2: (8, 16), 3: (1, 2, 4, 8), 4: (8, 16), 6: (8, 16)}              # by colour type
+              channels = {0: 1, 2: 3, 3: 1, 4: 2, 6: 4}
+              pos, count, seen, fields, pixels, last = 8, 0, set(), [], [], b''
+              used, colours = 0, 0
+              while last != b'IEND':
+                  count += 1
+                  need(count <= PNG_CHUNKS, 'too many chunks')
+                  need(pos + 12 <= len(data), 'the file ends before IEND')
+                  size, kind = int.from_bytes(data[pos:pos + 4], 'big'), data[pos + 4:pos + 8]
+                  end = pos + 12 + size
+                  need(end <= len(data), 'a chunk runs past the end')
+                  need((kind == b'IHDR') == (pos == 8), 'IHDR must be the first chunk and only there')
+                  body = data[pos + 8:end - 4]
+                  need(zlib.crc32(data[pos + 4:end - 4]) == int.from_bytes(data[end - 4:end], 'big'), 'a chunk has a wrong CRC')
+                  if kind in (b'tEXt', b'zTXt', b'iTXt'):
+                      found = png_text(kind, body, PNG_TEXT - used, budget)
+                      used += sum(map(len, found))
+                      fields += found
+                  elif kind == b'IHDR':
+                      need(size == 13, 'a chunk has a wrong size')
+                      width, height = int.from_bytes(body[:4], 'big'), int.from_bytes(body[4:8], 'big')
+                      depth, colour = body[8], body[9]
+                      need(1 <= width <= PNG_SIDE and 1 <= height <= PNG_SIDE, 'image dimensions outside the limits')
+                      need(depth in depths.get(colour, ()) and body[10:] == b'\0\0\0',
+                           'unsupported bit depth, colour type or interlacing')
+                      row = 1 + (width * depth * channels[colour] + 7) // 8
+                      need(row * height <= PNG_PIXELS, 'too many pixels in one image')
+                      budget.spend('pixels', row * height)
+                  elif kind == b'IDAT':
+                      need(last == b'IDAT' or b'IDAT' not in seen, 'a chunk is repeated or out of order')
+                      pixels.append(body)
+                  elif kind == b'IEND':
+                      need(size == 0, 'a chunk has a wrong size')
+                  else:
+                      # Fixed sizes by colour type, and the only place each chunk may have: before or after PLTE, before IDAT.
+                      sizes = {b'cHRM': 32, b'gAMA': 4, b'sRGB': 1, b'pHYs': 9, b'sBIT': {0: 1, 2: 3, 3: 3, 4: 2, 6: 4}[colour],
+                               b'bKGD': {0: 2, 2: 6, 3: 1, 4: 2, 6: 6}[colour], b'tRNS': {0: 2, 2: 6}.get(colour),
+                               b'hIST': 2 * colours, b'PLTE': None, b'sPLT': None}
+                      need(kind in sizes, 'a chunk type that is not allowed')
+                      need(b'IDAT' not in seen and (kind not in seen or kind == b'sPLT'), 'a chunk is repeated or out of order')
+                      need(b'PLTE' not in seen or kind not in (b'cHRM', b'gAMA', b'sRGB', b'sBIT'),
+                           'a chunk is repeated or out of order')
+                      if kind == b'PLTE':
+                          colours = size // 3
+                          need(not seen & {b'bKGD', b'hIST', b'tRNS'}, 'a chunk is repeated or out of order')
+                          need(colour in (2, 3, 6) and size == 3 * colours and
+                               1 <= colours <= (1 << depth if colour == 3 else 256), 'damaged palette')
+                      elif kind == b'sPLT':
+                          name, nul, entries = body.partition(b'\0')
+                          step = {b'\x08': 6, b'\x10': 10}.get(entries[:1])
+                          need(nul and 1 <= len(name) <= 79 and step and (len(entries) - 1) % step == 0 and size <= 1 << 16,
+                               'damaged palette')
+                      elif kind == b'tRNS' and colour == 3:
+                          need(1 <= size <= colours, 'a chunk has a wrong size')
+                      else:
+                          need(size == sizes[kind] and (kind != b'hIST' or colours), 'a chunk has a wrong size')
+                      need(kind != b'bKGD' or colour != 3 or colours > body[0], 'damaged palette')
+                      budget.spend('text', size)
+                      fields.append(body)
+                  seen.add(kind)
+                  pos, last = end, kind
+              need(pos == len(data), 'data after IEND')
+              need(pixels and (colour != 3 or colours), 'no pixels or no palette')
+              z, got, rest = zlib.decompressobj(), 0, b''.join(pixels)
+              try:
+                  while not z.eof and got <= row * height:                         # at most 1 MiB at a time, then thrown away
+                      part = z.decompress(rest, MIB)
+                      rest = z.unconsumed_tail
+                      need(not part[-got % row::row].strip(b'\0\1\2\3\4'), 'a row has an invalid filter')
+                      got += len(part)
+                      if not part and not rest:
+                          break
+              except zlib.error:
+                  raise BadImage('damaged pixels') from None
+              need(got == row * height and z.eof and not z.unused_data, 'the pixels do not match the image size')
+              return fields
+
+
+          class ReviewData(html.parser.HTMLParser):
+              """Finds the page's ``<script id="review-data">`` elements as a browser does: [start, end, has the JSON type]."""
+
+              def __init__(self, text):
+                  super().__init__(convert_charrefs=False)
+                  self.found, self.open = [], False
+                  self.lines = [0] + [m.end() for m in re.finditer('\n', text)]
+                  self.feed(text)
+                  self.close()
+
+              def at(self):
+                  line, column = self.getpos()
+                  return self.lines[line - 1] + column
+
+              def handle_starttag(self, tag, attrs):
+                  ids = [v for k, v in attrs if k == 'id']
+                  if 'review-data' in ids:
+                      good = tag == 'script' and attrs.count(('type', 'application/json')) == 1 and \
+                          sorted(k for k, _ in attrs) == ['id', 'type']
+                      self.found.append([self.at() + len(self.get_starttag_text()), None, good])
+                      self.open = tag == 'script'
+
+              def handle_startendtag(self, tag, attrs):
+                  self.handle_starttag(tag, attrs)                                 # HTML ignores the slash of <script ... />
+
+              def handle_endtag(self, tag):
+                  if self.open and tag == 'script':
+                      self.found[-1][1], self.open = self.at(), False
+
+
+          def unique_keys(pairs):
+              need(len({k for k, _ in pairs}) == len(pairs), 'a duplicate key in review-data')
+              return dict(pairs)
+
+
+          def no_constant(_):
+              raise BadImage('review-data is not valid JSON')
+
+
+          def check_page(data):
+              """Open every image of an HTML page. Returns (texts still to be scanned for private words, decoded image metadata,
+              problems, number of images that passed). Only the pixels of images that passed are missing from the texts."""
+              texts, fields, problems, good, budget = [], set(), {}, 0, Budget()
+
+              def problem(exc):
+                  problems[str(exc)] = problems.get(str(exc), 0) + 1
+
+              def image(payload):
+                  nonlocal good
+                  budget.spend('images', 1)
+                  need(isinstance(payload, str), 'an image entry that is not text')
+                  need(len(payload) <= PNG_BYTES * 4 // 3 + 4, 'image file too large')
+                  try:
+                      raw = base64.b64decode(payload, validate=True)
+                  except ValueError:
+                      raise BadImage('malformed base64') from None
+                  need(base64.b64encode(raw) == payload.encode(), 'malformed base64')
+                  fields.update(check_png(raw, budget))
+                  good += 1
+
+              def without_images(text):
+                  """Check each ``data:`` image of a text and cut out those that pass."""
+                  keep, outside, at, last = [], [], 0, 0
+                  for m in re.finditer(r"""data:([^,"'<>()\s]{0,200}),([^"'<>()\s]*)""", text, re.I):
+                      if not m[1].lower().endswith(';base64') or not m[2]:         # 'data:image/png;base64,' + x in a script
+                          continue
+                      outside.append(text[last:m.start(2)])
+                      last = m.end(2)
+                      try:
+                          need(m[1].lower() == 'image/png;base64', 'embedded base64 data that is not image/png')
+                          image(m[2])
+                      except OverBudget:
+                          raise
+                      except BadImage as exc:
+                          problem(exc)
+                          continue
+                      keep.append(text[at:m.start(2)])
+                      at = m.end(2)
+                  if PNG_START in ''.join(outside) + text[last:]:
+                      problem('a PNG outside the fields that are checked')
+                  return ''.join(keep) + text[at:]
+
+              def strings(value):
+                  """Every key and string of the parsed block, so that no JSON escape hides a word."""
+                  stack = [value]
+                  while stack:
+                      v = stack.pop()
+                      if isinstance(v, str):
+                          yield v
+                      elif isinstance(v, dict):
+                          stack += [*v.keys(), *v.values()]
+                      elif isinstance(v, list):
+                          stack += v
+
+              page = data.decode('utf-8', 'replace')
+              if page.encode('utf-8', 'replace') != data:
+                  problem('the page is not UTF-8')
+              blocks = ReviewData(page).found
+              if len(blocks) > 1 or any(end is None or not plain for _, end, plain in blocks):
+                  problem('more than one review-data block, or one that is not a plain JSON script')
+                  blocks = []
+              rest = page
+              try:
+                  for start, end, _ in blocks:
+                      try:
+                          review = json.loads(page[start:end], object_pairs_hook=unique_keys, parse_constant=no_constant)
+                          need(isinstance(review, dict) and isinstance(review.get('images', []), list),
+                               'review-data has no plain list of images')
+                      except BadImage as exc:
+                          problem(exc)
+                          continue
+                      except (ValueError, RecursionError):
+                          problem('review-data is not valid JSON')
+                          continue
+                      rest = page[:start] + page[end:]
+                      entries = review.pop('images', [])
+                      if len(entries) > budget.images:
+                          texts += [e for e in entries if isinstance(e, str)]
+                          budget.spend('images', len(entries))
+                      for n, entry in enumerate(entries):
+                          try:
+                              image(entry)
+                          except BadImage as exc:
+                              texts += strings(entry)
+                              if isinstance(exc, OverBudget):
+                                  texts += strings(entries[n + 1:])
+                                  raise
+                              problem(exc)
+                      texts.append(without_images('\n'.join(strings(review))))
+                  rest = without_images(rest)
+                  plain = html.unescape(rest)
+                  if plain != rest:
+                      texts.append(without_images(plain))
+              except OverBudget as exc:
+                  problem(exc)
+                  texts.append(page)                                               # refused anyway: show all that can be read
+              texts.append(rest)
+              return texts, fields - {b''}, problems, good
+
+          PAGE = "docs/dashboard/index.html"
+          PRIVATE = re.compile(r"_AI_(?:BASE_URL|API_KEY)|(?i:university\s+(?:server|endpoint|llm|api|qwen|backend|host|cluster)\b)|/home/|/Users/|/mnt/|/root/|[A-Za-z]:\\+Users\\|file:/+|"
+                               r"(?<![A-Za-z0-9])(?:hf_[A-Za-z0-9]{34}|gh[opsur]_[A-Za-z0-9]{20}|sk-[a]nt-)|"
+                               r"-----BEGIN [A-Z ]*PRIVATE KEY")
+
+          def refuse(reason):
+              sys.exit(f"refused: {reason}")
+
+          for folder in ("docs", "docs/dashboard"):
+              if not os.path.isdir(folder) or os.path.islink(folder):
+                  refuse(f"{folder} is missing or a link")
+          if [os.path.join(top, n) for top, dirs, names in os.walk("docs/dashboard") for n in dirs + names] != [PAGE]:
+              refuse("docs/dashboard must hold index.html and nothing else")
+          if not os.path.isfile(PAGE) or os.path.islink(PAGE) or os.path.getsize(PAGE) > 20_000_000:
+              refuse("index.html must be a regular file of at most 20 MB")
+          with open(PAGE, "rb") as fh:
+              texts, fields, problems, good = check_page(fh.read())
+          if problems:
+              refuse("; ".join(problems))
+          texts += [t for f in fields for t in (f.decode("utf-8", "replace"), f.decode("latin-1"))]
+          if any(map(PRIVATE.search, texts)):
+              refuse("a host path or a token is visible in the page or in an image")
+          print(f"{good} images checked")
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d  # v6.0.0
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9  # v5.0.0
+        with:
+          path: docs/dashboard
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346  # v5.0.1

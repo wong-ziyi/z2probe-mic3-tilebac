@@ -1,0 +1,71 @@
+{
+ "allowlist_manifest_sha256": "0d6fe081fd0d982825e650b3147a8ed5a80be764747522186aa1dd821a7c1ae3",
+ "argv": [
+  "--step",
+  "merge",
+  "--in-dirs",
+  "runs/1_19_v11/al_local/al_fold_0,runs/1_19_v11/al_local/al_fold_1",
+  "--checkpoint-dirs",
+  "runs/1_19_v11/al_local/checkpoints_fold_0,runs/1_19_v11/al_local/checkpoints_fold_1",
+  "--cache-dir",
+  "<external>/v11_1_19_cache",
+  "--out",
+  "bench/results/2026-12-17-1-19-v11-al",
+  "--stage2-dp",
+  "--stage2-k",
+  "all",
+  "--stage2-device",
+  "cuda"
+ ],
+ "banned_term_hits": [],
+ "cache_manifest_sha256": "f1066d179ca60aadcb89d8cb614a279dda4018cccc4a234f5059839b2a8af9b9",
+ "code_git_status": [],
+ "code_sha256": {
+  "scripts/tb_1_19_morphometry.py": "c9301f0de406a764270436b22faa720586f361093784b57b51657b52b6e4bbff",
+  "scripts/tb_1_19_track_s.py": "2458e9f20e5fde51f857008b566a8c63ea1f04ea690e4beb116ec83afd815949",
+  "scripts/tb_1_19_v11_al.py": "bb83dcdd2dcd53e5c8bb5cc3dbd9ec9d501e8fe8420793faedc1c19447ea5d8b",
+  "scripts/tb_1_19_v11_geometry.py": "f1edc4740e97bacbf8572740b85eddc8204cb11e5baf67c758ad584c3a867ba3",
+  "src/mic_agent/tilebac_1_19/al_v11.py": "f758760a657478c416892ada2a205e3148a60943821eaf1b89400f6646625569",
+  "src/mic_agent/tilebac_1_19/geometry.py": "20657a5a045adb692da056e351c36528631ed597d0c6a625297d9721e07cd87a",
+  "src/mic_agent/tilebac_1_19/geometry_v11.py": "6c2472d6df1e8a65b4a638564d9e1753901854c680e9e31eeaddc8fced02d2e5",
+  "src/mic_agent/tilebac_1_19/isolation.py": "7f2ba6598e5019da354683766acb099bb56083b962196bbe87cccf6a1ab052a1",
+  "src/mic_agent/tilebac_1_19/losses.py": "fc56914477c28d5ca260a9b227e6a8e0477f14c99237df2f49c70082e98d73c4",
+  "src/mic_agent/tilebac_1_19/morphometry.py": "3b46fb2a06dddf05e062a73cbe3c9320e242c21afc3ff8dbc51db5a7461022de",
+  "src/mic_agent/tilebac_1_19/registration.py": "a07a48d3aec9cf9649b464875c9681e3d3aa9120a414e6f05d951984e031d389",
+  "src/mic_agent/tilebac_1_19/scheduler.py": "a0156218e73b0d43da7b7c9af4f0ad3bc033adbf4af68c5aaff66f46b341781f",
+  "src/mic_agent/tilebac_1_19/schema.py": "3f4239635cb75d832e183e27361b5cc55adb8e985df6c1759f4fc5367c31233c",
+  "src/mic_agent/tilebac_1_19/unet.py": "cd40dd76af74baa2b75bcee4a3ea4373babf5ef1d98d5eba19150a2ce4c7542e"
+ },
+ "command": "python scripts/tb_1_19_v11_al.py --step merge --in-dirs runs/1_19_v11/al_local/al_fold_0,runs/1_19_v11/al_local/al_fold_1 --checkpoint-dirs runs/1_19_v11/al_local/checkpoints_fold_0,runs/1_19_v11/al_local/checkpoints_fold_1 --cache-dir <external>/v11_1_19_cache --out bench/results/2026-12-17-1-19-v11-al --stage2-dp --stage2-k all --stage2-device cuda",
+ "device": "cuda",
+ "device_status": "CPU_ONLY_STEP",
+ "files_over_10mib": [],
+ "firewall_selftest": {
+  "all_denied": true,
+  "locked": true,
+  "mode": "TUNE_ONLY",
+  "probes": {
+   "downgrade_mode": "DENIED",
+   "listdir_sealed_partition": "DENIED",
+   "open_locked_searchmap": "DENIED",
+   "open_sealed_searchmap": "DENIED",
+   "stat_sealed_partition": "DENIED"
+  }
+ },
+ "git_head": "b5840d974ebd2ac1c5f3be022e545651aa9a4989",
+ "gpu_h": 0.2714891797966427,
+ "gpu_ledger": "not written by this script; book gpu_h separately",
+ "internal_token_hits": [],
+ "label": "selection_biased_tune_oof",
+ "outputs_sha256": {
+  "NOTES.md": "762ca692268040d229e7431f339ca3c33003c8014a4b9f27e82606ddd9352c19",
+  "al_fold_0.json": "0a266c54bfd95253d60d7983478ba2a72f6df59dc443da0cb2ff04ae57bde062",
+  "al_fold_1.json": "f9b3b8387913451bb33ca8b2150c7a45c2eb5974532910081840112ecaa3be11",
+  "al_summary.json": "cd1a0ca1a383838ccb0cec9fa0f46ba8b048744eb7c66a44f179412f636cc3ac"
+ },
+ "split_1_19_v2": "bench/results/2026-12-16-1-19-rd-m0/split_1_19_v2.json",
+ "split_1_19_v2_sha256": "2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9",
+ "stage": "v11_al:merge",
+ "wall_s": 977.4,
+ "weight_files_in_out": []
+}

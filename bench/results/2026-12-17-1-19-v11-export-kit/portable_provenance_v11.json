@@ -1,0 +1,359 @@
+{
+ "schema": "tb_1_19_v11_portable_provenance_v1",
+ "version": "1.1.0",
+ "dated": "2026-12-17",
+ "label": "prior_exposed_reread (falsification comparison vs v0.1.0 4d57361)",
+ "frozen_bundle_path": "bench/results/2026-12-17-1-19-v11-freeze/frozen_bundle.json",
+ "frozen_bundle_sha256": "373eae90d7f8721452eeec55b85497fe88f597b28b8d04872dde8a6daf8b5c87",
+ "git_anchors": {
+  "v1_1_0_frozen_code_13_files": "e03aed3",
+  "v1_1_0_locked_reread_record": "44d3022",
+  "v0_1_0_execution_layer": "4d57361",
+  "v0_1_0_release_kit": "c113f66",
+  "note": "short commit ids of the private source repository; its history is not published"
+ },
+ "frozen_v1_1_0_code_hashes": {
+  "colab/run_1_19_v11_al.py": "63c05b2b4036f827818773a7b4f171018fc2746ec16e8324625d7c1365aa794d",
+  "colab/run_1_19_v11_geom.py": "825e18a6ace68d4117a904f3a767f84c7cb66688dd11bb39f7f2b986a1efeb74",
+  "scripts/tb_1_19_dashboard_v11.py": "9fcf03c0c0f41b6de52eb7533caec4dc9c5ff106e829dcf2ade4835ca3aa0f59",
+  "scripts/tb_1_19_v11_al.py": "ba7a9e5e103d092627ec664039160f0c853cf0f196e00248df00da5b92f127b9",
+  "scripts/tb_1_19_v11_b1_1.py": "78432d3eec31d28c7b551ee0a1043656dffb9905e5e1f28a558fc131280046f8",
+  "scripts/tb_1_19_v11_freeze.py": "6f8cbb352c74468692cdbb82375b5e45a9f159b90bd1d3bc555d392bd14caeb6",
+  "scripts/tb_1_19_v11_geometry.py": "665e268e7c80104453e7bb8caf49cae1a37722e766b8013a5731b4c8554f936e",
+  "scripts/tb_1_19_v11_locked_reread.py": "c89c1bc20212defff7bc4a138e95a13a0525c68479a47a9c8439e54f079fdf8d",
+  "scripts/tb_1_19_v11_reg.py": "47636da469d87e028d90d134be1e70a9cc435bc2d3346c569e987093379915b6",
+  "src/mic_agent/tilebac_1_19/al_v11.py": "60c71f5144c56098132ec30957e69953f9234ae9b7d32667bb4569509133a45b",
+  "src/mic_agent/tilebac_1_19/geometry_b1_1.py": "8a06f3307e47f7c759a1f406515bb6a3bc0499c1b6b7025cbaf8d942c35b3c0a",
+  "src/mic_agent/tilebac_1_19/geometry_v11.py": "6c2472d6df1e8a65b4a638564d9e1753901854c680e9e31eeaddc8fced02d2e5",
+  "src/mic_agent/tilebac_1_19/registration_v11.py": "632a92005097f4b4bbf1bf282e3a37763b910a75287ef7d685fea3821284dd90"
+ },
+ "v0_1_0_library_hashes": {
+  "scripts/tb_1_19_audit.py": "787033110b503c6ea338b75229c546a75918ff665f71dc55035e563999b61368",
+  "scripts/tb_1_19_explore.py": "dbf08a59b3d990fcea7806a6d361096741653eb42b58bfaa327c7ee8074a6b44",
+  "scripts/tb_1_19_freeze.py": "35cd712e1124b585c28e207addd9f1ee62240639994e8f21d26b0678614ae489",
+  "scripts/tb_1_19_m3_diagnostics.py": "c5a381b3112004028fd2feb8f5a993f45f20d87b6337fd8c7d1debf55bc2e6e3",
+  "scripts/tb_1_19_morphometry.py": "c9301f0de406a764270436b22faa720586f361093784b57b51657b52b6e4bbff",
+  "scripts/tb_1_19_track_s.py": "2458e9f20e5fde51f857008b566a8c63ea1f04ea690e4beb116ec83afd815949",
+  "src/mic_agent/tilebac_1_19/__init__.py": "65cbc3c89cf6ee5e988961735eb613d552d4de688d2aa28de6341ec8763d2652",
+  "src/mic_agent/tilebac_1_19/acquisition.py": "309c70d5ab0098e70221c129381b1da5d115571d4144b63e3178a43e410cb9c1",
+  "src/mic_agent/tilebac_1_19/denoising.py": "6a24d418d877ab3bd37452c9094b0f2175d0f4d16d66cdf6188fa0057659d2f1",
+  "src/mic_agent/tilebac_1_19/falsifiers.py": "d5bf8bb285a54ddb099a32b05ce921c5a03b3503434d4dd1256ac64b3cfe4d4e",
+  "src/mic_agent/tilebac_1_19/freeze.py": "3f9bc45f64820be2d565fcbbc773b39c82124fba5a653d9bb61b075e17bf0be9",
+  "src/mic_agent/tilebac_1_19/geometry.py": "20657a5a045adb692da056e351c36528631ed597d0c6a625297d9721e07cd87a",
+  "src/mic_agent/tilebac_1_19/glrt.py": "c2228b44d3d3c7ebad00d9f68dbee433bf234d147fad88c8cffc560d42dacda1",
+  "src/mic_agent/tilebac_1_19/isolation.py": "7f2ba6598e5019da354683766acb099bb56083b962196bbe87cccf6a1ab052a1",
+  "src/mic_agent/tilebac_1_19/ledger.py": "1d23ac73f062ec588d35f2bfa2b405a83cfe9dd84a3b9bc78e8c0c296ecd63aa",
+  "src/mic_agent/tilebac_1_19/losses.py": "fc56914477c28d5ca260a9b227e6a8e0477f14c99237df2f49c70082e98d73c4",
+  "src/mic_agent/tilebac_1_19/morphometry.py": "3b46fb2a06dddf05e062a73cbe3c9320e242c21afc3ff8dbc51db5a7461022de",
+  "src/mic_agent/tilebac_1_19/pilot_adapters.py": "9b9add3ba3254edbda1866003a7f1de47fc9adcf76ffe65621deb12189c8a244",
+  "src/mic_agent/tilebac_1_19/registration.py": "a07a48d3aec9cf9649b464875c9681e3d3aa9120a414e6f05d951984e031d389",
+  "src/mic_agent/tilebac_1_19/scheduler.py": "a0156218e73b0d43da7b7c9af4f0ad3bc033adbf4af68c5aaff66f46b341781f",
+  "src/mic_agent/tilebac_1_19/schema.py": "3f4239635cb75d832e183e27361b5cc55adb8e985df6c1759f4fc5367c31233c",
+  "src/mic_agent/tilebac_1_19/taxonomy.py": "ba54d4162fd369cdc5a71b838db14891326480f4595ffc814812528d5f027bba",
+  "src/mic_agent/tilebac_1_19/unet.py": "cd40dd76af74baa2b75bcee4a3ea4373babf5ef1d98d5eba19150a2ce4c7542e"
+ },
+ "v0_1_0_library_init_update": {
+  "src/mic_agent/tilebac_1_19/__init__.py": {
+   "pre_sha256": "e99ed17637f81374e4e1faade20f830467ea639555ee87235c4304738f66d65d",
+   "pre_commit": "4d57361",
+   "post_sha256": "65cbc3c89cf6ee5e988961735eb613d552d4de688d2aa28de6341ec8763d2652",
+   "reason": "static PEP 562 relative imports replaced a dynamic import for the export import check; zero algorithmic change"
+  }
+ },
+ "v0_1_0_execution_layer_5_at_4d57361": {
+  "src/mic_agent/tilebac_1_19/locked_eval.py": "dd2699df080e6ae5b48d098555d4fb244178dd4e21e1e46d75e337e8a98353b8",
+  "src/mic_agent/tilebac_1_19/blind_review.py": "f17f47f0233a1f26118d69fdac1e3cadc8549053369d3496307a068fc5b1af18",
+  "src/mic_agent/tilebac_1_19/locked_runner.py": "7728d35229e9f6b045f79fe1ff09dbfdb32c63e158ee5849a2df744a4f913373",
+  "src/mic_agent/tilebac_1_19/locked_outputs.py": "944254815c0af2fb553f747b9cb79e7ba599237f90f1bdec6659d72054936123",
+  "scripts/tb_1_19_evaluate_locked.py": "8516ec35cdbbf8d5f7c49a1f35c48e1ba09499fb110d138e32c703d7bc2f8dd4"
+ },
+ "v0_1_0_evaluator_hashes": {
+  "src/mic_agent/tilebac_1_19/locked_eval.py": "dd2699df080e6ae5b48d098555d4fb244178dd4e21e1e46d75e337e8a98353b8"
+ },
+ "result_pins": {
+  "split_1_19_v2": {
+   "path": "bench/results/2026-12-16-1-19-rd-m0/split_1_19_v2.json",
+   "sha256": "2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9"
+  },
+  "v0_1_0_locked_summary": {
+   "path": "bench/results/2026-12-16-1-19-rd-m4-locked/locked_read_summary.json",
+   "sha256": "9608988a7e0e5d06c1a6143f5bd8a60939aa9669c6834a81f306ea7a049a4d22"
+  }
+ },
+ "release_kit_files": {
+  "scripts/tb_1_19_dashboard_v11_release.py": {
+   "bytes": 79044,
+   "sha256": "d28159c7c5abf54f7d8a317a4f0b0ec404399633fe29f3025d4ad314a2807fcb"
+  },
+  "scripts/tb_1_19_replay_v11.py": {
+   "bytes": 59333,
+   "sha256": "f16353722f8864418d79b9a580c0adb12e3111ce4bd883a687a6551fc8a07686"
+  },
+  "scripts/fetch_v11_weights.py": {
+   "bytes": 28942,
+   "sha256": "9377bc4a7c405b0a28e0dd18365296741c3a35931d0777783010b269c8621787"
+  },
+  "bench/results/2026-12-17-1-19-v11-export-kit/weights_manifest_v11.json": {
+   "bytes": 5286,
+   "sha256": "09bebf2581eb4a10033fd827aa04e04a91b8b5990f7d3f2f5b08056cdb33c720"
+  },
+  "tests/test_1_19_v11.py": {
+   "bytes": 380344,
+   "sha256": "88c9da1ce4ffdb3cfb99bc4003136446c903e8f1210616fe3bd032cfde20d467"
+  },
+  "tests/test_1_19_dashboard_v11.py": {
+   "bytes": 35113,
+   "sha256": "dfc10c8ee6af718c878275645b7fb47c3a4ccbe106579390defd15529bd5e00d"
+  },
+  "tests/test_1_19_dashboard_v11_release.py": {
+   "bytes": 80220,
+   "sha256": "9791ed7cc3ac3db57529bab34d02069b4aeeb65b431aa2266c27cb5003030b2c"
+  },
+  "tests/test_1_19_v11_weights.py": {
+   "bytes": 50224,
+   "sha256": "0e7e41c7ec81ac89655710b0f1cd491c16e184b5a93f3240987cb1bae1d8cb8f"
+  },
+  "tests/test_1_19_v11_replay.py": {
+   "bytes": 49585,
+   "sha256": "a4d660996e2d502aa372dfcbbd061ecea128d68fd746b47a6989a6bfc353734d"
+  }
+ },
+ "external_checkpoints": {
+  "in_git": false,
+  "dtype": "float32",
+  "license": "MIT",
+  "n_files": 5,
+  "total_bytes": 66237432,
+  "total_mib": 63.17,
+  "manifest_path": "bench/results/2026-12-17-1-19-v11-export-kit/weights_manifest_v11.json",
+  "manifest_sha256": "09bebf2581eb4a10033fd827aa04e04a91b8b5990f7d3f2f5b08056cdb33c720",
+  "fetch_script": "scripts/fetch_v11_weights.py",
+  "ensemble_rule": "equal_1_over_5_inverse_tta4_fp32",
+  "files": [
+   {
+    "filename": "b1_fold_0.pt",
+    "fold": 0,
+    "bytes": 13247448,
+    "sha256": "97b3d34dac5c7877afc5f9c0ff2d2b2cff10128100f9901c9c07b572ffb51ab9",
+    "dtype": "float32",
+    "in_git": false
+   },
+   {
+    "filename": "b1_fold_1.pt",
+    "fold": 1,
+    "bytes": 13247448,
+    "sha256": "b61266d2b660347ed5aa91e8802a029c224c2523ddd862c1d9f5f63282108626",
+    "dtype": "float32",
+    "in_git": false
+   },
+   {
+    "filename": "b1_fold_2.pt",
+    "fold": 2,
+    "bytes": 13247512,
+    "sha256": "8c75a3aa25937387408465906b5a379056e04f5c360b14bf715ef01d19190175",
+    "dtype": "float32",
+    "in_git": false
+   },
+   {
+    "filename": "b1_fold_3.pt",
+    "fold": 3,
+    "bytes": 13247512,
+    "sha256": "9e6cf8e2293a2bc8cc7f023789348dd825427d25d183ff7fec2822cd2853953e",
+    "dtype": "float32",
+    "in_git": false
+   },
+   {
+    "filename": "b1_fold_4.pt",
+    "fold": 4,
+    "bytes": 13247512,
+    "sha256": "9dbb0c761ab4bfbaabf500c5479300f4448936ab797e4ab485d43ff5af645ea1",
+    "dtype": "float32",
+    "in_git": false
+   }
+  ]
+ },
+ "excluded_large_files": {
+  "bench/results/2026-12-17-1-19-v11-b1-1/autonomous_contours.npz": {
+   "bytes": 4520826,
+   "sha256": "240c0968f7d48a78c57f8f34aacbceb5a6a856d74ea38b985fdd6bf9a2331e83",
+   "kind": "npz_archive",
+   "reason_excluded": "the export audit refuses every file with a DATA_SUFFIXES ending (.npz); it also counts against the < 20 MiB repository cap",
+   "digest_repeated_in": [
+    "b1_1_summary.json",
+    "notes_addendum_sha256.json",
+    "run_record.json"
+   ]
+  },
+  "bench/results/2026-12-17-1-19-v11-b1-5fold/autonomous_contours.npz": {
+   "bytes": 4487144,
+   "sha256": "4f7dfe027b389c95da42de30c977f40c07f8942e472bf7e2fdf432272e9571dc",
+   "kind": "npz_archive",
+   "reason_excluded": "the export audit refuses every file with a DATA_SUFFIXES ending (.npz); it also counts against the < 20 MiB repository cap",
+   "digest_repeated_in": [
+    "b1_summary.json",
+    "run_record.json"
+   ]
+  },
+  "bench/results/2026-12-17-1-19-v11-locked-reread/predictions_b1_1_b.npz": {
+   "bytes": 3621177,
+   "sha256": "61f8ebb51f025e83515c0dcbd568cb091af5c21cc735b90f3f642c99bc518e77",
+   "kind": "npz_archive",
+   "reason_excluded": "the export audit refuses every file with a DATA_SUFFIXES ending (.npz); it also counts against the < 20 MiB repository cap",
+   "digest_repeated_in": [
+    "locked_reread_summary.json",
+    "notes_addendum_sha256.json",
+    "predictions_sha256.json",
+    "run_record.json"
+   ]
+  },
+  "bench/results/2026-12-17-1-19-v11-locked-reread/predictions_b1_1_c.npz": {
+   "bytes": 3647262,
+   "sha256": "e0df73f3e06fb56ffea3e4a7ff4914e2938f01a1b626e712e31836a6fac7c51f",
+   "kind": "npz_archive",
+   "reason_excluded": "the export audit refuses every file with a DATA_SUFFIXES ending (.npz); it also counts against the < 20 MiB repository cap",
+   "digest_repeated_in": [
+    "locked_reread_summary.json",
+    "notes_addendum_sha256.json",
+    "predictions_sha256.json",
+    "run_record.json"
+   ]
+  },
+  "bench/results/2026-12-17-1-19-v11-b1-1/autonomous_contours_index.json": {
+   "bytes": 514938,
+   "sha256": "d9c0b1846fd56ab6975b0cc7beb3a4a13b756f8c86330e78b538185ebb7a099b",
+   "kind": "per_tile_json",
+   "reason_excluded": "bulky per-tile file (> 250 KB) left out to keep the repository below the < 20 MiB cap (single file cap < 10 MiB)",
+   "digest_repeated_in": [
+    "notes_addendum_sha256.json",
+    "run_record.json"
+   ]
+  },
+  "bench/results/2026-12-17-1-19-v11-b1-1/autonomous_morphometry.json": {
+   "bytes": 1542085,
+   "sha256": "008d203c6c940d4bf8da5d37930c264b037593e200153338060d6fdabadf4492",
+   "kind": "per_tile_json",
+   "reason_excluded": "bulky per-tile file (> 250 KB) left out to keep the repository below the < 20 MiB cap (single file cap < 10 MiB)",
+   "digest_repeated_in": [
+    "notes_addendum_sha256.json",
+    "run_record.json"
+   ]
+  },
+  "bench/results/2026-12-17-1-19-v11-b1-5fold/autonomous_contours_index.json": {
+   "bytes": 469882,
+   "sha256": "c6f9cd21898a5c8c910f8c4967c37f6c30e423140212ce04adf53aecb5313ed1",
+   "kind": "per_tile_json",
+   "reason_excluded": "bulky per-tile file (> 250 KB) left out to keep the repository below the < 20 MiB cap (single file cap < 10 MiB)",
+   "digest_repeated_in": [
+    "run_record.json"
+   ]
+  },
+  "bench/results/2026-12-17-1-19-v11-b1-5fold/autonomous_morphometry.json": {
+   "bytes": 1573077,
+   "sha256": "8d750917e0bec93973eba1364eacc4c60568c13168fca49151e557552615e896",
+   "kind": "per_tile_json",
+   "reason_excluded": "bulky per-tile file (> 250 KB) left out to keep the repository below the < 20 MiB cap (single file cap < 10 MiB)",
+   "digest_repeated_in": [
+    "run_record.json"
+   ]
+  },
+  "bench/results/2026-12-17-1-19-v11-locked-reread/predictions_index.json": {
+   "bytes": 256628,
+   "sha256": "ec8cd5d343c2b0fbed4f3766aa0072e7b83a91d05403b1c585e5128a38b32d73",
+   "kind": "per_tile_json",
+   "reason_excluded": "bulky per-tile file (> 250 KB) left out to keep the repository below the < 20 MiB cap (single file cap < 10 MiB)",
+   "digest_repeated_in": [
+    "locked_reread_summary.json",
+    "notes_addendum_sha256.json",
+    "predictions_sha256.json",
+    "run_record.json"
+   ]
+  },
+  "bench/results/2026-12-17-1-19-v11-locked-reread/predictions_morphometry.json": {
+   "bytes": 1317303,
+   "sha256": "53cc407c139ab4561dd3d5e5e8d84125e8719498dbe147410f99932dbd3afe6e",
+   "kind": "per_tile_json",
+   "reason_excluded": "bulky per-tile file (> 250 KB) left out to keep the repository below the < 20 MiB cap (single file cap < 10 MiB)",
+   "digest_repeated_in": [
+    "locked_reread_summary.json",
+    "notes_addendum_sha256.json",
+    "predictions_sha256.json",
+    "run_record.json"
+   ]
+  }
+ },
+ "protocol_amendments": {
+  "protocol_amendment_3": {
+   "public_path": "docs/protocols/protocol_amendment_3_v11_2026_12_16.md",
+   "public_bytes": 14544,
+   "public_sha256": "b4ab2ce33d7910f7b7f0c1cc1ecbd59076d3369698e97bbf50970b54d1e0ad8d",
+   "original_bytes": 14540,
+   "original_sha256": "54e76a3d580e6fafb1c79c4c76910588d1842a6e2bba8fb5fc6cdde20440c790",
+   "treatment": "sanitized",
+   "sanitization": {
+    "rule": "each reference to the private development branch of the source repository is replaced by origin/main_branch; no other byte is changed",
+    "replacements": 1
+   }
+  },
+  "protocol_amendment_3a": {
+   "public_path": "docs/protocols/protocol_amendment_3a_phase2_2026_12_17.md",
+   "public_bytes": 5091,
+   "public_sha256": "173f6efbf76f286b8e1e627e192154005d4a236a548a27e912c07b2f76881db3",
+   "original_bytes": 5087,
+   "original_sha256": "c72bf083c68186b0541a3992fd95096b5861052b5c5e502a52d45eb684aa9867",
+   "treatment": "sanitized",
+   "sanitization": {
+    "rule": "each reference to the private development branch of the source repository is replaced by origin/main_branch; no other byte is changed",
+    "replacements": 1
+   }
+  },
+  "protocol_amendment_3b": {
+   "public_path": "docs/protocols/protocol_amendment_3b_b1_1_2026_12_17.md",
+   "public_bytes": 4414,
+   "public_sha256": "8ee421c9f0a0e9e358332767d4ab9495801a39087aacd8d869cba967fce7c4a6",
+   "original_bytes": 4414,
+   "original_sha256": "8ee421c9f0a0e9e358332767d4ab9495801a39087aacd8d869cba967fce7c4a6",
+   "treatment": "verbatim"
+  },
+  "protocol_amendment_3c": {
+   "public_path": "docs/protocols/protocol_amendment_3c_locked_reread_2026_12_17.md",
+   "public_bytes": 9261,
+   "public_sha256": "a4b8441dba018c4b110b1137cd4da809dcc55a0ee3af123b750a3a9f24605c54",
+   "original_bytes": 9261,
+   "original_sha256": "a4b8441dba018c4b110b1137cd4da809dcc55a0ee3af123b750a3a9f24605c54",
+   "treatment": "verbatim"
+  }
+ },
+ "optional_torch": {
+  "needed_for": "GPU or checkpoint inference and training only; the tests and the Tier-1 replay run without it",
+  "licences_in_wheels": [
+   "BSD-3-Clause",
+   "Apache-2.0",
+   "BSL-1.0",
+   "MIT"
+  ],
+  "declared_in_optional_dependencies": false,
+  "reason": "the licence check of the export classifies installed metadata and cannot classify the compound licence of this package, so it is installed separately by the user"
+ },
+ "locked_reread": {
+  "split": "locked_dev (six SearchMaps), prior-exposed re-read",
+  "primary_arm": "B1.1-C",
+  "status": "FALSIFICATION_BAR_MET",
+  "pooled_bf1_5px": 0.7623202128739134,
+  "v0_1_0_pooled_bf1_5px": 0.6866636986219016,
+  "delta_pooled_bf1_5px": 0.07565651425201181,
+  "maps_won": 6,
+  "n_maps": 6,
+  "coverage": 0.8056826768778814,
+  "v0_1_0_coverage": 0.5387717674627904,
+  "strict_pointwise_bf1_5px": 0.6287196052932135,
+  "summary_path": "bench/results/2026-12-17-1-19-v11-locked-reread/locked_reread_summary.json",
+  "summary_sha256": "6f56fc232e1733778e78fc831d09b7fde1ffcdd7d709c279fbab35cf40dd169d"
+ },
+ "sealed_test": {
+  "a1_registration_status": "KILL",
+  "level_l2_met": false,
+  "sealed_test_excluded": true,
+  "sealed_test_touched": false,
+  "statement": "A1 = KILL -> L2 unmet -> sealed_test permanently excluded"
+ }
+}

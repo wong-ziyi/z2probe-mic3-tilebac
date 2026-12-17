@@ -1,0 +1,246 @@
+{
+ "access": {
+  "locked_dev": "ids from the static split only; no file opened (prior-exposed review data)",
+  "sealed_test": "ids from the static split only; never opened",
+  "tune": "all fitting, calibration and selection (this artifact)"
+ },
+ "by_defocus_stratum": {
+  "-10um": {
+   "blocks_packed_excl_ms0123": 149,
+   "blocks_packed_excl_ms013": 156,
+   "blocks_strict_excl_ms0123": 115,
+   "blocks_strict_excl_ms013": 122,
+   "cells": 25,
+   "cells_closed": 13,
+   "cells_complete": 12,
+   "cells_incomplete": 13,
+   "cells_open": 12,
+   "eligible_nm_excl_ms0123": 69839.5,
+   "eligible_nm_excl_ms013": 73227.5,
+   "eligible_rows_excl_ms0123": 32817,
+   "eligible_rows_excl_ms013": 34409,
+   "n_c_cells_with_block_excl_ms0123": 24,
+   "n_c_cells_with_block_excl_ms013": 25,
+   "overlap_arcs_ge256": 2,
+   "overlap_arcs_ge96": 6,
+   "overlap_arcs_partner_annotated_ge96": 5,
+   "overlap_replicated_blocks_packed": 5,
+   "rows_total": 40209
+  },
+  "-5um": {
+   "blocks_packed_excl_ms0123": 868,
+   "blocks_packed_excl_ms013": 933,
+   "blocks_strict_excl_ms0123": 658,
+   "blocks_strict_excl_ms013": 712,
+   "cells": 162,
+   "cells_closed": 77,
+   "cells_complete": 62,
+   "cells_incomplete": 100,
+   "cells_open": 85,
+   "eligible_nm_excl_ms0123": 408498.4,
+   "eligible_nm_excl_ms013": 437098.6,
+   "eligible_rows_excl_ms0123": 191950,
+   "eligible_rows_excl_ms013": 205389,
+   "n_c_cells_with_block_excl_ms0123": 145,
+   "n_c_cells_with_block_excl_ms013": 151,
+   "overlap_arcs_ge256": 25,
+   "overlap_arcs_ge96": 84,
+   "overlap_arcs_partner_annotated_ge96": 73,
+   "overlap_replicated_blocks_packed": 43,
+   "rows_total": 233302
+  }
+ },
+ "by_medium": {
+  "MOPSglu": {
+   "blocks_packed_excl_ms0123": 169,
+   "blocks_packed_excl_ms013": 183,
+   "blocks_strict_excl_ms0123": 128,
+   "blocks_strict_excl_ms013": 141,
+   "cells": 32,
+   "cells_closed": 10,
+   "cells_complete": 6,
+   "cells_incomplete": 26,
+   "cells_open": 22,
+   "eligible_nm_excl_ms0123": 79135.3,
+   "eligible_nm_excl_ms013": 86151.8,
+   "eligible_rows_excl_ms0123": 37185,
+   "eligible_rows_excl_ms013": 40482,
+   "n_c_cells_with_block_excl_ms0123": 28,
+   "n_c_cells_with_block_excl_ms013": 30,
+   "overlap_arcs_ge256": 5,
+   "overlap_arcs_ge96": 24,
+   "overlap_arcs_partner_annotated_ge96": 21,
+   "overlap_replicated_blocks_packed": 12,
+   "rows_total": 48517
+  },
+  "r2a": {
+   "blocks_packed_excl_ms0123": 848,
+   "blocks_packed_excl_ms013": 906,
+   "blocks_strict_excl_ms0123": 645,
+   "blocks_strict_excl_ms013": 693,
+   "cells": 155,
+   "cells_closed": 80,
+   "cells_complete": 68,
+   "cells_incomplete": 87,
+   "cells_open": 75,
+   "eligible_nm_excl_ms0123": 399202.6,
+   "eligible_nm_excl_ms013": 424174.3,
+   "eligible_rows_excl_ms0123": 187582,
+   "eligible_rows_excl_ms013": 199316,
+   "n_c_cells_with_block_excl_ms0123": 141,
+   "n_c_cells_with_block_excl_ms013": 146,
+   "overlap_arcs_ge256": 22,
+   "overlap_arcs_ge96": 66,
+   "overlap_arcs_partner_annotated_ge96": 57,
+   "overlap_replicated_blocks_packed": 36,
+   "rows_total": 224994
+  }
+ },
+ "conformal_audit": {
+  "caveat": "annotation-level upper bound: clutter, readability and geometry exclusions at M1 can only lower n_c",
+  "n_c_min_required": 99,
+  "n_c_pooled_10_maps": 169,
+  "n_c_pooled_10_maps_excl_ms013_only": 176,
+  "note": "NOT final pruning denominators. Annotation-level upper bounds counted before any MRC pixel is read. Exact per-membrane, per-mode N_final trial denominators are frozen at M1/M2 after real MRC readability, clutter and LWO DP evaluation, and only then is exact futility pruning enabled.",
+  "per_fold_label": "observed_screen_only",
+  "per_fold_n_c_calibration": [
+   30,
+   34,
+   39,
+   31,
+   35
+  ],
+  "pooled_alpha_min": 0.005882,
+  "pooled_status": "CONFORMAL_1PCT_RESOLVABLE",
+  "status": "M0_ANNOTATION_UPPER_BOUND_ESTIMATE"
+ },
+ "counts": {
+  "locked_dev": 6,
+  "sealed_test": 3,
+  "total": 19,
+  "tune": 10
+ },
+ "disjoint": true,
+ "ids_match_split_file": true,
+ "labels": {
+  "locked_dev": "dev_review_v2_prior_exposed",
+  "tune_summary": "selection_biased_tune_oof"
+ },
+ "m0_census_inputs_sha256": {
+  "aligned/seam_geometry_dev.json": "fd2b3483ac07e1d169d46a91597140609724ed196df92e103d31c8c80a66f338",
+  "annotations/dev_native_annotations.jsonl": "a7f4a27a41cf9e13648ca527e042725855df19db22eadac98b77e9612ea59ab1",
+  "index/mrc_metadata_dev.csv": "8cd5a0697af3a3b477cd94f837808854f4c4bfd3b09284020e0a909a9b4c0032",
+  "index/split_audit.json": "dc21c812e7b8efff7adeda329027a875db6de71185880b629d663fa091bc12cb",
+  "index/tile_overlaps_dev.csv": "b4ceb25288ea4dacfb2da9d8650ccbcc7703fca40344d0b956966146dfb3e7a3"
+ },
+ "media_tune": {
+  "20250629_005322": "r2a",
+  "20250629_135741": "r2a",
+  "20250630_014853": "r2a",
+  "20250630_020821": "r2a",
+  "20250630_025955": "r2a",
+  "20250630_031607": "r2a",
+  "20250630_040556": "r2a",
+  "20250630_043322": "r2a",
+  "20250630_200447": "MOPSglu",
+  "20250630_202817": "MOPSglu"
+ },
+ "partition": {
+  "locked_dev": [
+   "20250629_232628",
+   "20250630_013149",
+   "20250630_022609",
+   "20250630_024108",
+   "20250630_033356",
+   "20250630_035030"
+  ],
+  "sealed_test": [
+   "20250628_230339",
+   "20250629_122158",
+   "20250630_164602"
+  ],
+  "tune": [
+   "20250629_005322",
+   "20250629_135741",
+   "20250630_014853",
+   "20250630_020821",
+   "20250630_025955",
+   "20250630_031607",
+   "20250630_040556",
+   "20250630_043322",
+   "20250630_200447",
+   "20250630_202817"
+  ]
+ },
+ "roboflow_leakage_audit": {
+  "source": "index/split_audit.json",
+  "supplied_valid_quarantined": true,
+  "train_vs_valid": {
+   "1024p-COCO": {
+    "overlapping_tiles": [
+     "Tile_29481227_4",
+     "Tile_30528770_13",
+     "Tile_30530973_26"
+    ],
+    "train_parents": 16,
+    "train_tiles": 210,
+    "valid_parents": 8,
+    "valid_parents_in_train": 8,
+    "valid_tiles": 18,
+    "valid_tiles_in_train": 3
+   },
+   "2048p-COCO": {
+    "overlapping_tiles": [
+     "Tile_29481227_4",
+     "Tile_30528770_13",
+     "Tile_30530973_26"
+    ],
+    "train_parents": 16,
+    "train_tiles": 210,
+    "valid_parents": 8,
+    "valid_parents_in_train": 8,
+    "valid_tiles": 18,
+    "valid_tiles_in_train": 3
+   },
+   "640p-COCO": {
+    "overlapping_tiles": [
+     "Tile_29481227_4",
+     "Tile_30528770_13",
+     "Tile_30530973_26"
+    ],
+    "train_parents": 16,
+    "train_tiles": 210,
+    "valid_parents": 8,
+    "valid_parents_in_train": 8,
+    "valid_tiles": 18,
+    "valid_tiles_in_train": 3
+   }
+  },
+  "verdict": "the supplied Roboflow 'valid' export shares parent SearchMaps with 'train'; it is quarantined and never used. The split is by whole SearchMap."
+ },
+ "schema": "tb_1_19_leak_free_split_summary_v1",
+ "split_schema": "split_1_19_v2",
+ "split_sha256": "2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9",
+ "tune_groups": [
+  [
+   "20250630_200447",
+   "20250629_005322"
+  ],
+  [
+   "20250630_202817",
+   "20250630_043322"
+  ],
+  [
+   "20250630_025955",
+   "20250630_020821"
+  ],
+  [
+   "20250630_031607",
+   "20250630_014853"
+  ],
+  [
+   "20250629_135741",
+   "20250630_040556"
+  ]
+ ]
+}

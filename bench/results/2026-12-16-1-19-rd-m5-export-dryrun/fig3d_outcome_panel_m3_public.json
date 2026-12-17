@@ -1,0 +1,1823 @@
+{
+  "break_count": null,
+  "cohort": {
+    "H_d_median": 0.4293929691146859,
+    "H_d_nm_median": 13.62503688198457,
+    "anomalies": {
+      "length_nm_median": null,
+      "max_excess_nm_median": null,
+      "n_cells_with_segment": 0,
+      "n_segments": 0,
+      "rule": "d_peri > cell median + 3 MAD over >= 24 rows (51 nm)"
+    },
+    "coverage_median": 0.9722222222222222,
+    "d_peri_cell_iqr_nm": [
+      28.973142410576845,
+      32.85051776996322
+    ],
+    "d_peri_median_nm": 30.629752681320205,
+    "fringe_width": {
+      "label": "apparent fringe width (CTF-dominated)",
+      "median_nm": {
+        "IM": 6.008625722894577,
+        "OM": 6.0862993192568915
+      },
+      "relative_spread_median": {
+        "IM": 0.42053693323058666,
+        "OM": 0.41941706593491623
+      }
+    },
+    "jitter_2px": {
+      "H_d_abs_delta_max": 0.07589525415263404,
+      "d_peri_abs_delta_p90_nm": 21.281499999999998,
+      "kappa_102_rel_delta_median": 0.49602311890207135,
+      "stability_nm": 0.0,
+      "survival_fraction_25pct": 1.0
+    },
+    "kappa_abs_median_per_nm": {
+      "102": 0.004160180717347774,
+      "204": 0.00181400956416805,
+      "51": 0.016841387807118236
+    },
+    "kappa_sensitivity_rank_correlation_with_102nm": {
+      "204": 0.3628890282510635,
+      "51": 0.49264066974438797
+    },
+    "n_cells": 147,
+    "n_maps": 10,
+    "n_units": 855,
+    "n_valid_rows": 79694,
+    "ordering_error_fraction_median": 0.027777777777777776
+  },
+  "colocalization": {
+    "break_colocalization": {
+      "jaccard": null,
+      "status": "NA_NO_EXECUTED_DETECTOR"
+    },
+    "geometry_exclusion": {
+      "caveat": "both paths come from one coupled DP per block, so this overlap describes the exclusion rule and carries no biological reading",
+      "definition": "rows of MS4-excluded blocks of IM against OM on the packed-block rows of one cell; circular-shift null along the supported rows (all shifts, at most 9999)",
+      "jaccard_median": 0.2,
+      "n_cells": 169,
+      "n_cells_p_le_0.05": 16,
+      "n_cells_scored": 160,
+      "n_cells_tested": 160,
+      "null_mean_median": 0.19537464323447934,
+      "p_value_is_diagnostic_only": true,
+      "p_value_use": "diagnostic_mode of morphometry.im_om_colocalization: no detector is qualified, so the p-values are diagnostic only and support no inference"
+    },
+    "label": "selection_biased_tune_oof"
+  },
+  "config": "M20",
+  "confound_checks": [
+    {
+      "id": "F1_defocus",
+      "status": "not_evaluable_null_primary"
+    },
+    {
+      "id": "F2_dose_snr",
+      "status": "not_evaluable_null_primary"
+    },
+    {
+      "id": "F3_seam_proximity",
+      "status": "not_evaluable_null_primary"
+    },
+    {
+      "id": "F4_polygon_offset_jitter",
+      "status": "not_evaluable_null_primary"
+    },
+    {
+      "id": "F5_border_proximity",
+      "status": "not_evaluable_null_primary"
+    },
+    {
+      "id": "F6_media_clustering",
+      "status": "pass"
+    }
+  ],
+  "continuity": {
+    "IM": {
+      "C_hi": null,
+      "C_lo": null,
+      "break_count": null,
+      "l_min_status": "L_min unresolved",
+      "n_cells": 187,
+      "n_cells_with_192_row_ms6_block": 160,
+      "n_with_bounds": 0,
+      "reasons": {
+        "no_executed_detector": 187
+      }
+    },
+    "OM": {
+      "C_hi": null,
+      "C_lo": null,
+      "break_count": null,
+      "l_min_status": "L_min unresolved",
+      "n_cells": 187,
+      "n_cells_with_192_row_ms6_block": 161,
+      "n_with_bounds": 0,
+      "reasons": {
+        "no_executed_detector": 187
+      }
+    },
+    "detector_executed": false,
+    "label": "selection_biased_tune_oof",
+    "wording": "observed fringe-contrast continuity"
+  },
+  "d_peri_repeatability_label": "UNRESOLVED (descriptive only under frozen Rule 3; L1-as-frozen)",
+  "diagnostics_summary": {
+    "arcs_passing_qc": 43,
+    "arcs_tested": 76,
+    "cells_built": 70,
+    "gating": false,
+    "gpu_h": 0.0,
+    "inputs": {
+      "S10": {
+        "path": "bench/results/2026-12-16-1-19-rd-m3-tracks-r1-s10/track_s_summary.json",
+        "present": true,
+        "sha256": "d8f08e8d27f17991bbf9aac8bfc8c437ec84b29d2b57f6ab165d2103fc950829"
+      },
+      "S11": {
+        "path": "bench/results/2026-12-16-1-19-rd-m3-tracks-r1-s11/track_s_summary.json",
+        "present": true,
+        "sha256": "3bce971010ec9f1a7f13c2ece3f3a2af921fbf757d69d1edf7d6c8b37eb5e409"
+      },
+      "exploration": {
+        "path": "bench/results/2026-12-16-1-19-rd-m0/exploration_space.yaml",
+        "present": true,
+        "sha256": "4b6728ae53a49f9e970756026bfb448ea390704a1c9edb6856fe6c3f7f4fc837"
+      },
+      "morph": {
+        "path": "bench/results/2026-12-16-1-19-rd-m3-morph-v2/m3_morph_summary.json",
+        "present": true,
+        "sha256": "470b8cc1e442c00dbcbfc535d64370e2e60c82b6c319a00a74a04ccb8805e968"
+      },
+      "profile": {
+        "path": "bench/results/2026-12-16-1-19-rd-m3-tracks-prof/run_record.json",
+        "present": true,
+        "sha256": "68ad13b7dd4abd9041c8cfd11c94af146eda923e9209a3c7d1213c1866b20077"
+      },
+      "split": {
+        "path": "bench/results/2026-12-16-1-19-rd-m0/split_1_19_v2.json",
+        "present": true,
+        "sha256": "2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9"
+      }
+    },
+    "label": "selection_biased_tune_oof",
+    "maps": [
+      "20250629_005322",
+      "20250629_135741",
+      "20250630_014853",
+      "20250630_020821",
+      "20250630_025955",
+      "20250630_031607",
+      "20250630_040556",
+      "20250630_043322",
+      "20250630_200447",
+      "20250630_202817"
+    ],
+    "note": "descriptive and tune-only; no frozen threshold, gate or claim level is changed by this run",
+    "overlap_pairs": 1560,
+    "pixel_nm": 2.12815,
+    "prior_only_d_peri_null": {
+      "MAE_pair_nm": 0.0,
+      "P90_pair_nm": 0.0,
+      "comparison_with_morph_summary": {
+        "MAE_pair_nm": {
+          "m20_snapped": 3.0583791856960154,
+          "prior_only": 0.0
+        },
+        "P90_pair_nm": {
+          "m20_snapped": 5.969308611196593,
+          "prior_only": 0.0
+        },
+        "n_maps": {
+          "m20_snapped": 10,
+          "prior_only": 10
+        },
+        "n_paired_units": {
+          "m20_snapped": 40,
+          "prior_only": 43
+        },
+        "rank_correlation": {
+          "m20_snapped": 0.7065666041275798,
+          "prior_only": 1.0
+        }
+      },
+      "cycle": "Cycle-7 1b",
+      "definition": "u_OM = u_IM = 0 in both exposures: d_peri_px = -im_offset of the annotated prior contour; valid rows need finite OM and IM ribbons across the searched band (+/- 9 px) and a positive separation; view F is the prior contour moved by (dx_est, dy_est) of the withheld-landmark estimate; pairing and evaluation by morphometry.paired_units / evaluate_paired_morphometry",
+      "frozen_floor": {
+        "min_maps": 4,
+        "min_paired_units": 30,
+        "note": "floors and bounds are quoted for context only; this entry has no pass state"
+      },
+      "gating": false,
+      "interpretation": "prior-only paired d_peri: MAE 0.000 nm, P90 0.000 nm, rank correlation 1.000 over 43 arcs on 10 maps; both exposures read the annotated separation of one shared contour on the same rows, so this agreement holds by construction and carries no image evidence. Pixel snapping (M20, same arcs, recomputed here) moves the arc value by a median of 2.521 nm from the prior and gives MAE 3.058 nm, P90 5.969  [...]",
+      "label": "selection_biased_tune_oof",
+      "m20_MAE_pair_nm": 3.0583791856960154,
+      "m20_from_morph_summary": {
+        "by_unit": {
+          "arc": {
+            "n_keys": 6
+          },
+          "block_192": {
+            "n_keys": 6
+          },
+          "segment_48": {
+            "n_keys": 6
+          }
+        },
+        "config": "M20",
+        "n_arcs": 43,
+        "smoke": false,
+        "source": "bench/results/2026-12-16-1-19-rd-m3-morph-v2/m3_morph_summary.json",
+        "tier": "all_both_view_qc"
+      },
+      "m20_rank_correlation": 0.7065666041275798,
+      "m20_recomputed_same_arcs": {
+        "by_unit": {
+          "arc": {
+            "n_keys": 7
+          },
+          "block_192": {
+            "n_keys": 7
+          },
+          "segment_48": {
+            "n_keys": 7
+          }
+        },
+        "config": "M20"
+      },
+      "n_arcs": 43,
+      "n_maps": 10,
+      "n_maps_scanned": 10,
+      "n_paired_units": 43,
+      "prior_only": {
+        "by_unit": {
+          "arc": {
+            "n_keys": 7
+          },
+          "block_192": {
+            "n_keys": 7
+          },
+          "segment_48": {
+            "n_keys": 7
+          }
+        },
+        "non_independent_units": [
+          "block_192",
+          "segment_48"
+        ]
+      },
+      "rank_correlation": 1.0,
+      "snap_shift_vs_prior": {
+        "median_abs_snap_shift_F_nm": 1.321864311537249,
+        "median_abs_snap_shift_T_nm": 2.5206349520266755,
+        "median_signed_snap_shift_F_nm": 0.8519914043996923,
+        "median_signed_snap_shift_T_nm": 1.1687327201308175,
+        "n_arcs": 40,
+        "note": "snap shift = snapped M20 d_peri minus prior-only d_peri of the same arc; its T against F rank correlation is the part of the M20 agreement that the shared contour does not supply",
+        "rank_correlation_prior_vs_snapped_F": 0.8097560975609757,
+        "rank_correlation_prior_vs_snapped_T": 0.7337711069418388,
+        "rank_correlation_snap_shift_T_vs_F": 0.23395872420262667
+      },
+      "status": "UNRESOLVED (descriptive only under frozen Rule 3; L1-as-frozen)"
+    },
+    "r1_eval_maps": [
+      "20250629_005322",
+      "20250630_043322",
+      "20250630_200447",
+      "20250630_202817"
+    ],
+    "registration_search_window_null": {
+      "cycle": "Cycle-7 1b + Cycle-8 #1",
+      "decision_rule": {
+        "alpha": 0.05,
+        "margin_px": 1.0,
+        "text": "not measurable unless the observed median is more than 1 px below the null median and the one-sided p-value is below 0.05"
+      },
+      "gating": false,
+      "interpretation": "observed per-arc residual median 6.06 px is below the mismatched-partner null median 9.08 px by 3.02 px (Mann-Whitney p 0.0021, 43 against 43 arcs), so it is distinguishable from the search-window null; it stays above the rule-3 limits, two landmarks of one arc differ by a median of 9.58 px, and rule 3 stays FAILED; known-shift synthetic recovery at matched noise: median estimate error 0.17 px",
+      "label": "selection_biased_tune_oof",
+      "mannwhitney_p_obs_lt_null": 0.002125935706044585,
+      "mismatched_partner_null": {
+        "definition": "each arc keeps its earlier-view crop and masks; the later-view crop is a window of the same shape around the overlap location of another arc (its later tile), so the two crops share no specimen content; the estimator and its +/- 8 px search are unchanged",
+        "est_peak_snr_median": 9.756788669953714,
+        "full_mismatched_pair": {
+          "definition": "|pc_null - est_null|: landmark and estimate both from the mismatched pair",
+          "mannwhitney_p_obs_lt_null": 0.002125935706044585,
+          "n_landmarks": 81,
+          "per_arc_residual_px": {
+            "n_keys": 3
+          },
+          "rad_residual_px": {
+            "n_keys": 3
+          },
+          "residual_px": {
+            "n_keys": 3
+          },
+          "signed_rad_px_median": 1.1025061228567061,
+          "signed_tan_px_median": 0.1467273099478142,
+          "tan_residual_px": {
+            "n_keys": 3
+          }
+        },
+        "landmark_only_shuffle": {
+          "definition": "|pc_null - est_obs|: mismatched landmark against the real estimate of the arc",
+          "mannwhitney_p_obs_lt_null": 0.011298922124619425,
+          "n_landmarks": 81,
+          "per_arc_residual_px": {
+            "n_keys": 3
+          },
+          "rad_residual_px": {
+            "n_keys": 3
+          },
+          "residual_px": {
+            "n_keys": 3
+          },
+          "signed_rad_px_median": -0.25724426206318896,
+          "signed_tan_px_median": 1.8054643317633503,
+          "tan_residual_px": {
+            "n_keys": 3
+          }
+        },
+        "landmark_peak_snr_median": 67.963615749679,
+        "n_arcs": 43,
+        "n_fitted_windows": 0,
+        "n_without_estimate": 0,
+        "pairing": {
+          "n": 43,
+          "partners": {
+            "n_items": 43
+          },
+          "same_map_pairs": 0,
+          "same_tile_pair_pairs": 0,
+          "seed": 119
+        },
+        "test": "Mann-Whitney U, one-sided (observed per-arc residuals smaller than the null), arcs as units; the two samples share the earlier-view crops, so the p-value is descriptive"
+      },
+      "n_arcs_measured": 43,
+      "n_arcs_passing_qc": 43,
+      "n_arcs_replication_checked": 43,
+      "n_arcs_tested": 76,
+      "n_maps": 10,
+      "null_median_px": 9.077216358143056,
+      "null_p90_px": 14.91628731972386,
+      "obs_median_px": 6.056107137486488,
+      "obs_p90_px": 14.344627279677217,
+      "observed": {
+        "est_peak_snr_median": 18.50941117488989,
+        "landmark_peak_snr_median": 87.60102167246806,
+        "n_arcs_le_2px": 9,
+        "n_landmarks": 81,
+        "pairwise_landmark_disagreement": {
+          "abs_residual_difference_px": {
+            "n_keys": 3
+          },
+          "n_arcs_with_2_or_more_landmarks": 29,
+          "n_pairs": 47,
+          "note": "the estimate cancels in the vector difference: two landmarks of one arc against each other",
+          "vector_px": {
+            "n_keys": 3
+          }
+        },
+        "per_arc_residual_px": {
+          "median": 6.056107137486488,
+          "n": 43,
+          "p90": 14.344627279677217
+        },
+        "rad_residual_px": {
+          "median": 2.3489854987711762,
+          "n": 81,
+          "p90": 9.016813799953386
+        },
+        "residual_px": {
+          "median": 7.506893363643095,
+          "n": 81,
+          "p90": 14.556184953125197
+        },
+        "signed_rad_px_median": 0.022404707461790352,
+        "signed_tan_px_median": -0.3327173882918969,
+        "tan_residual_px": {
+          "median": 4.31319535142283,
+          "n": 81,
+          "p90": 12.930217704267744
+        }
+      },
+      "replication_matches_library": true,
+      "residual_measurable_above_null": true,
+      "rule3_recomputed_on_these_arcs": {
+        "checks": {
+          "median_le_2px": false,
+          "n_arcs_ge_30": true,
+          "n_maps_ge_4": true,
+          "p90_le_5px": false
+        },
+        "median_px": 6.056107137486488,
+        "n_arcs_measured": 43,
+        "n_maps": 10,
+        "p90_px": 14.344627279677217,
+        "rule3_ok": false
+      },
+      "rule_3_note": "frozen rule 3 (withheld-landmark median <= 2 px, P90 <= 5 px, >= 30 arcs, >= 4 maps) failed at M1 and is not re-decided here; this entry cannot change it",
+      "rule_3_status": "FAILED",
+      "seed": 119,
+      "status": "RULE_3_FAILED_UNCHANGED",
+      "synthetic_known_shift": {
+        "arcs": [
+          "20250629_005322:Tile_29481339_12_c473_0:Tile_29481339_12>Tile_29481437_19:30",
+          "20250629_135741:Tile_29528931_36_c546_1:Tile_29528931_36>Tile_29529029_43:33",
+          "20250630_020821:Tile_30523582_27_c268_1:Tile_30523582_27>Tile_30523681_34:1235",
+          "20250630_020821:Tile_30523681_34_c610_0:Tile_30523681_34>Tile_30523695_35:31",
+          "20250630_025955:Tile_30526952_36_c278_1:Tile_30526952_36>Tile_30526967_37:1200",
+          "20250630_031607:Tile_30527721_18_c378_0:Tile_30527721_18>Tile_30527819_25:967",
+          "20250630_031607:Tile_30527847_27_c532_3:Tile_30527847_27>Tile_30527861_28:35",
+          "20250630_040556:Tile_30530618_1_c33_0:Tile_30530618_1>Tile_30530637_2:30",
+          "20250630_043322:Tile_30532557_18_c458_0:Tile_30532557_18>Tile_30532571_19:415",
+          "20250630_043322:Tile_30532724_30_c508_1:Tile_30532724_30>Tile_30532738_31:1274",
+          "20250630_200447:Tile_521282_5_c135_0:Tile_521282_5>Tile_521296_6:29",
+          "20250630_202817:Tile_522926_18_c310_0:Tile_522926_18>Tile_522941_19:128"
+        ],
+        "by_base": {
+          "lowpass_crop": {
+            "n_keys": 2
+          },
+          "raw_crop": {
+            "n_keys": 2
+          }
+        },
+        "caveat": "with base raw_crop the noise already in the crop moves with the content and acts as extra texture, so that base is an optimistic bound; base lowpass_crop (Gaussian 2 px) removes most of it first. A synthetic pair has no specimen change, drift or distortion between views",
+        "definition": "real earlier-view crops with the real arc geometry; view F = the crop moved by a known (dx, dy) with linear interpolation; independent zero-mean Gaussian noise of the measured per-exposure s.d. is added to both views; registration.measure_withheld_landmark_residual runs unchanged (prior shift 0)",
+        "max_arcs": 12,
+        "n_arcs": 12,
+        "shifts_xy_px": [
+          {
+            "n_items": 2
+          },
+          {
+            "n_items": 2
+          },
+          {
+            "n_items": 2
+          },
+          {
+            "n_items": 2
+          },
+          {
+            "n_items": 2
+          }
+        ],
+        "sigma_noise_median": 53.61427690857998
+      }
+    },
+    "s0_matched_fold_parity": {
+      "coverage_matches_rule2_retention_path": true,
+      "coverage_matches_rule2_retention_path_by_stratum": {
+        "IM": true,
+        "OM": true,
+        "pooled": true
+      },
+      "coverage_rule2_retention_path": {
+        "IM": {
+          "eligible_rows_covered": 44160,
+          "retention": 0.5234149983998863,
+          "total_eligible_rows": 84369
+        },
+        "OM": {
+          "eligible_rows_covered": 50880,
+          "retention": 0.6030651068520428,
+          "total_eligible_rows": 84369
+        },
+        "pooled": {
+          "eligible_rows_covered": 95040,
+          "retention": 0.5632400526259645,
+          "total_eligible_rows": 168738
+        }
+      },
+      "cycle": "Cycle-7 1a",
+      "definition": "coupled cut DP (b = 24, search +/- 8 px) on the packed 192-row blocks; a row is covered when its block passes the M1 first-match status; reference = annotated prior contour on the eligible rows",
+      "gating": false,
+      "interpretation": "prior-corridor S0 vs whole-tile S1 is not like-for-like; S10 and S11 not admitted at R1 (0.425 GPU-h incl. profiling, 1 seed, 4 maps), S12/Detectron2/StructN2V not_run",
+      "label": "selection_biased_tune_oof",
+      "maps": [
+        "20250629_005322",
+        "20250630_043322",
+        "20250630_200447",
+        "20250630_202817"
+      ],
+      "maps_with_s0_rows": [
+        "20250629_005322",
+        "20250630_043322",
+        "20250630_200447",
+        "20250630_202817"
+      ],
+      "n_maps": 4,
+      "not_like_for_like": "S0 predicts only inside the corridor of the annotated prior contour (precision is near 1 by construction, the displacement is bounded by the DP search range); the learned arms trace whole tiles and are charged every false-positive point near a cell. The matched maps remove the map-mix difference, not this one.",
+      "packed_rows_outside_eligible": 0,
+      "reference_kind": "prior_contour_eligible_rows",
+      "s0": {
+        "macro_average": {
+          "IM": {
+            "n_keys": 8
+          },
+          "OM": {
+            "n_keys": 8
+          },
+          "pooled": {
+            "n_keys": 8
+          }
+        },
+        "media_disparity_bf1_5px": {
+          "by_medium": {
+            "n_keys": 2
+          },
+          "mean_by_medium": {
+            "n_keys": 2
+          },
+          "note": "two maps per medium at most; descriptive, medium and SearchMap are confounded",
+          "r2a_minus_MOPSglu": 0.015459389088810505
+        },
+        "per_map": {
+          "20250629_005322": {
+            "n_keys": 3
+          },
+          "20250630_043322": {
+            "n_keys": 3
+          },
+          "20250630_200447": {
+            "n_keys": 3
+          },
+          "20250630_202817": {
+            "n_keys": 3
+          }
+        },
+        "per_map_media": {
+          "20250629_005322": "r2a",
+          "20250630_043322": "r2a",
+          "20250630_200447": "MOPSglu",
+          "20250630_202817": "MOPSglu"
+        },
+        "pooled": {
+          "IM": {
+            "n_keys": 12
+          },
+          "OM": {
+            "n_keys": 12
+          },
+          "pooled": {
+            "n_keys": 12
+          }
+        }
+      },
+      "s0_bf1_5px_macro": 0.7116753174492354,
+      "s0_bf1_5px_pooled": 0.7126636994403969,
+      "s0_coverage_pooled": 0.5632400526259645,
+      "s0_paired_bf1_5px": 0.7425421063635386,
+      "s0_paired_overlap": {
+        "caveat": "both exposures are traced along the same annotated contour (the later one moved by the overlap-table shift, which is not refined) within the DP search range, while the learned arms trace freely; the paired values of S0 and of the learned arms are therefore not like-for-like either",
+        "definition": "per overlap arc of the matched maps and per membrane: the S0 DP curve of the later exposure (prior contour moved by the overlap-table shift, mapped back by it) against the S0 DP curve of the earlier exposure; a row is covered when both wide ribbons are finite and its path is within 6 px of the prior; metric code and tolerance as for the learned arms",
+        "metrics": {
+          "IM": {
+            "n_keys": 13
+          },
+          "OM": {
+            "n_keys": 13
+          },
+          "pooled": {
+            "n_keys": 13
+          }
+        },
+        "n_arcs": 28,
+        "n_arcs_equals_track_s": {
+          "S10": true,
+          "S11": true
+        },
+        "n_paired_curves": 56
+      },
+      "s10_bf1_5px": 0.2822744972469217,
+      "s10_paired_bf1_5px": 0.461781957446166,
+      "s11_bf1_5px": 0.4908218817325793,
+      "s11_paired_bf1_5px": 0.5278738695531398,
+      "status": "TRACK_S_CLOSED_R1_HEURISTIC_PRUNED",
+      "total_gpu_h_including_profiling": 0.4246784205569161,
+      "track_s": {
+        "S10": {
+          "arm": "S10",
+          "folds": {
+            "n_items": 2
+          },
+          "g3_admission": {
+            "n_keys": 2
+          },
+          "gpu_h": 0.16964893294705286,
+          "maps_eval": {
+            "n_items": 4
+          },
+          "paired_bf1_5px": 0.461781957446166,
+          "paired_n_arcs": 28,
+          "paired_n_curves": 56,
+          "per_map": {
+            "n_keys": 4
+          },
+          "r1_prune_label": "HEURISTIC_PRUNED",
+          "r1_prune_note": "resource heuristic, not a scientific rejection",
+          "run_status": "HEURISTIC_PRUNED",
+          "rung": "R1",
+          "s1": {
+            "n_keys": 3
+          },
+          "seed": 119,
+          "smoke": false
+        },
+        "S11": {
+          "arm": "S11",
+          "folds": {
+            "n_items": 2
+          },
+          "g3_admission": {
+            "n_keys": 2
+          },
+          "gpu_h": 0.2504439589712355,
+          "maps_eval": {
+            "n_items": 4
+          },
+          "paired_bf1_5px": 0.5278738695531398,
+          "paired_n_arcs": 28,
+          "paired_n_curves": 54,
+          "per_map": {
+            "n_keys": 4
+          },
+          "r1_prune_label": "HEURISTIC_PRUNED",
+          "r1_prune_note": "resource heuristic, not a scientific rejection",
+          "run_status": "HEURISTIC_PRUNED",
+          "rung": "R1",
+          "s1": {
+            "n_keys": 3
+          },
+          "seed": 119,
+          "smoke": false
+        },
+        "arms_not_run": [
+          "S12_skeleton_recall_or_cldice_if_fragmenting",
+          "optional_one_tier1_family",
+          "optional_fold_safe_structn2v"
+        ],
+        "gpu_h": {
+          "profiling_gpu_h": 0.004585528638627794,
+          "s10_gpu_h": 0.16964893294705286,
+          "s11_gpu_h": 0.2504439589712355
+        },
+        "note": "the R1 prune is a resource heuristic on 2 folds and 1 seed, not a scientific rejection; an arm without a run is not_run",
+        "reconciliation": {
+          "arms": {
+            "n_keys": 5
+          },
+          "arms_listed_in_exploration_space": {
+            "n_items": 5
+          },
+          "exploration_lists_all_five_arms": true,
+          "problems": {
+            "n_items": 0
+          }
+        },
+        "s11_log": {
+          "border_closures": 0,
+          "matched_only": {
+            "n_keys": 3
+          },
+          "matched_only_precision_5px": 0.8866254782111604,
+          "media_disparity": {
+            "n_keys": 4
+          },
+          "ordering_error": 0.0,
+          "per_map_bf1_5px": {
+            "n_keys": 4
+          }
+        },
+        "same_eval_maps_as_this_run": true,
+        "seeds": [
+          119
+        ]
+      }
+    },
+    "schema": "tb_1_19_m3_diagnostics_v1",
+    "seed": 119,
+    "smoke": false,
+    "split": "tune dev_fold 0-1",
+    "split_tag": "tune_oof (selection-biased)",
+    "stage": "m3_step2b",
+    "tiles_read_for_s0": 51,
+    "worker_task_cpu_s": 65.1
+  },
+  "figure": "fig3d_outcome_panel",
+  "g3_frozen": true,
+  "g4_level_derivation": {
+    "human_ratification": {
+      "classical_geometry_pass_ratified": true,
+      "mf05_mf06_residuals_acknowledged": true,
+      "null_primary_2se_convention_ratified": true,
+      "option1_l1_as_frozen_ratified": true,
+      "protocol_s10_clauses": {
+        "classical_geometry_pass": "Ratified 2026-12-16 10:20 JST after tune S0 metrics were observed and before any locked dev_fold 2-3 read. S0 fails Track S trigger thresholds on tune (BF1@5px 0.7047 < 0.75; coverage 0.5578 < 0.70) and is reported as such; no learned Track S arm was admitted (S10/S11 R1 HEURISTIC_PRUNED at 0.425 GPU-h incl. profiling). Classical geometry_pass := G1 Rule 1 AND G1 Rule 2 (>=50% eligible arc retention, both membranes) AND med_disp <= 5 px AND ordering_error <= 2% AND 0 border closures, recomputed on locked dev_fold 2-3 in the single M4 pass. Zero thresholds loosened (B-3). Both strict_level (L0) and ratified_level (L1) are dual-reported openly.",
+        "mf05_mf06_residuals": "CPython 3.12 sys.addaudithook stat/lstat and uninstallability trust-boundary residuals acknowledged and accepted for publication disclosure.",
+        "null_primary_2se_reporting_convention": "Ratified 2026-12-16 10:20 JST as a conservative reporting convention before G3_FROZEN: when the SearchMap-clustered primary polar-minus-lateral contrast is within 2 map SE of zero, relative-effect falsifiers F1..F5 are reported as not_evaluable_null_primary alongside the SearchMap-clustered effect, SE, minimum detectable difference (2 * map SE), and kappa@102nm physical measurement/support sanity note. F6 (exact 45 map-label permutations) is reported separately as exploratory.",
+        "option1_l1_as_frozen": "Option 1 ratified: L1-as-frozen (0 morphometry/Rule-3 amendments; d_peri paired repeatability remains UNRESOLVED/descriptive; sealed_test/ remains strictly locked and untouched)."
+      },
+      "ratified_at_iso": "2026-12-16T10:20:47+09:00",
+      "ratified_by": "project_maintainer",
+      "schema": "tb_1_19_human_ratification_v1",
+      "sealed_test_unlocked": false,
+      "status": "RATIFIED_IN_SESSION"
+    },
+    "m4_locked_read_allowed": true,
+    "ratified_level": "L1",
+    "strict_level": "L0"
+  },
+  "l_min_status": "UNRESOLVED",
+  "label": "selection_biased_tune_oof",
+  "labels": {
+    "H_d": "relative heterogeneity of d_peri, 1.4826 MAD / median",
+    "continuity": "observed fringe-contrast continuity",
+    "fringe_width": "apparent fringe width (CTF-dominated)",
+    "separation": "IM-OM fringe-centre separation d_peri (nm)"
+  },
+  "mf02": {
+    "statement": "potentially optimistic synthetic performance; biological sensitivity unknown",
+    "status": "UNRESOLVED"
+  },
+  "ms4_autopsy": {
+    "IM": {
+      "by_factor": {
+        "media": {
+          "MOPSglu": {
+            "n": 169,
+            "n_ms4": 74,
+            "rate": 0.4378698224852071
+          },
+          "r2a": {
+            "n": 848,
+            "n_ms4": 324,
+            "rate": 0.38207547169811323
+          }
+        },
+        "membrane": {
+          "IM": {
+            "n": 1017,
+            "n_ms4": 398,
+            "rate": 0.3913470993117011
+          }
+        },
+        "stratum": {
+          "-10um": {
+            "n": 149,
+            "n_ms4": 65,
+            "rate": 0.436241610738255
+          },
+          "-5um": {
+            "n": 868,
+            "n_ms4": 333,
+            "rate": 0.3836405529953917
+          }
+        }
+      },
+      "covariates": {
+        "edge_hit_fraction": {
+          "auc": 0.8090452261306532,
+          "median_ms4": 0.015625,
+          "median_other": 0.0,
+          "n": 1017,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 0,
+              "n_ms4": 0,
+              "rate": null
+            },
+            {
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 0,
+              "n_ms4": 0,
+              "rate": null
+            },
+            {
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 0,
+              "n_ms4": 0,
+              "rate": null
+            },
+            {
+              "hi": 1.0,
+              "lo": 0.0,
+              "n": 1017,
+              "n_ms4": 398,
+              "rate": 0.3913470993117011
+            }
+          ]
+        },
+        "eta": {
+          "auc": 0.589193950365722,
+          "median_ms4": 0.9997808193474973,
+          "median_other": 0.9996678297372062,
+          "n": 1017,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.9992495544392171,
+              "lo": 0.958266393170998,
+              "n": 254,
+              "n_ms4": 85,
+              "rate": 0.3346456692913386
+            },
+            {
+              "hi": 0.9997196663508466,
+              "lo": 0.9992495544392171,
+              "n": 254,
+              "n_ms4": 81,
+              "rate": 0.3188976377952756
+            },
+            {
+              "hi": 0.9998635238178173,
+              "lo": 0.9997196663508466,
+              "n": 254,
+              "n_ms4": 100,
+              "rate": 0.3937007874015748
+            },
+            {
+              "hi": 0.9999898374001068,
+              "lo": 0.9998635238178173,
+              "n": 255,
+              "n_ms4": 132,
+              "rate": 0.5176470588235295
+            }
+          ]
+        },
+        "flank_amplitude": {
+          "auc": 0.4555897419244851,
+          "median_ms4": 20.356248556840722,
+          "median_other": 21.971244135559086,
+          "n": 1017,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 15.843506974125926,
+              "lo": -11.672409530791498,
+              "n": 254,
+              "n_ms4": 113,
+              "rate": 0.4448818897637795
+            },
+            {
+              "hi": 21.42627259121501,
+              "lo": 15.843506974125926,
+              "n": 254,
+              "n_ms4": 101,
+              "rate": 0.39763779527559057
+            },
+            {
+              "hi": 26.967286411301657,
+              "lo": 21.42627259121501,
+              "n": 254,
+              "n_ms4": 97,
+              "rate": 0.38188976377952755
+            },
+            {
+              "hi": 53.04321902445328,
+              "lo": 26.967286411301657,
+              "n": 255,
+              "n_ms4": 87,
+              "rate": 0.3411764705882353
+            }
+          ]
+        },
+        "kappa_abs": {
+          "auc": 0.44188227080475073,
+          "median_ms4": 0.001455339955570243,
+          "median_other": 0.001575381149154811,
+          "n": 1017,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.0010315107419070853,
+              "lo": 3.8537615118749953e-13,
+              "n": 254,
+              "n_ms4": 114,
+              "rate": 0.44881889763779526
+            },
+            {
+              "hi": 0.0015315854325820537,
+              "lo": 0.0010315107419070853,
+              "n": 254,
+              "n_ms4": 101,
+              "rate": 0.39763779527559057
+            },
+            {
+              "hi": 0.0019669278457272016,
+              "lo": 0.0015315854325820537,
+              "n": 254,
+              "n_ms4": 100,
+              "rate": 0.3937007874015748
+            },
+            {
+              "hi": 0.0059995715366290845,
+              "lo": 0.0019669278457272016,
+              "n": 255,
+              "n_ms4": 83,
+              "rate": 0.3254901960784314
+            }
+          ]
+        },
+        "mean_abs_step": {
+          "auc": 0.7447191531161461,
+          "median_ms4": 0.03529411764705882,
+          "median_other": 0.023529411764705882,
+          "n": 1017,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.01568627450980392,
+              "lo": 0.0,
+              "n": 186,
+              "n_ms4": 31,
+              "rate": 0.16666666666666666
+            },
+            {
+              "hi": 0.027450980392156862,
+              "lo": 0.01568627450980392,
+              "n": 298,
+              "n_ms4": 67,
+              "rate": 0.22483221476510068
+            },
+            {
+              "hi": 0.0392156862745098,
+              "lo": 0.027450980392156862,
+              "n": 258,
+              "n_ms4": 114,
+              "rate": 0.4418604651162791
+            },
+            {
+              "hi": 0.08235294117647059,
+              "lo": 0.0392156862745098,
+              "n": 275,
+              "n_ms4": 186,
+              "rate": 0.6763636363636364
+            }
+          ]
+        },
+        "ms3_dist_px": {
+          "auc": 0.4977022977022977,
+          "median_ms4": 429.8248010023105,
+          "median_other": 538.2689257396341,
+          "n": 353,
+          "n_missing": 664,
+          "rate_by_quartile": [
+            {
+              "hi": 226.96709645745582,
+              "lo": 30.364136119682613,
+              "n": 88,
+              "n_ms4": 38,
+              "rate": 0.4318181818181818
+            },
+            {
+              "hi": 466.08186561694816,
+              "lo": 226.96709645745582,
+              "n": 88,
+              "n_ms4": 40,
+              "rate": 0.45454545454545453
+            },
+            {
+              "hi": 1789.437315436214,
+              "lo": 466.08186561694816,
+              "n": 88,
+              "n_ms4": 25,
+              "rate": 0.2840909090909091
+            },
+            {
+              "hi": 4287.126172046307,
+              "lo": 1789.437315436214,
+              "n": 89,
+              "n_ms4": 40,
+              "rate": 0.449438202247191
+            }
+          ]
+        }
+      },
+      "definition": "abs(dp_offset) > 6 px",
+      "m1_v3_status_counts": {
+        "MS4_DP_OFFSET": 398,
+        "OK": 619
+      },
+      "matches_m1_v3": true,
+      "max_abs_offset_histogram": {
+        "0": 4,
+        "1": 33,
+        "2": 76,
+        "3": 124,
+        "4": 128,
+        "5": 109,
+        "6": 145,
+        "7": 152,
+        "8": 246
+      },
+      "n_blocks": 1017,
+      "n_ms4": 398,
+      "n_undetermined": 0,
+      "ranking": [
+        "edge_hit_fraction",
+        "mean_abs_step",
+        "eta",
+        "kappa_abs",
+        "flank_amplitude",
+        "ms3_dist_px"
+      ],
+      "rate": 0.3913470993117011,
+      "status_counts": {
+        "MS4_DP_OFFSET": 398,
+        "OK": 619
+      }
+    },
+    "OM": {
+      "by_factor": {
+        "media": {
+          "MOPSglu": {
+            "n": 169,
+            "n_ms4": 51,
+            "rate": 0.30177514792899407
+          },
+          "r2a": {
+            "n": 848,
+            "n_ms4": 279,
+            "rate": 0.3290094339622642
+          }
+        },
+        "membrane": {
+          "OM": {
+            "n": 1017,
+            "n_ms4": 330,
+            "rate": 0.32448377581120946
+          }
+        },
+        "stratum": {
+          "-10um": {
+            "n": 149,
+            "n_ms4": 49,
+            "rate": 0.3288590604026846
+          },
+          "-5um": {
+            "n": 868,
+            "n_ms4": 281,
+            "rate": 0.32373271889400923
+          }
+        }
+      },
+      "covariates": {
+        "edge_hit_fraction": {
+          "auc": 0.806060606060606,
+          "median_ms4": 0.015625,
+          "median_other": 0.0,
+          "n": 1017,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 0,
+              "n_ms4": 0,
+              "rate": null
+            },
+            {
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 0,
+              "n_ms4": 0,
+              "rate": null
+            },
+            {
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 0,
+              "n_ms4": 0,
+              "rate": null
+            },
+            {
+              "hi": 1.0,
+              "lo": 0.0,
+              "n": 1017,
+              "n_ms4": 330,
+              "rate": 0.32448377581120946
+            }
+          ]
+        },
+        "eta": {
+          "auc": 0.5582682722420713,
+          "median_ms4": 0.9997428224947938,
+          "median_other": 0.9996757235114597,
+          "n": 1017,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.9992181779074595,
+              "lo": 0.95307972357288,
+              "n": 254,
+              "n_ms4": 65,
+              "rate": 0.2559055118110236
+            },
+            {
+              "hi": 0.9996963350659014,
+              "lo": 0.9992181779074595,
+              "n": 254,
+              "n_ms4": 87,
+              "rate": 0.3425196850393701
+            },
+            {
+              "hi": 0.9998609586907723,
+              "lo": 0.9996963350659014,
+              "n": 254,
+              "n_ms4": 77,
+              "rate": 0.3031496062992126
+            },
+            {
+              "hi": 1.0000029134580357,
+              "lo": 0.9998609586907723,
+              "n": 255,
+              "n_ms4": 101,
+              "rate": 0.396078431372549
+            }
+          ]
+        },
+        "flank_amplitude": {
+          "auc": 0.4436460676635349,
+          "median_ms4": 21.705857830785277,
+          "median_other": 22.634095229918625,
+          "n": 1017,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 16.250248376564034,
+              "lo": -3.8494892690755655,
+              "n": 254,
+              "n_ms4": 99,
+              "rate": 0.38976377952755903
+            },
+            {
+              "hi": 22.36939943979269,
+              "lo": 16.250248376564034,
+              "n": 254,
+              "n_ms4": 78,
+              "rate": 0.30708661417322836
+            },
+            {
+              "hi": 28.163853566728697,
+              "lo": 22.36939943979269,
+              "n": 254,
+              "n_ms4": 84,
+              "rate": 0.33070866141732286
+            },
+            {
+              "hi": 51.46814958209602,
+              "lo": 28.163853566728697,
+              "n": 255,
+              "n_ms4": 69,
+              "rate": 0.27058823529411763
+            }
+          ]
+        },
+        "kappa_abs": {
+          "auc": 0.4980900710158352,
+          "median_ms4": 0.0015206718936262476,
+          "median_other": 0.0015395257680776632,
+          "n": 1017,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.0010315107419070853,
+              "lo": 3.8537615118749953e-13,
+              "n": 254,
+              "n_ms4": 79,
+              "rate": 0.3110236220472441
+            },
+            {
+              "hi": 0.0015315854325820537,
+              "lo": 0.0010315107419070853,
+              "n": 254,
+              "n_ms4": 89,
+              "rate": 0.35039370078740156
+            },
+            {
+              "hi": 0.0019669278457272016,
+              "lo": 0.0015315854325820537,
+              "n": 254,
+              "n_ms4": 82,
+              "rate": 0.3228346456692913
+            },
+            {
+              "hi": 0.0059995715366290845,
+              "lo": 0.0019669278457272016,
+              "n": 255,
+              "n_ms4": 80,
+              "rate": 0.3137254901960784
+            }
+          ]
+        },
+        "mean_abs_step": {
+          "auc": 0.7729257641921398,
+          "median_ms4": 0.03529411764705882,
+          "median_other": 0.0196078431372549,
+          "n": 1017,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.01568627450980392,
+              "lo": 0.0,
+              "n": 233,
+              "n_ms4": 22,
+              "rate": 0.0944206008583691
+            },
+            {
+              "hi": 0.023529411764705882,
+              "lo": 0.01568627450980392,
+              "n": 193,
+              "n_ms4": 31,
+              "rate": 0.16062176165803108
+            },
+            {
+              "hi": 0.03529411764705882,
+              "lo": 0.023529411764705882,
+              "n": 297,
+              "n_ms4": 91,
+              "rate": 0.3063973063973064
+            },
+            {
+              "hi": 0.07450980392156863,
+              "lo": 0.03529411764705882,
+              "n": 294,
+              "n_ms4": 186,
+              "rate": 0.6326530612244898
+            }
+          ]
+        },
+        "ms3_dist_px": {
+          "auc": 0.44777509486029665,
+          "median_ms4": 390.442543873398,
+          "median_other": 528.5512324883705,
+          "n": 353,
+          "n_missing": 664,
+          "rate_by_quartile": [
+            {
+              "hi": 226.96709645745582,
+              "lo": 30.364136119682613,
+              "n": 88,
+              "n_ms4": 36,
+              "rate": 0.4090909090909091
+            },
+            {
+              "hi": 466.08186561694816,
+              "lo": 226.96709645745582,
+              "n": 88,
+              "n_ms4": 34,
+              "rate": 0.38636363636363635
+            },
+            {
+              "hi": 1789.437315436214,
+              "lo": 466.08186561694816,
+              "n": 88,
+              "n_ms4": 28,
+              "rate": 0.3181818181818182
+            },
+            {
+              "hi": 4287.126172046307,
+              "lo": 1789.437315436214,
+              "n": 89,
+              "n_ms4": 32,
+              "rate": 0.3595505617977528
+            }
+          ]
+        }
+      },
+      "definition": "abs(dp_offset) > 6 px",
+      "m1_v3_status_counts": {
+        "MS4_DP_OFFSET": 330,
+        "OK": 687
+      },
+      "matches_m1_v3": true,
+      "max_abs_offset_histogram": {
+        "0": 3,
+        "1": 70,
+        "2": 124,
+        "3": 119,
+        "4": 119,
+        "5": 126,
+        "6": 126,
+        "7": 128,
+        "8": 202
+      },
+      "n_blocks": 1017,
+      "n_ms4": 330,
+      "n_undetermined": 0,
+      "ranking": [
+        "edge_hit_fraction",
+        "mean_abs_step",
+        "eta",
+        "flank_amplitude",
+        "ms3_dist_px",
+        "kappa_abs"
+      ],
+      "rate": 0.32448377581120946,
+      "status_counts": {
+        "MS4_DP_OFFSET": 330,
+        "OK": 687
+      }
+    },
+    "block_rows_with_flanks": 256,
+    "covariates": [
+      "kappa_abs",
+      "edge_hit_fraction",
+      "mean_abs_step",
+      "ms3_dist_px",
+      "eta",
+      "flank_amplitude"
+    ],
+    "cross_tab_om_im": {
+      "OM_ms4__IM_ms4": 142,
+      "OM_ms4__IM_other": 188,
+      "OM_other__IM_ms4": 256,
+      "OM_other__IM_other": 431
+    },
+    "dp_rows_read_per_block": 16,
+    "label": "selection_biased_tune_oof",
+    "note": "Descriptive ranking of associations with abs(dp_offset) > 6 px; it does not identify a cause. The cut DP reads only the rows outside H = core (+) 24 (2 x 8 rows per block) and crosses H on a straight line, so one off-prior end segment moves the whole block.",
+    "pooled": {
+      "by_factor": {
+        "media": {
+          "MOPSglu": {
+            "n": 338,
+            "n_ms4": 125,
+            "rate": 0.3698224852071006
+          },
+          "r2a": {
+            "n": 1696,
+            "n_ms4": 603,
+            "rate": 0.3555424528301887
+          }
+        },
+        "membrane": {
+          "IM": {
+            "n": 1017,
+            "n_ms4": 398,
+            "rate": 0.3913470993117011
+          },
+          "OM": {
+            "n": 1017,
+            "n_ms4": 330,
+            "rate": 0.32448377581120946
+          }
+        },
+        "stratum": {
+          "-10um": {
+            "n": 298,
+            "n_ms4": 114,
+            "rate": 0.3825503355704698
+          },
+          "-5um": {
+            "n": 1736,
+            "n_ms4": 614,
+            "rate": 0.35368663594470046
+          }
+        }
+      },
+      "covariates": {
+        "edge_hit_fraction": {
+          "auc": 0.8076923076923077,
+          "median_ms4": 0.015625,
+          "median_other": 0.0,
+          "n": 2034,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 0,
+              "n_ms4": 0,
+              "rate": null
+            },
+            {
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 0,
+              "n_ms4": 0,
+              "rate": null
+            },
+            {
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 0,
+              "n_ms4": 0,
+              "rate": null
+            },
+            {
+              "hi": 1.0,
+              "lo": 0.0,
+              "n": 2034,
+              "n_ms4": 728,
+              "rate": 0.3579154375614553
+            }
+          ]
+        },
+        "eta": {
+          "auc": 0.574182134863605,
+          "median_ms4": 0.9997679591209014,
+          "median_other": 0.9996724384570777,
+          "n": 2034,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.9992402972904891,
+              "lo": 0.95307972357288,
+              "n": 509,
+              "n_ms4": 149,
+              "rate": 0.29273084479371314
+            },
+            {
+              "hi": 0.9997136797232995,
+              "lo": 0.9992402972904891,
+              "n": 508,
+              "n_ms4": 167,
+              "rate": 0.328740157480315
+            },
+            {
+              "hi": 0.9998627421801072,
+              "lo": 0.9997136797232995,
+              "n": 508,
+              "n_ms4": 181,
+              "rate": 0.3562992125984252
+            },
+            {
+              "hi": 1.0000029134580357,
+              "lo": 0.9998627421801072,
+              "n": 509,
+              "n_ms4": 231,
+              "rate": 0.4538310412573674
+            }
+          ]
+        },
+        "flank_amplitude": {
+          "auc": 0.44857841239923935,
+          "median_ms4": 21.18168759565353,
+          "median_other": 22.303811660672785,
+          "n": 2034,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 15.972639164700091,
+              "lo": -11.672409530791498,
+              "n": 509,
+              "n_ms4": 213,
+              "rate": 0.41846758349705304
+            },
+            {
+              "hi": 21.95689541390628,
+              "lo": 15.972639164700091,
+              "n": 508,
+              "n_ms4": 178,
+              "rate": 0.35039370078740156
+            },
+            {
+              "hi": 27.553037686544265,
+              "lo": 21.95689541390628,
+              "n": 508,
+              "n_ms4": 183,
+              "rate": 0.36023622047244097
+            },
+            {
+              "hi": 53.04321902445328,
+              "lo": 27.553037686544265,
+              "n": 509,
+              "n_ms4": 154,
+              "rate": 0.3025540275049116
+            }
+          ]
+        },
+        "kappa_abs": {
+          "auc": 0.4689703481816805,
+          "median_ms4": 0.0014957318981561867,
+          "median_other": 0.001555702439249578,
+          "n": 2034,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.0010315107419070853,
+              "lo": 3.8537615118749953e-13,
+              "n": 508,
+              "n_ms4": 193,
+              "rate": 0.3799212598425197
+            },
+            {
+              "hi": 0.0015315854325820537,
+              "lo": 0.0010315107419070853,
+              "n": 508,
+              "n_ms4": 190,
+              "rate": 0.37401574803149606
+            },
+            {
+              "hi": 0.0019669278457272016,
+              "lo": 0.0015315854325820537,
+              "n": 508,
+              "n_ms4": 182,
+              "rate": 0.35826771653543305
+            },
+            {
+              "hi": 0.0059995715366290845,
+              "lo": 0.0019669278457272016,
+              "n": 510,
+              "n_ms4": 163,
+              "rate": 0.3196078431372549
+            }
+          ]
+        },
+        "mean_abs_step": {
+          "auc": 0.7592688226780876,
+          "median_ms4": 0.03529411764705882,
+          "median_other": 0.0196078431372549,
+          "n": 2034,
+          "n_missing": 0,
+          "rate_by_quartile": [
+            {
+              "hi": 0.01568627450980392,
+              "lo": 0.0,
+              "n": 419,
+              "n_ms4": 53,
+              "rate": 0.12649164677804295
+            },
+            {
+              "hi": 0.023529411764705882,
+              "lo": 0.01568627450980392,
+              "n": 376,
+              "n_ms4": 74,
+              "rate": 0.19680851063829788
+            },
+            {
+              "hi": 0.03529411764705882,
+              "lo": 0.023529411764705882,
+              "n": 599,
+              "n_ms4": 193,
+              "rate": 0.32220367278797996
+            },
+            {
+              "hi": 0.08235294117647059,
+              "lo": 0.03529411764705882,
+              "n": 640,
+              "n_ms4": 408,
+              "rate": 0.6375
+            }
+          ]
+        },
+        "ms3_dist_px": {
+          "auc": 0.4732169293370217,
+          "median_ms4": 408.2272740765705,
+          "median_other": 528.5512324883705,
+          "n": 706,
+          "n_missing": 1328,
+          "rate_by_quartile": [
+            {
+              "hi": 226.96709645745582,
+              "lo": 30.364136119682613,
+              "n": 176,
+              "n_ms4": 74,
+              "rate": 0.42045454545454547
+            },
+            {
+              "hi": 466.08186561694816,
+              "lo": 226.96709645745582,
+              "n": 176,
+              "n_ms4": 74,
+              "rate": 0.42045454545454547
+            },
+            {
+              "hi": 1789.437315436214,
+              "lo": 466.08186561694816,
+              "n": 176,
+              "n_ms4": 53,
+              "rate": 0.30113636363636365
+            },
+            {
+              "hi": 4287.126172046307,
+              "lo": 1789.437315436214,
+              "n": 178,
+              "n_ms4": 72,
+              "rate": 0.4044943820224719
+            }
+          ]
+        }
+      },
+      "definition": "abs(dp_offset) > 6 px",
+      "n_blocks": 2034,
+      "n_ms4": 728,
+      "n_undetermined": 0,
+      "ranking": [
+        "edge_hit_fraction",
+        "mean_abs_step",
+        "eta",
+        "flank_amplitude",
+        "kappa_abs",
+        "ms3_dist_px"
+      ],
+      "rate": 0.3579154375614553
+    }
+  },
+  "p00_calls": {
+    "calibrated": {
+      "called": 10,
+      "n": 687
+    },
+    "membrane": "OM",
+    "method": "P00_legacy_5px_snr",
+    "nominal": {
+      "called": 630,
+      "n": 687
+    },
+    "nominal_rule": "P00 legacy 5-px contrast score > 2.326 on un-injected presumed-intact blocks",
+    "reading": "observed presumed-intact call counts (cell-clustered); the nominal threshold is not usable on these images, the calibrated one is selection-biased",
+    "same_blocks": true
+  },
+  "pixel_nm": 2.12815,
+  "polar_vs_lateral": {
+    "effects": {
+      "H_d": {
+        "bootstrap": {
+          "ci95": [
+            -0.04223940573305131,
+            0.030769424505787835
+          ],
+          "method": "SearchMap-level bootstrap, 2000 resamples of maps, percentile interval",
+          "n_maps": 10
+        },
+        "effect": -0.003682378937599445,
+        "evaluable": false,
+        "min_detectable_effect_2se": 0.040772749901353475,
+        "n_maps": 10,
+        "per_map": {
+          "20250629_005322": -0.006045419132144514,
+          "20250629_135741": -0.1458222129593128,
+          "20250630_014853": 0.026675860687945308,
+          "20250630_020821": -0.06149909591562658,
+          "20250630_025955": -0.05097373828229329,
+          "20250630_031607": 0.05264169602510105,
+          "20250630_040556": 0.026897652984659293,
+          "20250630_043322": 0.03966128309150152,
+          "20250630_200447": 0.06014686555138882,
+          "20250630_202817": 0.021493318572786746
+        },
+        "se_map": 0.020386374950676737
+      },
+      "d_peri_nm": {
+        "bootstrap": {
+          "ci95": [
+            -1.5311031286920205,
+            1.363406419443377
+          ],
+          "method": "SearchMap-level bootstrap, 2000 resamples of maps, percentile interval",
+          "n_maps": 10
+        },
+        "effect": 0.015383038440805307,
+        "evaluable": false,
+        "min_detectable_effect_2se": 1.5890818979088155,
+        "n_maps": 10,
+        "per_map": {
+          "20250629_005322": -0.18527254413547922,
+          "20250629_135741": 1.1778896146681035,
+          "20250630_014853": -1.8761500952293027,
+          "20250630_020821": -0.003063854783391662,
+          "20250630_025955": 1.9695195998320116,
+          "20250630_031607": -1.3751352936976495,
+          "20250630_040556": 2.0979087148155955,
+          "20250630_043322": 1.862670879217461,
+          "20250630_200447": 2.2465108040558803,
+          "20250630_202817": -5.761047440335176
+        },
+        "se_map": 0.7945409489544077
+      },
+      "kappa_abs_102": {
+        "bootstrap": {
+          "ci95": [
+            -0.00048715411001609357,
+            0.0006850219356188532
+          ],
+          "method": "SearchMap-level bootstrap, 2000 resamples of maps, percentile interval",
+          "n_maps": 10
+        },
+        "effect": 3.13645589165793e-05,
+        "evaluable": false,
+        "min_detectable_effect_2se": 0.0006510670897892575,
+        "n_maps": 10,
+        "per_map": {
+          "20250629_005322": -0.0007168248604613372,
+          "20250629_135741": -0.0004220369409670072,
+          "20250630_014853": -0.0006477700494002345,
+          "20250630_020821": -0.00038623757023477454,
+          "20250630_025955": -0.0005292467026774177,
+          "20250630_031607": -0.0005147588550170534,
+          "20250630_040556": 0.000492061582679915,
+          "20250630_043322": -0.0004275818230248434,
+          "20250630_200447": 0.002542290996889695,
+          "20250630_202817": 0.000923749811378851
+        },
+        "se_map": 0.00032553354489462874
+      }
+    },
+    "label": "selection_biased_tune_oof",
+    "n_units_by_region": {
+      "None": 345,
+      "lateral": 210,
+      "polar": 300
+    },
+    "null_primary_convention": {
+      "kappa_sanity_limit": "rod poles physically have higher curvature than lateral walls; a null kappa@102nm polar-vs-lateral contrast is reported as a measurement/support sanity limit",
+      "rule": "not_evaluable_null_primary if |effect| <= 2 * se_map",
+      "se_clustering": "SearchMap-clustered standard error across maps with >= 3 polar and >= 3 lateral units",
+      "status": "dated conservative reporting convention (2026-12-16; not an originally frozen roadmap section 259-265 criterion)"
+    },
+    "rule": "polar iff t <= 0.20 or t >= 0.80; complete cells without MS0..MS2 rows only",
+    "unit": "96-row segments (204 nm), summarised per SearchMap first"
+  },
+  "s0_s1_asymmetry": {
+    "admitted": false,
+    "eval_maps": [
+      "20250629_005322",
+      "20250630_043322",
+      "20250630_200447",
+      "20250630_202817"
+    ],
+    "gpu_h_including_profiling": 0.4246784205569161,
+    "like_for_like": false,
+    "n_eval_maps": 4,
+    "rungs": [
+      "R1"
+    ],
+    "s0_matched_eval_maps": {
+      "S10": null,
+      "S11": null
+    },
+    "s0_scope": "classical contour searched inside a +/- 8 px corridor around the annotated prior contour",
+    "s1_scope": "learned arms predict over the whole tile without the prior contour",
+    "seeds": [
+      119
+    ],
+    "statement": "no learned arm was admitted (rungs ['R1']); with 1 seed(s) and 4 evaluation maps, and with S0 confined to the prior corridor while S1 traces whole tiles, the result does not rank learned against classical geometry"
+  },
+  "s0_trigger": {
+    "metrics": {
+      "BF1_5px": 0.7046624111280853,
+      "border_closures": 0,
+      "coverage": 0.5578043040125997,
+      "median_disp_px": 1.999895406014605,
+      "n_covered_rows": 250752,
+      "n_curves": 358,
+      "n_eligible_rows": 449534,
+      "n_reference_points": 449534,
+      "n_separation_rows": 165504,
+      "ordering_error": 0.0,
+      "precision_5px": 0.971589458907606,
+      "recall_5px": 0.5527924472898602,
+      "reference_kind": "prior_contour",
+      "tolerance_px": 5.0
+    },
+    "trigger": {
+      "border_closure_only": false,
+      "frozen_gate_launch": true,
+      "reasons": [
+        "bf1_5px<0.75",
+        "coverage<0.70"
+      ],
+      "rounded": {
+        "bf1_5px": 0.704662411128,
+        "border_closures": 0,
+        "coverage": 0.557804304013,
+        "med_disp_px": 1.999895406015,
+        "ordering_err": 0.0
+      },
+      "triggered": true,
+      "valid": true
+    }
+  },
+  "split_tag": "tune_oof (selection-biased)",
+  "status": "G3_FROZEN",
+  "title": "Morphometry outcome panel",
+  "variant_L0": "Conservative failure-analysis breakdown (detectability floor, registration aperture floor, and strict geometry audit) labelled 'L_min unresolved: conservative reproducible failure analysis'.",
+  "variant_L1": "Exhaustive A1/A2/A5 failure-mode breakdown plus explicit abstention bar labelled 'L_min unresolved: break count not reported (descriptive single-view morphometry only)'.",
+  "variant_rule": "the panel is drawn for the ratified level when the bundle is ratified, otherwise for the strict level; both texts are kept so that either can be rendered",
+  "variant_selected": "L1",
+  "variant_source": {
+    "source": "submission/challenge_1_19/figure_specs.json",
+    "source_sha256": "3e135930d2b2cbbf4e05c79f5de17f0430fe61023eb2173dcbdb740d093ef655"
+  },
+  "sanitization_metadata": {
+    "original_path": "bench/results/2026-12-16-1-19-rd-m3-freeze-v4/figures_data/fig3d_outcome_panel.json",
+    "original_file_sha256": "98874b4e3c3497b337fcb68c155015f14dca3526f557b84b4f15b5424fa94c08",
+    "scrubbed_fields": [
+      "g4_level_derivation.human_ratification.ratified_by",
+      "g4_level_derivation.human_ratification.user_verbatim_directive"
+    ]
+  }
+}

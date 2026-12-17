@@ -1,0 +1,15 @@
+{
+  "schema": "tb_1_19_notes_addendum_sha256_v1",
+  "notes_file": "NOTES.md",
+  "addendum_date": "2026-12-17",
+  "original_run_record_notes_sha256": "762ca692268040d229e7431f339ca3c33003c8014a4b9f27e82606ddd9352c19",
+  "prior_committed_notes_sha256": "1e625fbe1ad48d946fcf10b86a4ae58ccfcd5a91257a6f98c6708037ffd8b9fc",
+  "prior_r3_addendum_notes_sha256": "9c19f89b50277c32aec0066e4fa461498ba39cd735ee254e9ae87e22af295ea7",
+  "final_notes_sha256": "94a026a9ca9d9cd9d3f6d4dc0a3ee89e461c7e0163e7f41a73eba1b5080596fd",
+  "unchanged_files_sha256": {
+    "al_fold_0.json": "0a266c54bfd95253d60d7983478ba2a72f6df59dc443da0cb2ff04ae57bde062",
+    "al_fold_1.json": "f9b3b8387913451bb33ca8b2150c7a45c2eb5974532910081840112ecaa3be11",
+    "al_summary.json": "cd1a0ca1a383838ccb0cec9fa0f46ba8b048744eb7c66a44f179412f636cc3ac",
+    "run_record.json": "e62384bd0dc5b031773e1d015778f801c5f241b0e451b0c4bc22340563b9ff5c"
+  }
+}

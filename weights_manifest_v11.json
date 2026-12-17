@@ -1,0 +1,199 @@
+{
+ "schema": "tb_1_19_v11_weights_manifest_v1",
+ "version": "1.1.0",
+ "description": "External float32 checkpoints of the Challenge 1.19 v1.1.0 five-fold geometry ensemble. The files are not in Git; fetch them with scripts/fetch_v11_weights.py, which verifies byte length and SHA-256 before a file is accepted.",
+ "in_git": false,
+ "license": "MIT",
+ "copyright": "Copyright (c) 2026 Okayama University",
+ "dtype": "float32",
+ "total_bytes": 66237432,
+ "total_mib": 63.17,
+ "release_url_base": null,
+ "frozen_bundle_path": "bench/results/2026-12-17-1-19-v11-freeze/frozen_bundle.json",
+ "frozen_bundle_sha256": "373eae90d7f8721452eeec55b85497fe88f597b28b8d04872dde8a6daf8b5c87",
+ "primary_arm": "B1.1-C",
+ "ensemble_rule": "equal_1_over_5_inverse_tta4_fp32",
+ "thresholds": {
+  "t_bnd": 0.35,
+  "t_int": 0.5
+ },
+ "tta": 4,
+ "data_and_training_provenance": {
+  "dataset_owner": "ORNL",
+  "dataset_doi": "10.13139/ORNLNCCS/3025229",
+  "tiles_repo": "Lynnicia/TileBac-ultralow-dose-montage-tiles",
+  "tiles_commit": "32dcc64671a58d855fd46b29abd45978f7a43f89",
+  "tiles_repo_at_commit": "Lynnicia/TileBac-ultralow-dose-montage-tiles@32dcc64671a58d855fd46b29abd45978f7a43f89",
+  "split_path": "bench/results/2026-12-16-1-19-rd-m0/split_1_19_v2.json",
+  "split_sha256": "2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9",
+  "training_scheme": "tune-only 5-fold cross-validation over the 10 tune SearchMaps (5 groups of 2) of split_1_19_v2.json",
+  "tune_maps": [
+   "20250629_005322",
+   "20250629_135741",
+   "20250630_014853",
+   "20250630_020821",
+   "20250630_025955",
+   "20250630_031607",
+   "20250630_040556",
+   "20250630_043322",
+   "20250630_200447",
+   "20250630_202817"
+  ],
+  "locked_dev_maps_used_in_training": 0,
+  "sealed_test_maps_used_in_training": 0,
+  "statement": "Every checkpoint was fitted, early-stopped and calibrated on tune SearchMaps only; zero locked or sealed maps were used in training."
+ },
+ "verification": "exact byte length and SHA-256, checked fail-closed before a file is placed in the output folder",
+ "checkpoints": [
+  {
+   "filename": "b1_fold_0.pt",
+   "fold": 0,
+   "bytes": 13247448,
+   "sha256": "97b3d34dac5c7877afc5f9c0ff2d2b2cff10128100f9901c9c07b572ffb51ab9",
+   "dtype": "float32",
+   "in_git": false,
+   "url": null,
+   "source_relpath": "runs/1_19_v11/checkpoints/b1_r1/b1_fold_0.pt",
+   "split_roles": {
+    "fit": [
+     "20250630_025955",
+     "20250630_031607",
+     "20250630_014853",
+     "20250629_135741",
+     "20250630_040556"
+    ],
+    "early_stop": [
+     "20250630_020821"
+    ],
+    "calibration": [
+     "20250630_202817",
+     "20250630_043322"
+    ],
+    "eval": [
+     "20250630_200447",
+     "20250629_005322"
+    ]
+   }
+  },
+  {
+   "filename": "b1_fold_1.pt",
+   "fold": 1,
+   "bytes": 13247448,
+   "sha256": "b61266d2b660347ed5aa91e8802a029c224c2523ddd862c1d9f5f63282108626",
+   "dtype": "float32",
+   "in_git": false,
+   "url": null,
+   "source_relpath": "runs/1_19_v11/checkpoints/b1_r1/b1_fold_1.pt",
+   "split_roles": {
+    "fit": [
+     "20250630_031607",
+     "20250629_135741",
+     "20250630_040556",
+     "20250630_200447",
+     "20250629_005322"
+    ],
+    "early_stop": [
+     "20250630_014853"
+    ],
+    "calibration": [
+     "20250630_025955",
+     "20250630_020821"
+    ],
+    "eval": [
+     "20250630_202817",
+     "20250630_043322"
+    ]
+   }
+  },
+  {
+   "filename": "b1_fold_2.pt",
+   "fold": 2,
+   "bytes": 13247512,
+   "sha256": "8c75a3aa25937387408465906b5a379056e04f5c360b14bf715ef01d19190175",
+   "dtype": "float32",
+   "in_git": false,
+   "url": null,
+   "source_relpath": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_2.pt",
+   "split_roles": {
+    "fit": [
+     "20250629_135741",
+     "20250630_200447",
+     "20250629_005322",
+     "20250630_202817",
+     "20250630_043322"
+    ],
+    "early_stop": [
+     "20250630_040556"
+    ],
+    "calibration": [
+     "20250630_031607",
+     "20250630_014853"
+    ],
+    "eval": [
+     "20250630_025955",
+     "20250630_020821"
+    ]
+   }
+  },
+  {
+   "filename": "b1_fold_3.pt",
+   "fold": 3,
+   "bytes": 13247512,
+   "sha256": "9e6cf8e2293a2bc8cc7f023789348dd825427d25d183ff7fec2822cd2853953e",
+   "dtype": "float32",
+   "in_git": false,
+   "url": null,
+   "source_relpath": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_3.pt",
+   "split_roles": {
+    "fit": [
+     "20250630_200447",
+     "20250630_202817",
+     "20250630_043322",
+     "20250630_025955",
+     "20250630_020821"
+    ],
+    "early_stop": [
+     "20250629_005322"
+    ],
+    "calibration": [
+     "20250629_135741",
+     "20250630_040556"
+    ],
+    "eval": [
+     "20250630_031607",
+     "20250630_014853"
+    ]
+   }
+  },
+  {
+   "filename": "b1_fold_4.pt",
+   "fold": 4,
+   "bytes": 13247512,
+   "sha256": "9dbb0c761ab4bfbaabf500c5479300f4448936ab797e4ab485d43ff5af645ea1",
+   "dtype": "float32",
+   "in_git": false,
+   "url": null,
+   "source_relpath": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_4.pt",
+   "split_roles": {
+    "fit": [
+     "20250630_202817",
+     "20250630_025955",
+     "20250630_020821",
+     "20250630_031607",
+     "20250630_014853"
+    ],
+    "early_stop": [
+     "20250630_043322"
+    ],
+    "calibration": [
+     "20250630_200447",
+     "20250629_005322"
+    ],
+    "eval": [
+     "20250629_135741",
+     "20250630_040556"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1015 @@
+{
+ "claim_limit": "proxy stratum-coverage and non-redundancy only; zero verified learning gain without prospective labels",
+ "figure": "fig4a_al_queue",
+ "k": 24,
+ "k_filled": 24,
+ "label": "selection_biased_tune_oof",
+ "mode": "classical_zero_gpu",
+ "n_candidates": 1017,
+ "pixel_nm": 2.12815,
+ "prefix_benchmarks": {
+  "16": {
+   "diversity_only": {
+    "k": 16,
+    "mean_pairwise_feature_distance": 2.556742799122,
+    "n": 16,
+    "quotas_met_fraction": 0.5,
+    "strata_covered_fraction": 0.75,
+    "stratum_counts": {
+     "MOPSglu": 4,
+     "defocus_m10um": 1,
+     "polar": 10,
+     "seam": 0
+    },
+    "unique_cells_per_k": 1.0,
+    "unique_maps_per_k": 0.5625
+   },
+   "q_acquire": {
+    "k": 16,
+    "mean_pairwise_feature_distance": 1.615011532681,
+    "n": 16,
+    "quotas_met_fraction": 0.75,
+    "strata_covered_fraction": 0.75,
+    "stratum_counts": {
+     "MOPSglu": 3,
+     "defocus_m10um": 8,
+     "polar": 7,
+     "seam": 0
+    },
+    "unique_cells_per_k": 1.0,
+    "unique_maps_per_k": 0.25
+   },
+   "uncertainty_only": {
+    "k": 16,
+    "mean_pairwise_feature_distance": 0.971834966521,
+    "n": 16,
+    "quotas_met_fraction": 0.25,
+    "strata_covered_fraction": 0.5,
+    "stratum_counts": {
+     "MOPSglu": 0,
+     "defocus_m10um": 12,
+     "polar": 4,
+     "seam": 0
+    },
+    "unique_cells_per_k": 0.1875,
+    "unique_maps_per_k": 0.125
+   },
+   "uniform": {
+    "k": 16,
+    "mean_pairwise_feature_distance": 0.854015708278,
+    "n": 16,
+    "quotas_met_fraction": 0.5,
+    "strata_covered_fraction": 0.75,
+    "stratum_counts": {
+     "MOPSglu": 4,
+     "defocus_m10um": 3,
+     "polar": 5,
+     "seam": 0
+    },
+    "unique_cells_per_k": 1.0,
+    "unique_maps_per_k": 0.5625
+   }
+  },
+  "24": {
+   "diversity_only": {
+    "k": 24,
+    "mean_pairwise_feature_distance": 2.477746021478,
+    "n": 24,
+    "quotas_met_fraction": 0.75,
+    "strata_covered_fraction": 0.75,
+    "stratum_counts": {
+     "MOPSglu": 4,
+     "defocus_m10um": 5,
+     "polar": 14,
+     "seam": 0
+    },
+    "unique_cells_per_k": 0.9166666666666666,
+    "unique_maps_per_k": 0.375
+   },
+   "q_acquire": {
+    "k": 24,
+    "mean_pairwise_feature_distance": 1.535427578466,
+    "n": 24,
+    "quotas_met_fraction": 0.75,
+    "strata_covered_fraction": 0.75,
+    "stratum_counts": {
+     "MOPSglu": 3,
+     "defocus_m10um": 10,
+     "polar": 7,
+     "seam": 0
+    },
+    "unique_cells_per_k": 1.0,
+    "unique_maps_per_k": 0.20833333333333334
+   },
+   "uncertainty_only": {
+    "k": 24,
+    "mean_pairwise_feature_distance": 0.897042854227,
+    "n": 24,
+    "quotas_met_fraction": 0.5,
+    "strata_covered_fraction": 0.75,
+    "stratum_counts": {
+     "MOPSglu": 1,
+     "defocus_m10um": 14,
+     "polar": 7,
+     "seam": 0
+    },
+    "unique_cells_per_k": 0.25,
+    "unique_maps_per_k": 0.125
+   },
+   "uniform": {
+    "k": 24,
+    "mean_pairwise_feature_distance": 0.787142374381,
+    "n": 24,
+    "quotas_met_fraction": 0.75,
+    "strata_covered_fraction": 0.75,
+    "stratum_counts": {
+     "MOPSglu": 6,
+     "defocus_m10um": 4,
+     "polar": 7,
+     "seam": 0
+    },
+    "unique_cells_per_k": 0.9583333333333334,
+    "unique_maps_per_k": 0.4166666666666667
+   }
+  },
+  "8": {
+   "diversity_only": {
+    "k": 8,
+    "mean_pairwise_feature_distance": 3.360618088795,
+    "n": 8,
+    "quotas_met_fraction": 0.25,
+    "strata_covered_fraction": 0.75,
+    "stratum_counts": {
+     "MOPSglu": 4,
+     "defocus_m10um": 1,
+     "polar": 5,
+     "seam": 0
+    },
+    "unique_cells_per_k": 1.0,
+    "unique_maps_per_k": 0.625
+   },
+   "q_acquire": {
+    "k": 8,
+    "mean_pairwise_feature_distance": 1.752060317728,
+    "n": 8,
+    "quotas_met_fraction": 0.5,
+    "strata_covered_fraction": 0.75,
+    "stratum_counts": {
+     "MOPSglu": 3,
+     "defocus_m10um": 5,
+     "polar": 5,
+     "seam": 0
+    },
+    "unique_cells_per_k": 1.0,
+    "unique_maps_per_k": 0.25
+   },
+   "uncertainty_only": {
+    "k": 8,
+    "mean_pairwise_feature_distance": 0.550360183566,
+    "n": 8,
+    "quotas_met_fraction": 0.25,
+    "strata_covered_fraction": 0.25,
+    "stratum_counts": {
+     "MOPSglu": 0,
+     "defocus_m10um": 5,
+     "polar": 0,
+     "seam": 0
+    },
+    "unique_cells_per_k": 0.25,
+    "unique_maps_per_k": 0.25
+   },
+   "uniform": {
+    "k": 8,
+    "mean_pairwise_feature_distance": 0.848387244893,
+    "n": 8,
+    "quotas_met_fraction": 0.25,
+    "strata_covered_fraction": 0.75,
+    "stratum_counts": {
+     "MOPSglu": 1,
+     "defocus_m10um": 2,
+     "polar": 1,
+     "seam": 0
+    },
+    "unique_cells_per_k": 1.0,
+    "unique_maps_per_k": 0.75
+   }
+  }
+ },
+ "queue": [
+  {
+   "cell": "Tile_521253_3_c11_0",
+   "features": {
+    "H_d": 0.5097799183465161,
+    "d_peri_nm": 33.96732416182253,
+    "d_seam_px": 1709.618562891984,
+    "jitter_instability": 27.66595,
+    "kappa_102": 0.0016584271022237673,
+    "medium": "MOPSglu",
+    "morph_overlap_disagreement": null,
+    "region": "undefined",
+    "seam": false,
+    "start_row": 64,
+    "stratum": "-5um",
+    "t": null
+   },
+   "id": "20250630_200447:Tile_521253_3_c11_0:64",
+   "map": "20250630_200447",
+   "phase": "quota:MOPSglu",
+   "rank": 1,
+   "score": 0.763249754179,
+   "strata": [
+    "MOPSglu"
+   ]
+  },
+  {
+   "cell": "Tile_521547_24_c568_2",
+   "features": {
+    "H_d": 1.4505385617483988,
+    "d_peri_nm": 0.8824354049200291,
+    "d_seam_px": 1596.5121304548627,
+    "jitter_instability": 23.40965,
+    "kappa_102": 0.005209749399604961,
+    "medium": "MOPSglu",
+    "morph_overlap_disagreement": null,
+    "region": "polar",
+    "seam": false,
+    "start_row": 230,
+    "stratum": "-5um",
+    "t": 0.11442002433170594
+   },
+   "id": "20250630_200447:Tile_521547_24_c568_2:230",
+   "map": "20250630_200447",
+   "phase": "quota:MOPSglu",
+   "rank": 2,
+   "score": 0.742453294002,
+   "strata": [
+    "MOPSglu",
+    "polar"
+   ]
+  },
+  {
+   "cell": "Tile_521547_24_c571_3",
+   "features": {
+    "H_d": 0.48426974170826886,
+    "d_peri_nm": 31.955412948827462,
+    "d_seam_px": 1033.852658105132,
+    "jitter_instability": 23.40965,
+    "kappa_102": 0.00879904007613446,
+    "medium": "MOPSglu",
+    "morph_overlap_disagreement": null,
+    "region": "polar",
+    "seam": false,
+    "start_row": 3197,
+    "stratum": "-5um",
+    "t": 0.9140887310538437
+   },
+   "id": "20250630_200447:Tile_521547_24_c571_3:3197",
+   "map": "20250630_200447",
+   "phase": "quota:MOPSglu",
+   "rank": 3,
+   "score": 0.741347099312,
+   "strata": [
+    "MOPSglu",
+    "polar"
+   ]
+  },
+  {
+   "cell": "Tile_30526952_36_c278_1",
+   "features": {
+    "H_d": 0.5213586420475863,
+    "d_peri_nm": 39.836391866980875,
+    "d_seam_px": 80.16799515370485,
+    "jitter_instability": 23.409650000000003,
+    "kappa_102": -0.001506161771120209,
+    "medium": "r2a",
+    "morph_overlap_disagreement": 9.56360404423318,
+    "region": "undefined",
+    "seam": false,
+    "start_row": 780,
+    "stratum": "-10um",
+    "t": null
+   },
+   "id": "20250630_025955:Tile_30526952_36_c278_1:780",
+   "map": "20250630_025955",
+   "phase": "quota:defocus_m10um",
+   "rank": 4,
+   "score": 0.939109838626,
+   "strata": [
+    "defocus_m10um"
+   ]
+  },
+  {
+   "cell": "Tile_30526532_6_c222_0",
+   "features": {
+    "H_d": 1.371213275617338,
+    "d_peri_nm": 10.424998816123004,
+    "d_seam_px": 367.7698096332226,
+    "jitter_instability": 27.665950000000002,
+    "kappa_102": 0.002334791141940284,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "lateral",
+    "seam": false,
+    "start_row": 416,
+    "stratum": "-10um",
+    "t": 0.28121092394044
+   },
+   "id": "20250630_025955:Tile_30526532_6_c222_0:416",
+   "map": "20250630_025955",
+   "phase": "quota:defocus_m10um",
+   "rank": 5,
+   "score": 0.815707964602,
+   "strata": [
+    "defocus_m10um"
+   ]
+  },
+  {
+   "cell": "Tile_30527064_44_c274_0",
+   "features": {
+    "H_d": 0.4485937313449291,
+    "d_peri_nm": 41.19427159798884,
+    "d_seam_px": 566.9028683048617,
+    "jitter_instability": 25.537799999999997,
+    "kappa_102": 0.0009376891519160766,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "polar",
+    "seam": false,
+    "start_row": 1911,
+    "stratum": "-10um",
+    "t": 0.1921031133897353
+   },
+   "id": "20250630_025955:Tile_30527064_44_c274_0:1911",
+   "map": "20250630_025955",
+   "phase": "quota:polar",
+   "rank": 6,
+   "score": 0.786406096362,
+   "strata": [
+    "defocus_m10um",
+    "polar"
+   ]
+  },
+  {
+   "cell": "Tile_30527064_44_c275_1",
+   "features": {
+    "H_d": 0.3582180996188244,
+    "d_peri_nm": 51.5928359154115,
+    "d_seam_px": 563.6456842995708,
+    "jitter_instability": 23.409650000000003,
+    "kappa_102": 0.002251483305437885,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "polar",
+    "seam": false,
+    "start_row": 941,
+    "stratum": "-10um",
+    "t": 0.954836575687733
+   },
+   "id": "20250630_025955:Tile_30527064_44_c275_1:941",
+   "map": "20250630_025955",
+   "phase": "quota:polar",
+   "rank": 7,
+   "score": 0.783652900688,
+   "strata": [
+    "defocus_m10um",
+    "polar"
+   ]
+  },
+  {
+   "cell": "Tile_30527064_44_c289_3",
+   "features": {
+    "H_d": 0.6527733508586373,
+    "d_peri_nm": 24.917465765218147,
+    "d_seam_px": 1198.356490041622,
+    "jitter_instability": 25.5378,
+    "kappa_102": 0.0034335554661796552,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "polar",
+    "seam": false,
+    "start_row": 1482,
+    "stratum": "-10um",
+    "t": 0.06093264035438467
+   },
+   "id": "20250630_025955:Tile_30527064_44_c289_3:1482",
+   "map": "20250630_025955",
+   "phase": "quota:polar",
+   "rank": 8,
+   "score": 0.781833824975,
+   "strata": [
+    "defocus_m10um",
+    "polar"
+   ]
+  },
+  {
+   "cell": "Tile_30526952_36_c425_2",
+   "features": {
+    "H_d": 0.2692189003299551,
+    "d_peri_nm": 48.947449999999996,
+    "d_seam_px": 258.1150700411513,
+    "jitter_instability": 23.409650000000003,
+    "kappa_102": 0.0011795164269788642,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "polar",
+    "seam": false,
+    "start_row": 800,
+    "stratum": "-10um",
+    "t": 0.8380125253146696
+   },
+   "id": "20250630_025955:Tile_30526952_36_c425_2:800",
+   "map": "20250630_025955",
+   "phase": "quota:polar",
+   "rank": 9,
+   "score": 0.780948869223,
+   "strata": [
+    "defocus_m10um",
+    "polar"
+   ]
+  },
+  {
+   "cell": "Tile_30526630_13_c43-590_0",
+   "features": {
+    "H_d": 1.4822765405537253,
+    "d_peri_nm": 0.8116977462093669,
+    "d_seam_px": 614.2598788760115,
+    "jitter_instability": 23.409650000000006,
+    "kappa_102": 0.004230566393876459,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "lateral",
+    "seam": false,
+    "start_row": 608,
+    "stratum": "-10um",
+    "t": 0.76251739853462
+   },
+   "id": "20250630_025955:Tile_30526630_13_c43-590_0:608",
+   "map": "20250630_025955",
+   "phase": "fill",
+   "rank": 10,
+   "score": 0.807841691249,
+   "strata": [
+    "defocus_m10um"
+   ]
+  },
+  {
+   "cell": "Tile_30526811_26_c387_0",
+   "features": {
+    "H_d": 1.328014366875121,
+    "d_peri_nm": 16.282785835653616,
+    "d_seam_px": 593.7363550316363,
+    "jitter_instability": 25.5378,
+    "kappa_102": 0.002400107393160404,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "lateral",
+    "seam": false,
+    "start_row": 608,
+    "stratum": "-10um",
+    "t": 0.7494105837068847
+   },
+   "id": "20250630_025955:Tile_30526811_26_c387_0:608",
+   "map": "20250630_025955",
+   "phase": "fill",
+   "rank": 11,
+   "score": 0.807030481809,
+   "strata": [
+    "defocus_m10um"
+   ]
+  },
+  {
+   "cell": "Tile_30527847_27_c530_1",
+   "features": {
+    "H_d": 0.6845529715962112,
+    "d_peri_nm": 23.774623260637487,
+    "d_seam_px": 478.90991258319536,
+    "jitter_instability": 25.537800000000004,
+    "kappa_102": 0.002910166102550256,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "lateral",
+    "seam": false,
+    "start_row": 1914,
+    "stratum": "-5um",
+    "t": 0.752564600861005
+   },
+   "id": "20250630_031607:Tile_30527847_27_c530_1:1914",
+   "map": "20250630_031607",
+   "phase": "fill",
+   "rank": 12,
+   "score": 0.801892822026,
+   "strata": []
+  },
+  {
+   "cell": "Tile_30531140_38_c67_0",
+   "features": {
+    "H_d": 0.3746762128899152,
+    "d_peri_nm": 35.5925707974386,
+    "d_seam_px": 985.6267864402234,
+    "jitter_instability": 23.409650000000006,
+    "kappa_102": 0.0028347555622026577,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "lateral",
+    "seam": false,
+    "start_row": 224,
+    "stratum": "-5um",
+    "t": 0.6947129979507073
+   },
+   "id": "20250630_040556:Tile_30531140_38_c67_0:224",
+   "map": "20250630_040556",
+   "phase": "fill",
+   "rank": 13,
+   "score": 0.78645526057,
+   "strata": []
+  },
+  {
+   "cell": "Tile_30527721_18_c378_0",
+   "features": {
+    "H_d": 0.6010945601993584,
+    "d_peri_nm": 32.06188477930965,
+    "d_seam_px": 96.75565062832175,
+    "jitter_instability": 21.281500000000015,
+    "kappa_102": 0.0025461924388979515,
+    "medium": "r2a",
+    "morph_overlap_disagreement": 5.782939856591149,
+    "region": "undefined",
+    "seam": false,
+    "start_row": 200,
+    "stratum": "-5um",
+    "t": null
+   },
+   "id": "20250630_031607:Tile_30527721_18_c378_0:200",
+   "map": "20250630_031607",
+   "phase": "fill",
+   "rank": 14,
+   "score": 0.785144600613,
+   "strata": []
+  },
+  {
+   "cell": "Tile_30527833_26_c418_1",
+   "features": {
+    "H_d": 1.1320346975173663,
+    "d_peri_nm": 19.679986552774608,
+    "d_seam_px": 1016.3066863976451,
+    "jitter_instability": 23.409650000000003,
+    "kappa_102": 0.0006407633443951294,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "lateral",
+    "seam": false,
+    "start_row": 32,
+    "stratum": "-5um",
+    "t": 0.4620700920270096
+   },
+   "id": "20250630_031607:Tile_30527833_26_c418_1:32",
+   "map": "20250630_031607",
+   "phase": "fill",
+   "rank": 15,
+   "score": 0.781440511308,
+   "strata": []
+  },
+  {
+   "cell": "Tile_30530618_1_c355_1",
+   "features": {
+    "H_d": 0.4694221949130062,
+    "d_peri_nm": 37.9794492980877,
+    "d_seam_px": 2162.8712200144982,
+    "jitter_instability": 23.409650000000003,
+    "kappa_102": 0.002381720053093331,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "polar",
+    "seam": false,
+    "start_row": 32,
+    "stratum": "-5um",
+    "t": 0.1366015962078239
+   },
+   "id": "20250630_040556:Tile_30530618_1_c355_1:32",
+   "map": "20250630_040556",
+   "phase": "fill",
+   "rank": 16,
+   "score": 0.777507374631,
+   "strata": [
+    "polar"
+   ]
+  },
+  {
+   "cell": "Tile_29528541_8_c93_0",
+   "features": {
+    "H_d": 0.5429104124890125,
+    "d_peri_nm": 33.14357774788404,
+    "d_seam_px": 463.08752202617006,
+    "jitter_instability": 23.409650000000006,
+    "kappa_102": 0.004104962268645566,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "undefined",
+    "seam": false,
+    "start_row": 598,
+    "stratum": "-5um",
+    "t": null
+   },
+   "id": "20250629_135741:Tile_29528541_8_c93_0:598",
+   "map": "20250629_135741",
+   "phase": "fill",
+   "rank": 17,
+   "score": 0.76482300885,
+   "strata": []
+  },
+  {
+   "cell": "Tile_30527847_27_c531_2",
+   "features": {
+    "H_d": 1.0377940016969867,
+    "d_peri_nm": 19.708435538725382,
+    "d_seam_px": 571.141062065341,
+    "jitter_instability": 23.409650000000003,
+    "kappa_102": 0.0006168634512641332,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "lateral",
+    "seam": false,
+    "start_row": 958,
+    "stratum": "-5um",
+    "t": 0.5098274138152054
+   },
+   "id": "20250630_031607:Tile_30527847_27_c531_2:958",
+   "map": "20250630_031607",
+   "phase": "fill",
+   "rank": 18,
+   "score": 0.758947885939,
+   "strata": []
+  },
+  {
+   "cell": "Tile_30527735_19_c18_0",
+   "features": {
+    "H_d": 0.2827968325235139,
+    "d_peri_nm": 36.79190274800484,
+    "d_seam_px": 423.4801733481436,
+    "jitter_instability": 23.409650000000003,
+    "kappa_102": 0.0024055053347620168,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "lateral",
+    "seam": false,
+    "start_row": 224,
+    "stratum": "-5um",
+    "t": 0.3444571266620689
+   },
+   "id": "20250630_031607:Tile_30527735_19_c18_0:224",
+   "map": "20250630_031607",
+   "phase": "fill",
+   "rank": 19,
+   "score": 0.752433628319,
+   "strata": []
+  },
+  {
+   "cell": "Tile_30526867_30_c286-380_0",
+   "features": {
+    "H_d": 0.5802993216121167,
+    "d_peri_nm": 22.571945478833246,
+    "d_seam_px": 589.5343174589634,
+    "jitter_instability": 23.409650000000003,
+    "kappa_102": 0.001079171826079723,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "undefined",
+    "seam": false,
+    "start_row": 1600,
+    "stratum": "-10um",
+    "t": null
+   },
+   "id": "20250630_025955:Tile_30526867_30_c286-380_0:1600",
+   "map": "20250630_025955",
+   "phase": "fill",
+   "rank": 20,
+   "score": 0.747517207473,
+   "strata": [
+    "defocus_m10um"
+   ]
+  },
+  {
+   "cell": "Tile_30527945_34_c232-446_0",
+   "features": {
+    "H_d": 0.33918581820391674,
+    "d_peri_nm": 26.74602473724356,
+    "d_seam_px": 384.33844174828903,
+    "jitter_instability": 23.40965,
+    "kappa_102": -0.011259271215048253,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "lateral",
+    "seam": false,
+    "start_row": 852,
+    "stratum": "-5um",
+    "t": 0.4950500077283537
+   },
+   "id": "20250630_031607:Tile_30527945_34_c232-446_0:852",
+   "map": "20250630_031607",
+   "phase": "fill",
+   "rank": 21,
+   "score": 0.743190757129,
+   "strata": []
+  },
+  {
+   "cell": "Tile_30527595_9_c126-331_0",
+   "features": {
+    "H_d": 0.4189029726964924,
+    "d_peri_nm": 27.374451080722906,
+    "d_seam_px": 553.5071899853236,
+    "jitter_instability": 23.40965,
+    "kappa_102": 0.009033741990945043,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "undefined",
+    "seam": false,
+    "start_row": 690,
+    "stratum": "-5um",
+    "t": null
+   },
+   "id": "20250630_031607:Tile_30527595_9_c126-331_0:690",
+   "map": "20250630_031607",
+   "phase": "fill",
+   "rank": 22,
+   "score": 0.741347099312,
+   "strata": []
+  },
+  {
+   "cell": "Tile_30527121_48_c37_0",
+   "features": {
+    "H_d": 0.583446346189373,
+    "d_peri_nm": 25.205075434838122,
+    "d_seam_px": 690.5354216102786,
+    "jitter_instability": 23.409650000000003,
+    "kappa_102": 0.001879647319233742,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "lateral",
+    "seam": false,
+    "start_row": 32,
+    "stratum": "-10um",
+    "t": 0.2673187550514404
+   },
+   "id": "20250630_025955:Tile_30527121_48_c37_0:32",
+   "map": "20250630_025955",
+   "phase": "fill",
+   "rank": 23,
+   "score": 0.741125860374,
+   "strata": [
+    "defocus_m10um"
+   ]
+  },
+  {
+   "cell": "Tile_30528084_44_c119-203_0",
+   "features": {
+    "H_d": 1.1851943360379176,
+    "d_peri_nm": 19.808143913325097,
+    "d_seam_px": 1200.4975172086718,
+    "jitter_instability": 23.40965,
+    "kappa_102": 0.004203454016896366,
+    "medium": "r2a",
+    "morph_overlap_disagreement": null,
+    "region": "undefined",
+    "seam": false,
+    "start_row": 1024,
+    "stratum": "-5um",
+    "t": null
+   },
+   "id": "20250630_031607:Tile_30528084_44_c119-203_0:1024",
+   "map": "20250630_031607",
+   "phase": "fill",
+   "rank": 24,
+   "score": 0.740609636185,
+   "strata": []
+  }
+ ],
+ "quota_counts": {
+  "MOPSglu": 3,
+  "defocus_m10um": 10,
+  "polar": 7,
+  "seam": 0
+ },
+ "quotas": {
+  "MOPSglu": 3,
+  "defocus_m10um": 2,
+  "polar": 6,
+  "seam": 3
+ },
+ "shortfalls": {
+  "seam": 3
+ },
+ "signal_provenance": {
+  "Div": {
+   "imputation": "rank-neutral 0.5 where the signal is missing",
+   "missing_count": 0,
+   "missing_fraction": 0.0,
+   "weight": 0.25
+  },
+  "jitter_instability": {
+   "imputation": "rank-neutral 0.5 where the signal is missing",
+   "missing_count": 0,
+   "missing_fraction": 0.0,
+   "weight": 0.4
+  },
+  "morph_overlap_disagreement": {
+   "imputation": "rank-neutral 0.5 where the signal is missing",
+   "missing_count": 932,
+   "missing_fraction": 0.916420845624,
+   "note": "overlap-only by construction (defined only on blocks belonging to overlap arcs passing both-view QC; non-overlap blocks receive rank-neutral 0.5 imputation)",
+   "weight": 0.35
+  }
+ },
+ "split_tag": "tune_oof (selection-biased)",
+ "title": "Q_acquire queue (classical 0-GPU scoring)",
+ "uniform_baseline_mc": {
+  "by_k": {
+   "16": {
+    "k": 16,
+    "mean_pairwise_feature_distance": {
+     "ci95_high": 1.348378231194,
+     "ci95_low": 0.594772159521,
+     "mean": 0.803354264714,
+     "std": 0.174056649056
+    },
+    "n": 16,
+    "quotas_met_fraction": {
+     "ci95_high": 0.75,
+     "ci95_low": 0.0,
+     "mean": 0.4375,
+     "std": 0.194213156094
+    },
+    "strata_covered_fraction": {
+     "ci95_high": 0.75,
+     "ci95_low": 0.5,
+     "mean": 0.715,
+     "std": 0.087464278423
+    },
+    "stratum_counts": {
+     "MOPSglu": {
+      "ci95_high": 6.0,
+      "ci95_low": 0.0,
+      "mean": 2.622,
+      "std": 1.483615853245
+     },
+     "defocus_m10um": {
+      "ci95_high": 6.0,
+      "ci95_low": 0.0,
+      "mean": 2.382,
+      "std": 1.428312290782
+     },
+     "polar": {
+      "ci95_high": 9.0,
+      "ci95_low": 2.0,
+      "mean": 5.713,
+      "std": 1.87099732763
+     },
+     "seam": {
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "unique_cells_per_k": {
+     "ci95_high": 1.0,
+     "ci95_low": 0.8125,
+     "mean": 0.952875,
+     "std": 0.049823281456
+    },
+    "unique_maps_per_k": {
+     "ci95_high": 0.625,
+     "ci95_low": 0.375,
+     "mean": 0.49125,
+     "std": 0.063010415806
+    }
+   },
+   "24": {
+    "k": 24,
+    "mean_pairwise_feature_distance": {
+     "ci95_high": 1.206774915184,
+     "ci95_low": 0.619547937094,
+     "mean": 0.80699315891,
+     "std": 0.145140818563
+    },
+    "n": 24,
+    "quotas_met_fraction": {
+     "ci95_high": 0.75,
+     "ci95_low": 0.25,
+     "mean": 0.64475,
+     "std": 0.144861787577
+    },
+    "strata_covered_fraction": {
+     "ci95_high": 0.75,
+     "ci95_low": 0.5,
+     "mean": 0.74175,
+     "std": 0.044659125607
+    },
+    "stratum_counts": {
+     "MOPSglu": {
+      "ci95_high": 8.0,
+      "ci95_low": 1.0,
+      "mean": 3.934,
+      "std": 1.823086394003
+     },
+     "defocus_m10um": {
+      "ci95_high": 7.0,
+      "ci95_low": 1.0,
+      "mean": 3.547,
+      "std": 1.725627711878
+     },
+     "polar": {
+      "ci95_high": 13.0,
+      "ci95_low": 4.0,
+      "mean": 8.563,
+      "std": 2.253448690341
+     },
+     "seam": {
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "unique_cells_per_k": {
+     "ci95_high": 1.0,
+     "ci95_low": 0.833333333333,
+     "mean": 0.926541666667,
+     "std": 0.051147101987
+    },
+    "unique_maps_per_k": {
+     "ci95_high": 0.416666666667,
+     "ci95_low": 0.291666666667,
+     "mean": 0.370166666667,
+     "std": 0.034624573804
+    }
+   },
+   "8": {
+    "k": 8,
+    "mean_pairwise_feature_distance": {
+     "ci95_high": 1.416776058374,
+     "ci95_low": 0.527313015864,
+     "mean": 0.806551005287,
+     "std": 0.242820425327
+    },
+    "n": 8,
+    "quotas_met_fraction": {
+     "ci95_high": 0.5,
+     "ci95_low": 0.0,
+     "mean": 0.129,
+     "std": 0.145289366438
+    },
+    "strata_covered_fraction": {
+     "ci95_high": 0.75,
+     "ci95_low": 0.25,
+     "mean": 0.6195,
+     "std": 0.145240318094
+    },
+    "stratum_counts": {
+     "MOPSglu": {
+      "ci95_high": 4.0,
+      "ci95_low": 0.0,
+      "mean": 1.358,
+      "std": 1.066693957984
+     },
+     "defocus_m10um": {
+      "ci95_high": 4.0,
+      "ci95_low": 0.0,
+      "mean": 1.195,
+      "std": 1.012410489871
+     },
+     "polar": {
+      "ci95_high": 6.0,
+      "ci95_low": 0.0,
+      "mean": 2.876,
+      "std": 1.353005543226
+     },
+     "seam": {
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "unique_cells_per_k": {
+     "ci95_high": 1.0,
+     "ci95_low": 0.875,
+     "mean": 0.976625,
+     "std": 0.050933627153
+    },
+    "unique_maps_per_k": {
+     "ci95_high": 0.875,
+     "ci95_low": 0.5,
+     "mean": 0.69425,
+     "std": 0.123812105628
+    }
+   }
+  },
+  "n_seeds": 1000,
+  "seed": 119
+ },
+ "weights": {
+  "Div": 0.25,
+  "jitter_instability": 0.4,
+  "morph_overlap_disagreement": 0.35
+ }
+}

@@ -1,0 +1,73 @@
+{
+  "awaiting_human_lock": false,
+  "c4_l4_l5_blocked": true,
+  "firewall_runtime_evidence": {
+    "all_probes_blocked": true,
+    "locked": true,
+    "n_probes_blocked": 5
+  },
+  "g5_eligibility": "DEV_ONLY_READY",
+  "locked_classical_geometry_pass": true,
+  "morphometry_option1": "L1-as-frozen",
+  "q_eval_status": "INSUFFICIENT_PACKET",
+  "ratified_g4": {
+    "awaiting_human_lock": false,
+    "c4_l4_l5_blocked": true,
+    "c4_qualified": false,
+    "floors": {
+      "min_concordant_a4": 4,
+      "min_readable": 16,
+      "min_repeat_agree": 5
+    },
+    "g4_level": "L1",
+    "inputs": {
+      "baseline_win": false,
+      "calib_reg_pass": false,
+      "detector_unqualified": true,
+      "geometry_pass": true,
+      "mf04_unresolved": true,
+      "morphometry_pass": false,
+      "n_membranes_passing": 0
+    },
+    "n_concordant_a4": 0,
+    "packet_status": "INSUFFICIENT_PACKET",
+    "problems": [],
+    "q_eval_status": "INSUFFICIENT_PACKET",
+    "review": null
+  },
+  "ratified_level": "L1",
+  "release_scope": "dev_only_v0.1.x-dev",
+  "rule2_aggregation_unit": "pooled_eligible_rows_per_membrane",
+  "sealed_access_on_dev": 0,
+  "sealed_test_touched": false,
+  "split": "dev_review_v2_prior_exposed",
+  "split_tag": "locked_dev (prior-exposed review)",
+  "strict_g4": {
+    "awaiting_human_lock": false,
+    "c4_l4_l5_blocked": true,
+    "c4_qualified": false,
+    "floors": {
+      "min_concordant_a4": 4,
+      "min_readable": 16,
+      "min_repeat_agree": 5
+    },
+    "g4_level": "L0",
+    "inputs": {
+      "baseline_win": false,
+      "calib_reg_pass": false,
+      "detector_unqualified": true,
+      "geometry_pass": false,
+      "mf04_unresolved": true,
+      "morphometry_pass": false,
+      "n_membranes_passing": 0
+    },
+    "n_concordant_a4": 0,
+    "packet_status": "INSUFFICIENT_PACKET",
+    "problems": [],
+    "q_eval_status": "INSUFFICIENT_PACKET",
+    "review": null
+  },
+  "strict_level": "L0",
+  "v0_2_0_blocked": true,
+  "visual_qc_packet_role": "descriptive_visual_qc_packet"
+}

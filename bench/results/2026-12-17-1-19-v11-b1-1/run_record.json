@@ -1,0 +1,114 @@
+{
+ "allowlist_manifest_sha256": "0d6fe081fd0d982825e650b3147a8ed5a80be764747522186aa1dd821a7c1ae3",
+ "argv": [
+  "--cache-dir",
+  "<external>/v11_1_19_cache",
+  "--ckpt-dirs",
+  "bench/results/2026-12-17-1-19-v11-b1-r1/checkpoints",
+  "runs/1_19_v11/checkpoints/b1_5fold",
+  "--out",
+  "bench/results/2026-12-17-1-19-v11-b1-1",
+  "--tta",
+  "4",
+  "--workers",
+  "8"
+ ],
+ "banned_term_hits": [],
+ "cache_manifest_sha256": "f1066d179ca60aadcb89d8cb614a279dda4018cccc4a234f5059839b2a8af9b9",
+ "checkpoint_sha256s": {
+  "fold_0": {
+   "epochs_run": 0,
+   "path": "bench/results/2026-12-17-1-19-v11-b1-r1/checkpoints/b1_fold_0.pt",
+   "pinned": true,
+   "reused_checkpoint": true,
+   "sha256": "97b3d34dac5c7877afc5f9c0ff2d2b2cff10128100f9901c9c07b572ffb51ab9"
+  },
+  "fold_1": {
+   "epochs_run": 0,
+   "path": "bench/results/2026-12-17-1-19-v11-b1-r1/checkpoints/b1_fold_1.pt",
+   "pinned": true,
+   "reused_checkpoint": true,
+   "sha256": "b61266d2b660347ed5aa91e8802a029c224c2523ddd862c1d9f5f63282108626"
+  },
+  "fold_2": {
+   "epochs_run": 0,
+   "path": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_2.pt",
+   "pinned": true,
+   "reused_checkpoint": true,
+   "sha256": "8c75a3aa25937387408465906b5a379056e04f5c360b14bf715ef01d19190175"
+  },
+  "fold_3": {
+   "epochs_run": 0,
+   "path": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_3.pt",
+   "pinned": true,
+   "reused_checkpoint": true,
+   "sha256": "9e6cf8e2293a2bc8cc7f023789348dd825427d25d183ff7fec2822cd2853953e"
+  },
+  "fold_4": {
+   "epochs_run": 0,
+   "path": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_4.pt",
+   "pinned": true,
+   "reused_checkpoint": true,
+   "sha256": "9dbb0c761ab4bfbaabf500c5479300f4448936ab797e4ab485d43ff5af645ea1"
+  }
+ },
+ "code_git_status": [
+  "?? scripts/tb_1_19_v11_b1_1.py",
+  "?? src/mic_agent/tilebac_1_19/geometry_b1_1.py"
+ ],
+ "code_sha256": {
+  "scripts/tb_1_19_morphometry.py": "c9301f0de406a764270436b22faa720586f361093784b57b51657b52b6e4bbff",
+  "scripts/tb_1_19_track_s.py": "2458e9f20e5fde51f857008b566a8c63ea1f04ea690e4beb116ec83afd815949",
+  "scripts/tb_1_19_v11_b1_1.py": "50b2c377f3ad3439124376023f2b0540216c20774289d30679b9f458b1b0e9a4",
+  "scripts/tb_1_19_v11_geometry.py": "f1edc4740e97bacbf8572740b85eddc8204cb11e5baf67c758ad584c3a867ba3",
+  "src/mic_agent/tilebac_1_19/geometry.py": "20657a5a045adb692da056e351c36528631ed597d0c6a625297d9721e07cd87a",
+  "src/mic_agent/tilebac_1_19/geometry_b1_1.py": "8a06f3307e47f7c759a1f406515bb6a3bc0499c1b6b7025cbaf8d942c35b3c0a",
+  "src/mic_agent/tilebac_1_19/geometry_v11.py": "6c2472d6df1e8a65b4a638564d9e1753901854c680e9e31eeaddc8fced02d2e5",
+  "src/mic_agent/tilebac_1_19/isolation.py": "7f2ba6598e5019da354683766acb099bb56083b962196bbe87cccf6a1ab052a1",
+  "src/mic_agent/tilebac_1_19/losses.py": "fc56914477c28d5ca260a9b227e6a8e0477f14c99237df2f49c70082e98d73c4",
+  "src/mic_agent/tilebac_1_19/morphometry.py": "3b46fb2a06dddf05e062a73cbe3c9320e242c21afc3ff8dbc51db5a7461022de",
+  "src/mic_agent/tilebac_1_19/registration.py": "a07a48d3aec9cf9649b464875c9681e3d3aa9120a414e6f05d951984e031d389",
+  "src/mic_agent/tilebac_1_19/scheduler.py": "a0156218e73b0d43da7b7c9af4f0ad3bc033adbf4af68c5aaff66f46b341781f",
+  "src/mic_agent/tilebac_1_19/schema.py": "3f4239635cb75d832e183e27361b5cc55adb8e985df6c1759f4fc5367c31233c",
+  "src/mic_agent/tilebac_1_19/unet.py": "cd40dd76af74baa2b75bcee4a3ea4373babf5ef1d98d5eba19150a2ce4c7542e"
+ },
+ "command": "python scripts/tb_1_19_v11_b1_1.py --cache-dir <external>/v11_1_19_cache --ckpt-dirs bench/results/2026-12-17-1-19-v11-b1-r1/checkpoints runs/1_19_v11/checkpoints/b1_5fold --out bench/results/2026-12-17-1-19-v11-b1-1 --tta 4 --workers 8",
+ "committed_b1_summary": {
+  "path": "bench/results/2026-12-17-1-19-v11-b1-5fold/b1_summary.json",
+  "sha256": "d945c94532cec671895f3dfd60c8c58b8017b4a61092d7fe715e5c8e69003a0f"
+ },
+ "device": "cuda",
+ "device_status": "CUDA",
+ "firewall_selftest": {
+  "all_denied": true,
+  "locked": true,
+  "mode": "TUNE_ONLY",
+  "probes": {
+   "downgrade_mode": "DENIED",
+   "listdir_sealed_partition": "DENIED",
+   "open_locked_searchmap": "DENIED",
+   "open_sealed_searchmap": "DENIED",
+   "stat_sealed_partition": "DENIED"
+  }
+ },
+ "git_head": "032da849da6b45348ae9a68989ae37f8ed701f72",
+ "gpu_h": 0.09650294005870819,
+ "gpu_ledger": "not written by this script; book gpu_h separately",
+ "internal_token_hits": [],
+ "label": "selection_biased_tune_oof",
+ "output_problems": [],
+ "outputs_sha256": {
+  "NOTES.md": "17cfaf962b9a73a2abc01fe439bc85cadcb42992e3e03feff55b7fdfeeac08be",
+  "autonomous_contours.npz": "240c0968f7d48a78c57f8f34aacbceb5a6a856d74ea38b985fdd6bf9a2331e83",
+  "autonomous_contours_index.json": "d9c0b1846fd56ab6975b0cc7beb3a4a13b756f8c86330e78b538185ebb7a099b",
+  "autonomous_morphometry.json": "008d203c6c940d4bf8da5d37930c264b037593e200153338060d6fdabadf4492",
+  "b1_1_summary.json": "d3bb93c4a487a3a4547b73d6b672d8a0f4bfcc874c41932919d181f5d04884fb"
+ },
+ "split_1_19_v2": "bench/results/2026-12-16-1-19-rd-m0/split_1_19_v2.json",
+ "split_1_19_v2_sha256": "2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9",
+ "stage": "v11_geometry:b1-1",
+ "threads_per_worker": 1,
+ "training_epochs": 0,
+ "wall_s": 347.4,
+ "workers": 8
+}

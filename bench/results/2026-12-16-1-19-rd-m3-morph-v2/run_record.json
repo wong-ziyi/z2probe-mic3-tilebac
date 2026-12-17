@@ -1,0 +1,67 @@
+{
+ "argv": [
+  "--out",
+  "bench/results/2026-12-16-1-19-rd-m3-morph-v2",
+  "--workers",
+  "16",
+  "--seed",
+  "119"
+ ],
+ "banned_term_hits": [],
+ "code_git_status": [
+  "M src/mic_agent/tilebac_1_19/registration.py",
+  "?? scripts/tb_1_19_morphometry.py",
+  "?? src/mic_agent/tilebac_1_19/falsifiers.py",
+  "?? src/mic_agent/tilebac_1_19/morphometry.py",
+  "?? src/mic_agent/tilebac_1_19/taxonomy.py"
+ ],
+ "code_sha256": {
+  "scripts/tb_1_19_morphometry.py": "c9301f0de406a764270436b22faa720586f361093784b57b51657b52b6e4bbff",
+  "src/mic_agent/tilebac_1_19/falsifiers.py": "d5bf8bb285a54ddb099a32b05ce921c5a03b3503434d4dd1256ac64b3cfe4d4e",
+  "src/mic_agent/tilebac_1_19/geometry.py": "20657a5a045adb692da056e351c36528631ed597d0c6a625297d9721e07cd87a",
+  "src/mic_agent/tilebac_1_19/glrt.py": "c2228b44d3d3c7ebad00d9f68dbee433bf234d147fad88c8cffc560d42dacda1",
+  "src/mic_agent/tilebac_1_19/isolation.py": "7f2ba6598e5019da354683766acb099bb56083b962196bbe87cccf6a1ab052a1",
+  "src/mic_agent/tilebac_1_19/morphometry.py": "3b46fb2a06dddf05e062a73cbe3c9320e242c21afc3ff8dbc51db5a7461022de",
+  "src/mic_agent/tilebac_1_19/registration.py": "a07a48d3aec9cf9649b464875c9681e3d3aa9120a414e6f05d951984e031d389",
+  "src/mic_agent/tilebac_1_19/schema.py": "3f4239635cb75d832e183e27361b5cc55adb8e985df6c1759f4fc5367c31233c",
+  "src/mic_agent/tilebac_1_19/taxonomy.py": "ba54d4162fd369cdc5a71b838db14891326480f4595ffc814812528d5f027bba"
+ },
+ "command": "python scripts/tb_1_19_morphometry.py --out bench/results/2026-12-16-1-19-rd-m3-morph-v2 --workers 16 --seed 119",
+ "firewall_selftest": {
+  "all_denied": true,
+  "locked": true,
+  "mode": "TUNE_ONLY",
+  "probes": {
+   "downgrade_mode": "DENIED",
+   "listdir_sealed_partition": "DENIED",
+   "open_locked_searchmap": "DENIED",
+   "open_sealed_searchmap": "DENIED",
+   "stat_sealed_partition": "DENIED"
+  }
+ },
+ "git_head": "882904e03bb566ae656c9c3b11dd5b690bc0eb49",
+ "gpu_h": 0,
+ "label": "selection_biased_tune_oof",
+ "notes_lint": {
+  "claim_or_export_findings": 0,
+  "findings_by_rule": {
+   "de_dev:internal_gate_or_track": 3,
+   "de_dev:internal_id": 1,
+   "de_dev:internal_split_or_pilot": 1
+  },
+  "ran": true
+ },
+ "outputs_sha256": {
+  "NOTES.md": "1a4aec465ff958a26d467f12d651a7766e2ca2cc19c298abd875d2734ad40beb",
+  "figures_data/fig3b_dperi_track.json": "b84a1db14b67de6bca0515b7969ccc24550adb4bc64744b971cdf032d7b5058c",
+  "figures_data/fig3c_curvature_polar.json": "56ee660f402be2c883c0c673d5a6c66baf18db9974af16a8bcd50a1b8941b8cb",
+  "m3_morph_summary.json": "470b8cc1e442c00dbcbfc535d64370e2e60c82b6c319a00a74a04ccb8805e968"
+ },
+ "seed": 119,
+ "smoke": false,
+ "stage": "m3_step1",
+ "start_method": "forkserver",
+ "threads_per_worker": 1,
+ "wall_s": 93.8,
+ "workers": 16
+}

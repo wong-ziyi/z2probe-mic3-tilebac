@@ -1,0 +1,1090 @@
+{
+  "al_mode": "classical_zero_gpu",
+  "baseline_spec": {
+    "e0_comparators": [
+      "GLRT",
+      "P00_legacy_5px_snr",
+      "P01_ridge_untuned",
+      "P02_frozen_v1_raw_ncc",
+      "P03_detrended_local_contrast",
+      "S00_raw_open_polygon",
+      "S01_ridge_snap",
+      "S02_coupled_dp_b24"
+    ],
+    "m3_diagnostics_summary_sha256": "cd15c79b498901b3f91a76b0e01ac6a889371f2ecf401b43454ea7ddac01df6a",
+    "s0_definition": {
+      "definition": "coupled cut DP (b = 24, search +/- 8 px) on the packed 192-row blocks; a row is covered when its block passes the M1 first-match status; reference = annotated prior contour",
+      "morphometry_config": "M20",
+      "pooled_metrics": {
+        "BF1_5px": 0.7046624111280853,
+        "border_closures": 0,
+        "coverage": 0.5578043040125997,
+        "median_disp_px": 1.999895406014605,
+        "n_covered_rows": 250752,
+        "n_curves": 358,
+        "n_eligible_rows": 449534,
+        "n_reference_points": 449534,
+        "n_separation_rows": 165504,
+        "ordering_error": 0.0,
+        "precision_5px": 0.971589458907606,
+        "recall_5px": 0.5527924472898602,
+        "reference_kind": "prior_contour",
+        "tolerance_px": 5.0
+      },
+      "reference_caveat": "against the prior contour the displacement is bounded by the DP search range, so BF1 and displacement measure agreement with the annotation, not accuracy",
+      "search_half_px": 8
+    },
+    "s0_geometry": "S0_classical_coupled_dp"
+  },
+  "bundle_sha256": "068f454f2c2385783032a0d204cc4c8ed2324d7b3e072516e6762f273fdd5ae1",
+  "calibration_record": {
+    "m1_pooled_n_c": {
+      "IM": 160,
+      "OM": 161
+    },
+    "screen_audit_n_c": 99,
+    "source": "m1_summary.json (glrt.*.pooled_10map_crosscheck.n_c; g1_g1a.thresholds)",
+    "status": "INAPPLICABLE_RETIRED_G1A_SKIPP"
+  },
+  "code_hashes": {
+    "scripts/tb_1_19_audit.py": "787033110b503c6ea338b75229c546a75918ff665f71dc55035e563999b61368",
+    "scripts/tb_1_19_explore.py": "dbf08a59b3d990fcea7806a6d361096741653eb42b58bfaa327c7ee8074a6b44",
+    "scripts/tb_1_19_freeze.py": "35cd712e1124b585c28e207addd9f1ee62240639994e8f21d26b0678614ae489",
+    "scripts/tb_1_19_m3_diagnostics.py": "c5a381b3112004028fd2feb8f5a993f45f20d87b6337fd8c7d1debf55bc2e6e3",
+    "scripts/tb_1_19_morphometry.py": "c9301f0de406a764270436b22faa720586f361093784b57b51657b52b6e4bbff",
+    "scripts/tb_1_19_track_s.py": "2458e9f20e5fde51f857008b566a8c63ea1f04ea690e4beb116ec83afd815949",
+    "src/mic_agent/tilebac_1_19/__init__.py": "e99ed17637f81374e4e1faade20f830467ea639555ee87235c4304738f66d65d",
+    "src/mic_agent/tilebac_1_19/acquisition.py": "309c70d5ab0098e70221c129381b1da5d115571d4144b63e3178a43e410cb9c1",
+    "src/mic_agent/tilebac_1_19/denoising.py": "6a24d418d877ab3bd37452c9094b0f2175d0f4d16d66cdf6188fa0057659d2f1",
+    "src/mic_agent/tilebac_1_19/falsifiers.py": "d5bf8bb285a54ddb099a32b05ce921c5a03b3503434d4dd1256ac64b3cfe4d4e",
+    "src/mic_agent/tilebac_1_19/freeze.py": "3f9bc45f64820be2d565fcbbc773b39c82124fba5a653d9bb61b075e17bf0be9",
+    "src/mic_agent/tilebac_1_19/geometry.py": "20657a5a045adb692da056e351c36528631ed597d0c6a625297d9721e07cd87a",
+    "src/mic_agent/tilebac_1_19/glrt.py": "c2228b44d3d3c7ebad00d9f68dbee433bf234d147fad88c8cffc560d42dacda1",
+    "src/mic_agent/tilebac_1_19/isolation.py": "7f2ba6598e5019da354683766acb099bb56083b962196bbe87cccf6a1ab052a1",
+    "src/mic_agent/tilebac_1_19/ledger.py": "1d23ac73f062ec588d35f2bfa2b405a83cfe9dd84a3b9bc78e8c0c296ecd63aa",
+    "src/mic_agent/tilebac_1_19/losses.py": "fc56914477c28d5ca260a9b227e6a8e0477f14c99237df2f49c70082e98d73c4",
+    "src/mic_agent/tilebac_1_19/morphometry.py": "3b46fb2a06dddf05e062a73cbe3c9320e242c21afc3ff8dbc51db5a7461022de",
+    "src/mic_agent/tilebac_1_19/pilot_adapters.py": "9b9add3ba3254edbda1866003a7f1de47fc9adcf76ffe65621deb12189c8a244",
+    "src/mic_agent/tilebac_1_19/registration.py": "a07a48d3aec9cf9649b464875c9681e3d3aa9120a414e6f05d951984e031d389",
+    "src/mic_agent/tilebac_1_19/scheduler.py": "a0156218e73b0d43da7b7c9af4f0ad3bc033adbf4af68c5aaff66f46b341781f",
+    "src/mic_agent/tilebac_1_19/schema.py": "3f4239635cb75d832e183e27361b5cc55adb8e985df6c1759f4fc5367c31233c",
+    "src/mic_agent/tilebac_1_19/taxonomy.py": "ba54d4162fd369cdc5a71b838db14891326480f4595ffc814812528d5f027bba",
+    "src/mic_agent/tilebac_1_19/unet.py": "cd40dd76af74baa2b75bcee4a3ea4373babf5ef1d98d5eba19150a2ce4c7542e"
+  },
+  "detector_track": "RETIRED_G1A_SKIPP",
+  "e4": null,
+  "final_ledger_sha256": "34da245a55e10806d7b9992b45c3cf21215a3a76c27d818e2139aff1252cac54",
+  "g3_frozen": true,
+  "g4_level_derivation": {
+    "human_ratification": {
+      "classical_geometry_pass_ratified": true,
+      "mf05_mf06_residuals_acknowledged": true,
+      "null_primary_2se_convention_ratified": true,
+      "option1_l1_as_frozen_ratified": true,
+      "protocol_s10_clauses": {
+        "classical_geometry_pass": "Ratified 2026-12-16 10:20 JST after tune S0 metrics were observed and before any locked dev_fold 2-3 read. S0 fails Track S trigger thresholds on tune (BF1@5px 0.7047 < 0.75; coverage 0.5578 < 0.70) and is reported as such; no learned Track S arm was admitted (S10/S11 R1 HEURISTIC_PRUNED at 0.425 GPU-h incl. profiling). Classical geometry_pass := G1 Rule 1 AND G1 Rule 2 (>=50% eligible arc retention, both membranes) AND med_disp <= 5 px AND ordering_error <= 2% AND 0 border closures, recomputed on locked dev_fold 2-3 in the single M4 pass. Zero thresholds loosened (B-3). Both strict_level (L0) and ratified_level (L1) are dual-reported openly.",
+        "mf05_mf06_residuals": "CPython 3.12 sys.addaudithook stat/lstat and uninstallability trust-boundary residuals acknowledged and accepted for publication disclosure.",
+        "null_primary_2se_reporting_convention": "Ratified 2026-12-16 10:20 JST as a conservative reporting convention before G3_FROZEN: when the SearchMap-clustered primary polar-minus-lateral contrast is within 2 map SE of zero, relative-effect falsifiers F1..F5 are reported as not_evaluable_null_primary alongside the SearchMap-clustered effect, SE, minimum detectable difference (2 * map SE), and kappa@102nm physical measurement/support sanity note. F6 (exact 45 map-label permutations) is reported separately as exploratory.",
+        "option1_l1_as_frozen": "Option 1 ratified: L1-as-frozen (0 morphometry/Rule-3 amendments; d_peri paired repeatability remains UNRESOLVED/descriptive; sealed_test/ remains strictly locked and untouched)."
+      },
+      "ratified_at_iso": "2026-12-16T10:20:47+09:00",
+      "ratified_by": "project_maintainer",
+      "schema": "tb_1_19_human_ratification_v1",
+      "sealed_test_unlocked": false,
+      "status": "RATIFIED_IN_SESSION"
+    },
+    "m4_locked_read_allowed": true,
+    "ratified_level": "L1",
+    "strict_level": "L0"
+  },
+  "geometry_track": "S0_classical_coupled_dp",
+  "gpu_accounting": {
+    "gpu_accounting_complete": true,
+    "ledger": {
+      "checks": {
+        "ledger_spend_matches": true,
+        "no_replay_spend": true,
+        "no_unlisted_ledger_run": true,
+        "reserve_not_breached": true,
+        "train_runs_in_ledger": true
+      },
+      "note": "the profiling run predates the ledger booking of profile runs; its GPU-h are counted here and in gpu_h_spent_pre_replay",
+      "path": "bench/results/2026-12-16-1-19-rd-m5-export-dryrun/gpu_budget_ledger_public.json",
+      "pre_replay_spent_gpu_h": 0.42009289191828836,
+      "profile_run_in_ledger": false,
+      "sha256": "34da245a55e10806d7b9992b45c3cf21215a3a76c27d818e2139aff1252cac54"
+    },
+    "profiling_gpu_h": 0.004585528638627794,
+    "runs": [
+      {
+        "config_id": "S10",
+        "folds": [
+          0,
+          1
+        ],
+        "gpu_h": 0.16964893294705286,
+        "kind": "train",
+        "rung": "R1",
+        "seed": 119,
+        "status": "HEURISTIC_PRUNED"
+      },
+      {
+        "config_id": "S11",
+        "folds": [
+          0,
+          1
+        ],
+        "gpu_h": 0.2504439589712355,
+        "kind": "train",
+        "rung": "R1",
+        "seed": 119,
+        "status": "HEURISTIC_PRUNED"
+      },
+      {
+        "config_id": "S11",
+        "gpu_h": 0.004585528638627794,
+        "kind": "profile",
+        "note": "cuda profile",
+        "status": "PASSED"
+      }
+    ],
+    "total_pre_replay_gpu_h": 0.4246784205569161
+  },
+  "gpu_budget": {
+    "gpu_h_spent_pre_replay": 0.4246784205569161,
+    "hard_cap_gpu_h": 22.0,
+    "remaining_gpu_h": 21.575321579443,
+    "replay_reserve_gpu_h": 2.5,
+    "replay_reserve_intact": true
+  },
+  "label": "selection_biased_tune_oof",
+  "m0_census_digest": "a8b4f7954ae4659378bf0415bc2d806c2018b29e119c75957f420042b852ba83",
+  "m1_summary_sha256": "af257c4c3b96ec489b0b661742509e0c6eca5ad5b5262023c844259e1a1ec767",
+  "m3_morph_summary_sha256": "acb3d8331707709a01ae07082a3ca14eed0f16c4cb1e438337912e4f59afbec4",
+  "m4_locked_outputs_manifest": {
+    "display_crop_rule": {
+      "centre": "the centre of the shown unit on its prior contour",
+      "normalization": "1st-99th percentile to 0..1",
+      "sealed_maps": "never displayed",
+      "selection": "fixed before the read: per shown class the unit with the smallest id; no crop is chosen, replaced or re-cropped after outcomes are seen",
+      "size_px": [
+        192,
+        192
+      ]
+    },
+    "outcome_panel": "figures_data/fig3d_outcome_panel.json (variant_L0 and variant_L1)",
+    "read_allowed_only_if": "verify_frozen_bundle(...)['m4_locked_read_allowed'] is True",
+    "required_outputs": [
+      "locked_read_summary.json",
+      "predictions_sha256.json",
+      "q_eval_blind_manifest.json",
+      "q_eval_commit.json",
+      "g4_claim_lock.json",
+      "locked_display_crops.json",
+      "figures_data/fig2b_baselines.json",
+      "figures_data/fig2c_repeatability.json",
+      "figures_data/fig3a_cell_overlay.json",
+      "figures_data/fig3b_dperi_track.json",
+      "figures_data/fig3c_curvature_polar.json",
+      "figures_data/fig3d_outcome_panel.json",
+      "run_record.json",
+      "NOTES.md"
+    ]
+  },
+  "morphometry_config": "M20",
+  "morphometry_g3_status": {
+    "floor_met": true,
+    "g3_morphometry_pass": false,
+    "status": "NOT_PASSED",
+    "statuses": {
+      "H_d": "FAIL",
+      "d_peri": "PASS",
+      "kappa_102nm": "FAIL",
+      "polar_lateral": "UNRESOLVED_FLOOR"
+    },
+    "tier": "all_both_view_qc",
+    "tier_role": "reported"
+  },
+  "q_acquire": {
+    "claim_limit": "proxy stratum-coverage and non-redundancy only; zero verified learning gain without prospective labels",
+    "gpu_h_scoring": 0.0,
+    "k": 24,
+    "k_filled": 24,
+    "label": "selection_biased_tune_oof",
+    "max_per_cell": 1,
+    "missing_signal_counts": {
+      "Div": 0,
+      "jitter_instability": 0,
+      "morph_overlap_disagreement": 932
+    },
+    "mode": "classical_zero_gpu",
+    "n_candidates": 1017,
+    "prefix_benchmarks": {
+      "16": {
+        "diversity_only": {
+          "k": 16,
+          "mean_pairwise_feature_distance": 2.556742799122,
+          "n": 16,
+          "quotas_met_fraction": 0.5,
+          "strata_covered_fraction": 0.75,
+          "stratum_counts": {
+            "MOPSglu": 4,
+            "defocus_m10um": 1,
+            "polar": 10,
+            "seam": 0
+          },
+          "unique_cells_per_k": 1.0,
+          "unique_maps_per_k": 0.5625
+        },
+        "q_acquire": {
+          "k": 16,
+          "mean_pairwise_feature_distance": 1.615011532681,
+          "n": 16,
+          "quotas_met_fraction": 0.75,
+          "strata_covered_fraction": 0.75,
+          "stratum_counts": {
+            "MOPSglu": 3,
+            "defocus_m10um": 8,
+            "polar": 7,
+            "seam": 0
+          },
+          "unique_cells_per_k": 1.0,
+          "unique_maps_per_k": 0.25
+        },
+        "uncertainty_only": {
+          "k": 16,
+          "mean_pairwise_feature_distance": 0.971834966521,
+          "n": 16,
+          "quotas_met_fraction": 0.25,
+          "strata_covered_fraction": 0.5,
+          "stratum_counts": {
+            "MOPSglu": 0,
+            "defocus_m10um": 12,
+            "polar": 4,
+            "seam": 0
+          },
+          "unique_cells_per_k": 0.1875,
+          "unique_maps_per_k": 0.125
+        },
+        "uniform": {
+          "k": 16,
+          "mean_pairwise_feature_distance": 0.854015708278,
+          "n": 16,
+          "quotas_met_fraction": 0.5,
+          "strata_covered_fraction": 0.75,
+          "stratum_counts": {
+            "MOPSglu": 4,
+            "defocus_m10um": 3,
+            "polar": 5,
+            "seam": 0
+          },
+          "unique_cells_per_k": 1.0,
+          "unique_maps_per_k": 0.5625
+        }
+      },
+      "24": {
+        "diversity_only": {
+          "k": 24,
+          "mean_pairwise_feature_distance": 2.477746021478,
+          "n": 24,
+          "quotas_met_fraction": 0.75,
+          "strata_covered_fraction": 0.75,
+          "stratum_counts": {
+            "MOPSglu": 4,
+            "defocus_m10um": 5,
+            "polar": 14,
+            "seam": 0
+          },
+          "unique_cells_per_k": 0.9166666666666666,
+          "unique_maps_per_k": 0.375
+        },
+        "q_acquire": {
+          "k": 24,
+          "mean_pairwise_feature_distance": 1.535427578466,
+          "n": 24,
+          "quotas_met_fraction": 0.75,
+          "strata_covered_fraction": 0.75,
+          "stratum_counts": {
+            "MOPSglu": 3,
+            "defocus_m10um": 10,
+            "polar": 7,
+            "seam": 0
+          },
+          "unique_cells_per_k": 1.0,
+          "unique_maps_per_k": 0.20833333333333334
+        },
+        "uncertainty_only": {
+          "k": 24,
+          "mean_pairwise_feature_distance": 0.897042854227,
+          "n": 24,
+          "quotas_met_fraction": 0.5,
+          "strata_covered_fraction": 0.75,
+          "stratum_counts": {
+            "MOPSglu": 1,
+            "defocus_m10um": 14,
+            "polar": 7,
+            "seam": 0
+          },
+          "unique_cells_per_k": 0.25,
+          "unique_maps_per_k": 0.125
+        },
+        "uniform": {
+          "k": 24,
+          "mean_pairwise_feature_distance": 0.787142374381,
+          "n": 24,
+          "quotas_met_fraction": 0.75,
+          "strata_covered_fraction": 0.75,
+          "stratum_counts": {
+            "MOPSglu": 6,
+            "defocus_m10um": 4,
+            "polar": 7,
+            "seam": 0
+          },
+          "unique_cells_per_k": 0.9583333333333334,
+          "unique_maps_per_k": 0.4166666666666667
+        }
+      },
+      "8": {
+        "diversity_only": {
+          "k": 8,
+          "mean_pairwise_feature_distance": 3.360618088795,
+          "n": 8,
+          "quotas_met_fraction": 0.25,
+          "strata_covered_fraction": 0.75,
+          "stratum_counts": {
+            "MOPSglu": 4,
+            "defocus_m10um": 1,
+            "polar": 5,
+            "seam": 0
+          },
+          "unique_cells_per_k": 1.0,
+          "unique_maps_per_k": 0.625
+        },
+        "q_acquire": {
+          "k": 8,
+          "mean_pairwise_feature_distance": 1.752060317728,
+          "n": 8,
+          "quotas_met_fraction": 0.5,
+          "strata_covered_fraction": 0.75,
+          "stratum_counts": {
+            "MOPSglu": 3,
+            "defocus_m10um": 5,
+            "polar": 5,
+            "seam": 0
+          },
+          "unique_cells_per_k": 1.0,
+          "unique_maps_per_k": 0.25
+        },
+        "uncertainty_only": {
+          "k": 8,
+          "mean_pairwise_feature_distance": 0.550360183566,
+          "n": 8,
+          "quotas_met_fraction": 0.25,
+          "strata_covered_fraction": 0.25,
+          "stratum_counts": {
+            "MOPSglu": 0,
+            "defocus_m10um": 5,
+            "polar": 0,
+            "seam": 0
+          },
+          "unique_cells_per_k": 0.25,
+          "unique_maps_per_k": 0.25
+        },
+        "uniform": {
+          "k": 8,
+          "mean_pairwise_feature_distance": 0.848387244893,
+          "n": 8,
+          "quotas_met_fraction": 0.25,
+          "strata_covered_fraction": 0.75,
+          "stratum_counts": {
+            "MOPSglu": 1,
+            "defocus_m10um": 2,
+            "polar": 1,
+            "seam": 0
+          },
+          "unique_cells_per_k": 1.0,
+          "unique_maps_per_k": 0.75
+        }
+      }
+    },
+    "queue": [
+      {
+        "cell": "Tile_521253_3_c11_0",
+        "id": "20250630_200447:Tile_521253_3_c11_0:64",
+        "map": "20250630_200447",
+        "phase": "quota:MOPSglu",
+        "rank": 1,
+        "score": 0.763249754179,
+        "strata": [
+          "MOPSglu"
+        ]
+      },
+      {
+        "cell": "Tile_521547_24_c568_2",
+        "id": "20250630_200447:Tile_521547_24_c568_2:230",
+        "map": "20250630_200447",
+        "phase": "quota:MOPSglu",
+        "rank": 2,
+        "score": 0.742453294002,
+        "strata": [
+          "MOPSglu",
+          "polar"
+        ]
+      },
+      {
+        "cell": "Tile_521547_24_c571_3",
+        "id": "20250630_200447:Tile_521547_24_c571_3:3197",
+        "map": "20250630_200447",
+        "phase": "quota:MOPSglu",
+        "rank": 3,
+        "score": 0.741347099312,
+        "strata": [
+          "MOPSglu",
+          "polar"
+        ]
+      },
+      {
+        "cell": "Tile_30526952_36_c278_1",
+        "id": "20250630_025955:Tile_30526952_36_c278_1:780",
+        "map": "20250630_025955",
+        "phase": "quota:defocus_m10um",
+        "rank": 4,
+        "score": 0.939109838626,
+        "strata": [
+          "defocus_m10um"
+        ]
+      },
+      {
+        "cell": "Tile_30526532_6_c222_0",
+        "id": "20250630_025955:Tile_30526532_6_c222_0:416",
+        "map": "20250630_025955",
+        "phase": "quota:defocus_m10um",
+        "rank": 5,
+        "score": 0.815707964602,
+        "strata": [
+          "defocus_m10um"
+        ]
+      },
+      {
+        "cell": "Tile_30527064_44_c274_0",
+        "id": "20250630_025955:Tile_30527064_44_c274_0:1911",
+        "map": "20250630_025955",
+        "phase": "quota:polar",
+        "rank": 6,
+        "score": 0.786406096362,
+        "strata": [
+          "defocus_m10um",
+          "polar"
+        ]
+      },
+      {
+        "cell": "Tile_30527064_44_c275_1",
+        "id": "20250630_025955:Tile_30527064_44_c275_1:941",
+        "map": "20250630_025955",
+        "phase": "quota:polar",
+        "rank": 7,
+        "score": 0.783652900688,
+        "strata": [
+          "defocus_m10um",
+          "polar"
+        ]
+      },
+      {
+        "cell": "Tile_30527064_44_c289_3",
+        "id": "20250630_025955:Tile_30527064_44_c289_3:1482",
+        "map": "20250630_025955",
+        "phase": "quota:polar",
+        "rank": 8,
+        "score": 0.781833824975,
+        "strata": [
+          "defocus_m10um",
+          "polar"
+        ]
+      },
+      {
+        "cell": "Tile_30526952_36_c425_2",
+        "id": "20250630_025955:Tile_30526952_36_c425_2:800",
+        "map": "20250630_025955",
+        "phase": "quota:polar",
+        "rank": 9,
+        "score": 0.780948869223,
+        "strata": [
+          "defocus_m10um",
+          "polar"
+        ]
+      },
+      {
+        "cell": "Tile_30526630_13_c43-590_0",
+        "id": "20250630_025955:Tile_30526630_13_c43-590_0:608",
+        "map": "20250630_025955",
+        "phase": "fill",
+        "rank": 10,
+        "score": 0.807841691249,
+        "strata": [
+          "defocus_m10um"
+        ]
+      },
+      {
+        "cell": "Tile_30526811_26_c387_0",
+        "id": "20250630_025955:Tile_30526811_26_c387_0:608",
+        "map": "20250630_025955",
+        "phase": "fill",
+        "rank": 11,
+        "score": 0.807030481809,
+        "strata": [
+          "defocus_m10um"
+        ]
+      },
+      {
+        "cell": "Tile_30527847_27_c530_1",
+        "id": "20250630_031607:Tile_30527847_27_c530_1:1914",
+        "map": "20250630_031607",
+        "phase": "fill",
+        "rank": 12,
+        "score": 0.801892822026,
+        "strata": []
+      },
+      {
+        "cell": "Tile_30531140_38_c67_0",
+        "id": "20250630_040556:Tile_30531140_38_c67_0:224",
+        "map": "20250630_040556",
+        "phase": "fill",
+        "rank": 13,
+        "score": 0.78645526057,
+        "strata": []
+      },
+      {
+        "cell": "Tile_30527721_18_c378_0",
+        "id": "20250630_031607:Tile_30527721_18_c378_0:200",
+        "map": "20250630_031607",
+        "phase": "fill",
+        "rank": 14,
+        "score": 0.785144600613,
+        "strata": []
+      },
+      {
+        "cell": "Tile_30527833_26_c418_1",
+        "id": "20250630_031607:Tile_30527833_26_c418_1:32",
+        "map": "20250630_031607",
+        "phase": "fill",
+        "rank": 15,
+        "score": 0.781440511308,
+        "strata": []
+      },
+      {
+        "cell": "Tile_30530618_1_c355_1",
+        "id": "20250630_040556:Tile_30530618_1_c355_1:32",
+        "map": "20250630_040556",
+        "phase": "fill",
+        "rank": 16,
+        "score": 0.777507374631,
+        "strata": [
+          "polar"
+        ]
+      },
+      {
+        "cell": "Tile_29528541_8_c93_0",
+        "id": "20250629_135741:Tile_29528541_8_c93_0:598",
+        "map": "20250629_135741",
+        "phase": "fill",
+        "rank": 17,
+        "score": 0.76482300885,
+        "strata": []
+      },
+      {
+        "cell": "Tile_30527847_27_c531_2",
+        "id": "20250630_031607:Tile_30527847_27_c531_2:958",
+        "map": "20250630_031607",
+        "phase": "fill",
+        "rank": 18,
+        "score": 0.758947885939,
+        "strata": []
+      },
+      {
+        "cell": "Tile_30527735_19_c18_0",
+        "id": "20250630_031607:Tile_30527735_19_c18_0:224",
+        "map": "20250630_031607",
+        "phase": "fill",
+        "rank": 19,
+        "score": 0.752433628319,
+        "strata": []
+      },
+      {
+        "cell": "Tile_30526867_30_c286-380_0",
+        "id": "20250630_025955:Tile_30526867_30_c286-380_0:1600",
+        "map": "20250630_025955",
+        "phase": "fill",
+        "rank": 20,
+        "score": 0.747517207473,
+        "strata": [
+          "defocus_m10um"
+        ]
+      },
+      {
+        "cell": "Tile_30527945_34_c232-446_0",
+        "id": "20250630_031607:Tile_30527945_34_c232-446_0:852",
+        "map": "20250630_031607",
+        "phase": "fill",
+        "rank": 21,
+        "score": 0.743190757129,
+        "strata": []
+      },
+      {
+        "cell": "Tile_30527595_9_c126-331_0",
+        "id": "20250630_031607:Tile_30527595_9_c126-331_0:690",
+        "map": "20250630_031607",
+        "phase": "fill",
+        "rank": 22,
+        "score": 0.741347099312,
+        "strata": []
+      },
+      {
+        "cell": "Tile_30527121_48_c37_0",
+        "id": "20250630_025955:Tile_30527121_48_c37_0:32",
+        "map": "20250630_025955",
+        "phase": "fill",
+        "rank": 23,
+        "score": 0.741125860374,
+        "strata": [
+          "defocus_m10um"
+        ]
+      },
+      {
+        "cell": "Tile_30528084_44_c119-203_0",
+        "id": "20250630_031607:Tile_30528084_44_c119-203_0:1024",
+        "map": "20250630_031607",
+        "phase": "fill",
+        "rank": 24,
+        "score": 0.740609636185,
+        "strata": []
+      }
+    ],
+    "quota_counts": {
+      "MOPSglu": 3,
+      "defocus_m10um": 10,
+      "polar": 7,
+      "seam": 0
+    },
+    "quotas": {
+      "MOPSglu": 3,
+      "defocus_m10um": 2,
+      "polar": 6,
+      "seam": 3
+    },
+    "quotas_met": {
+      "MOPSglu": true,
+      "defocus_m10um": true,
+      "polar": true,
+      "seam": false
+    },
+    "relaxed_cell_cap": false,
+    "schema": "tb_1_19_q_acquire_v1",
+    "scope": "TUNE_ONLY",
+    "selected_ids": [
+      "20250630_200447:Tile_521253_3_c11_0:64",
+      "20250630_200447:Tile_521547_24_c568_2:230",
+      "20250630_200447:Tile_521547_24_c571_3:3197",
+      "20250630_025955:Tile_30526952_36_c278_1:780",
+      "20250630_025955:Tile_30526532_6_c222_0:416",
+      "20250630_025955:Tile_30527064_44_c274_0:1911",
+      "20250630_025955:Tile_30527064_44_c275_1:941",
+      "20250630_025955:Tile_30527064_44_c289_3:1482",
+      "20250630_025955:Tile_30526952_36_c425_2:800",
+      "20250630_025955:Tile_30526630_13_c43-590_0:608",
+      "20250630_025955:Tile_30526811_26_c387_0:608",
+      "20250630_031607:Tile_30527847_27_c530_1:1914",
+      "20250630_040556:Tile_30531140_38_c67_0:224",
+      "20250630_031607:Tile_30527721_18_c378_0:200",
+      "20250630_031607:Tile_30527833_26_c418_1:32",
+      "20250630_040556:Tile_30530618_1_c355_1:32",
+      "20250629_135741:Tile_29528541_8_c93_0:598",
+      "20250630_031607:Tile_30527847_27_c531_2:958",
+      "20250630_031607:Tile_30527735_19_c18_0:224",
+      "20250630_025955:Tile_30526867_30_c286-380_0:1600",
+      "20250630_031607:Tile_30527945_34_c232-446_0:852",
+      "20250630_031607:Tile_30527595_9_c126-331_0:690",
+      "20250630_025955:Tile_30527121_48_c37_0:32",
+      "20250630_031607:Tile_30528084_44_c119-203_0:1024"
+    ],
+    "shortfalls": {
+      "seam": 3
+    },
+    "signal_provenance": {
+      "Div": {
+        "imputation": "rank-neutral 0.5 where the signal is missing",
+        "missing_count": 0,
+        "missing_fraction": 0.0,
+        "weight": 0.25
+      },
+      "jitter_instability": {
+        "imputation": "rank-neutral 0.5 where the signal is missing",
+        "missing_count": 0,
+        "missing_fraction": 0.0,
+        "weight": 0.4
+      },
+      "morph_overlap_disagreement": {
+        "imputation": "rank-neutral 0.5 where the signal is missing",
+        "missing_count": 932,
+        "missing_fraction": 0.916420845624,
+        "note": "overlap-only by construction (defined only on blocks belonging to overlap arcs passing both-view QC; non-overlap blocks receive rank-neutral 0.5 imputation)",
+        "weight": 0.35
+      }
+    },
+    "uniform_baseline_mc": {
+      "by_k": {
+        "16": {
+          "k": 16,
+          "mean_pairwise_feature_distance": {
+            "ci95_high": 1.348378231194,
+            "ci95_low": 0.594772159521,
+            "mean": 0.803354264714,
+            "std": 0.174056649056
+          },
+          "n": 16,
+          "quotas_met_fraction": {
+            "ci95_high": 0.75,
+            "ci95_low": 0.0,
+            "mean": 0.4375,
+            "std": 0.194213156094
+          },
+          "strata_covered_fraction": {
+            "ci95_high": 0.75,
+            "ci95_low": 0.5,
+            "mean": 0.715,
+            "std": 0.087464278423
+          },
+          "stratum_counts": {
+            "MOPSglu": {
+              "ci95_high": 6.0,
+              "ci95_low": 0.0,
+              "mean": 2.622,
+              "std": 1.483615853245
+            },
+            "defocus_m10um": {
+              "ci95_high": 6.0,
+              "ci95_low": 0.0,
+              "mean": 2.382,
+              "std": 1.428312290782
+            },
+            "polar": {
+              "ci95_high": 9.0,
+              "ci95_low": 2.0,
+              "mean": 5.713,
+              "std": 1.87099732763
+            },
+            "seam": {
+              "ci95_high": 0.0,
+              "ci95_low": 0.0,
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "unique_cells_per_k": {
+            "ci95_high": 1.0,
+            "ci95_low": 0.8125,
+            "mean": 0.952875,
+            "std": 0.049823281456
+          },
+          "unique_maps_per_k": {
+            "ci95_high": 0.625,
+            "ci95_low": 0.375,
+            "mean": 0.49125,
+            "std": 0.063010415806
+          }
+        },
+        "24": {
+          "k": 24,
+          "mean_pairwise_feature_distance": {
+            "ci95_high": 1.206774915184,
+            "ci95_low": 0.619547937094,
+            "mean": 0.80699315891,
+            "std": 0.145140818563
+          },
+          "n": 24,
+          "quotas_met_fraction": {
+            "ci95_high": 0.75,
+            "ci95_low": 0.25,
+            "mean": 0.64475,
+            "std": 0.144861787577
+          },
+          "strata_covered_fraction": {
+            "ci95_high": 0.75,
+            "ci95_low": 0.5,
+            "mean": 0.74175,
+            "std": 0.044659125607
+          },
+          "stratum_counts": {
+            "MOPSglu": {
+              "ci95_high": 8.0,
+              "ci95_low": 1.0,
+              "mean": 3.934,
+              "std": 1.823086394003
+            },
+            "defocus_m10um": {
+              "ci95_high": 7.0,
+              "ci95_low": 1.0,
+              "mean": 3.547,
+              "std": 1.725627711878
+            },
+            "polar": {
+              "ci95_high": 13.0,
+              "ci95_low": 4.0,
+              "mean": 8.563,
+              "std": 2.253448690341
+            },
+            "seam": {
+              "ci95_high": 0.0,
+              "ci95_low": 0.0,
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "unique_cells_per_k": {
+            "ci95_high": 1.0,
+            "ci95_low": 0.833333333333,
+            "mean": 0.926541666667,
+            "std": 0.051147101987
+          },
+          "unique_maps_per_k": {
+            "ci95_high": 0.416666666667,
+            "ci95_low": 0.291666666667,
+            "mean": 0.370166666667,
+            "std": 0.034624573804
+          }
+        },
+        "8": {
+          "k": 8,
+          "mean_pairwise_feature_distance": {
+            "ci95_high": 1.416776058374,
+            "ci95_low": 0.527313015864,
+            "mean": 0.806551005287,
+            "std": 0.242820425327
+          },
+          "n": 8,
+          "quotas_met_fraction": {
+            "ci95_high": 0.5,
+            "ci95_low": 0.0,
+            "mean": 0.129,
+            "std": 0.145289366438
+          },
+          "strata_covered_fraction": {
+            "ci95_high": 0.75,
+            "ci95_low": 0.25,
+            "mean": 0.6195,
+            "std": 0.145240318094
+          },
+          "stratum_counts": {
+            "MOPSglu": {
+              "ci95_high": 4.0,
+              "ci95_low": 0.0,
+              "mean": 1.358,
+              "std": 1.066693957984
+            },
+            "defocus_m10um": {
+              "ci95_high": 4.0,
+              "ci95_low": 0.0,
+              "mean": 1.195,
+              "std": 1.012410489871
+            },
+            "polar": {
+              "ci95_high": 6.0,
+              "ci95_low": 0.0,
+              "mean": 2.876,
+              "std": 1.353005543226
+            },
+            "seam": {
+              "ci95_high": 0.0,
+              "ci95_low": 0.0,
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "unique_cells_per_k": {
+            "ci95_high": 1.0,
+            "ci95_low": 0.875,
+            "mean": 0.976625,
+            "std": 0.050933627153
+          },
+          "unique_maps_per_k": {
+            "ci95_high": 0.875,
+            "ci95_low": 0.5,
+            "mean": 0.69425,
+            "std": 0.123812105628
+          }
+        }
+      },
+      "n_seeds": 1000,
+      "seed": 119
+    },
+    "weights": {
+      "Div": 0.25,
+      "jitter_instability": 0.4,
+      "morph_overlap_disagreement": 0.35
+    }
+  },
+  "q_eval_spec": {
+    "allow_arc_reuse": false,
+    "calibration_min_length_nm": 306,
+    "commit_required": true,
+    "commit_scheme": "salted_sha256",
+    "disjoint_from_q_acquire": true,
+    "max_per_cell": 1,
+    "max_per_map": 5,
+    "n_arcs": 24,
+    "n_calibration_items": 4,
+    "n_hidden_repeats": 6,
+    "shortage_rule": "INSUFFICIENT_PACKET",
+    "shortage_status": "INSUFFICIENT_PACKET"
+  },
+  "replay_spec": {
+    "allowed_paths": [
+      "frozen_bundle.json (this bundle, verified before any read)",
+      "data/challenges_2026/1.19: tune and locked-review SearchMaps of the static split only"
+    ],
+    "entrypoint": "scripts/tb_1_19_evaluate_locked.py",
+    "entrypoint_present_at_freeze": false,
+    "excluded_paths": [
+      "data/challenges_2026/1.19/sealed_test",
+      "every sealed SearchMap id of the static split"
+    ],
+    "mode": "LOCKED_DEV_ONCE",
+    "passes": 1,
+    "post_read_tuning": "none",
+    "sealed_access_on_dev": 0
+  },
+  "schema": "tb_1_19_frozen_bundle_v2",
+  "split_digest": "2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9",
+  "status": "G3_FROZEN",
+  "track_s_arms": [
+    {
+      "admission_problems": [
+        "rung_not_R2",
+        "folds_not_0_to_4",
+        "maps_eval_not_10_distinct_maps",
+        "run_status_not_PASSED",
+        "g3_inputs_missing"
+      ],
+      "arm": "S10",
+      "g3_admitted": false,
+      "g3_reasons": [
+        "bf1_5px<0.75",
+        "coverage<0.70",
+        "repeatability_degradation>10%",
+        "no_win_over_s0",
+        "metric_regression>0.02"
+      ],
+      "gpu_h": 0.16964893294705286,
+      "run_status": "HEURISTIC_PRUNED",
+      "rung": "R1"
+    },
+    {
+      "admission_problems": [
+        "rung_not_R2",
+        "folds_not_0_to_4",
+        "maps_eval_not_10_distinct_maps",
+        "run_status_not_PASSED",
+        "g3_inputs_missing"
+      ],
+      "arm": "S11",
+      "g3_admitted": false,
+      "g3_reasons": [
+        "bf1_5px<0.75",
+        "coverage<0.70",
+        "repeatability_degradation>10%",
+        "no_win_over_s0",
+        "metric_regression>0.02"
+      ],
+      "gpu_h": 0.2504439589712355,
+      "run_status": "HEURISTIC_PRUNED",
+      "rung": "R1"
+    }
+  ],
+  "track_s_outcome": "R1_HEURISTIC_PRUNED_ALL_ARMS",
+  "track_s_reconciliation": {
+    "arms": {
+      "S10_region_only_unet": {
+        "executed": true,
+        "folds": [
+          0,
+          1
+        ],
+        "g3_admitted": false,
+        "g3_reasons": [
+          "bf1_5px<0.75",
+          "coverage<0.70",
+          "repeatability_degradation>10%",
+          "no_win_over_s0",
+          "metric_regression>0.02"
+        ],
+        "gpu_h": 0.16964893294705286,
+        "n_eval_maps": 4,
+        "rung": "R1",
+        "seeds": [
+          119
+        ],
+        "smoke": false,
+        "status": "HEURISTIC_PRUNED",
+        "summary_sha256": "d8f08e8d27f17991bbf9aac8bfc8c437ec84b29d2b57f6ab165d2103fc950829"
+      },
+      "S11_dual_head": {
+        "executed": true,
+        "folds": [
+          0,
+          1
+        ],
+        "g3_admitted": false,
+        "g3_reasons": [
+          "bf1_5px<0.75",
+          "coverage<0.70",
+          "repeatability_degradation>10%",
+          "no_win_over_s0",
+          "metric_regression>0.02"
+        ],
+        "gpu_h": 0.2504439589712355,
+        "n_eval_maps": 4,
+        "rung": "R1",
+        "seeds": [
+          119
+        ],
+        "smoke": false,
+        "status": "HEURISTIC_PRUNED",
+        "summary_sha256": "3bce971010ec9f1a7f13c2ece3f3a2af921fbf757d69d1edf7d6c8b37eb5e409"
+      },
+      "S12_skeleton_recall_or_cldice_if_fragmenting": {
+        "executed": false,
+        "gpu_h": 0.0,
+        "label": "S12_skeleton_recall_or_cldice_if_fragmenting",
+        "reason": "not launched before the freeze; no GPU-h spent, no result exists",
+        "status": "not_run"
+      },
+      "optional_fold_safe_structn2v": {
+        "executed": false,
+        "gpu_h": 0.0,
+        "label": "optional fold-safe StructN2V",
+        "reason": "not launched before the freeze; no GPU-h spent, no result exists",
+        "status": "not_run"
+      },
+      "optional_one_tier1_family": {
+        "executed": false,
+        "gpu_h": 0.0,
+        "label": "optional tier-1 family (Detectron2)",
+        "reason": "not launched before the freeze; no GPU-h spent, no result exists",
+        "status": "not_run"
+      }
+    },
+    "n_executed": 2,
+    "n_not_run": 3,
+    "source": "bench/results/2026-12-16-1-19-rd-m0/exploration_space.yaml",
+    "source_sha256": "4b6728ae53a49f9e970756026bfb448ea390704a1c9edb6856fe6c3f7f4fc837"
+  },
+  "sanitization_metadata": {
+    "original_path": "bench/results/2026-12-16-1-19-rd-m3-freeze-v4/frozen_bundle.json",
+    "original_file_sha256": "d02115216759bf8b7171edccd330f79028d8757e58bd398452bf6e85aa079a20",
+    "original_bundle_sha256": "068f454f2c2385783032a0d204cc4c8ed2324d7b3e072516e6762f273fdd5ae1",
+    "scrubbed_fields": [
+      "g4_level_derivation.human_ratification.ratified_by",
+      "g4_level_derivation.human_ratification.user_verbatim_directive",
+      "gpu_accounting.ledger.path"
+    ]
+  }
+}

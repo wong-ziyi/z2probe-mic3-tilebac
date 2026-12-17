@@ -1,0 +1,15 @@
+{
+  "schema": "tb_1_19_notes_addendum_sha256_v1",
+  "notes_file": "NOTES.md",
+  "addendum_date": "2026-12-17",
+  "original_run_record_notes_sha256": "17cfaf962b9a73a2abc01fe439bc85cadcb42992e3e03feff55b7fdfeeac08be",
+  "prior_r2_addendum_notes_sha256": "c43b74b4a0a66b33bc1dcc996ba4f37a37141ae9cd07bb4bb5c9cfed2e004a85",
+  "final_notes_sha256": "d00b8f84cf35ea39e2ae00c9a0c4cc63a5cb2c7c1d80816a1fad6235923e2dda",
+  "unchanged_files_sha256": {
+    "b1_1_summary.json": "d3bb93c4a487a3a4547b73d6b672d8a0f4bfcc874c41932919d181f5d04884fb",
+    "autonomous_contours.npz": "240c0968f7d48a78c57f8f34aacbceb5a6a856d74ea38b985fdd6bf9a2331e83",
+    "autonomous_contours_index.json": "d9c0b1846fd56ab6975b0cc7beb3a4a13b756f8c86330e78b538185ebb7a099b",
+    "autonomous_morphometry.json": "008d203c6c940d4bf8da5d37930c264b037593e200153338060d6fdabadf4492",
+    "run_record.json": "987430946c1b7a3693010f78618fbc268f0fa0554f045fafcf8b85b5a0bfe52c"
+  }
+}

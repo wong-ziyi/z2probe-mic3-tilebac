@@ -1,0 +1,30 @@
+{
+  "configs": [
+    "S10",
+    "S11"
+  ],
+  "full_5fold_arms": [],
+  "oom_batch_halving_retries": 0,
+  "oom_events": [],
+  "pre_replay_spent_gpu_h": 0.42009289191828836,
+  "replay_spent_gpu_h": 0.0,
+  "runs": [
+    {
+      "config_id": "S10",
+      "full_5fold": false,
+      "gpu_h": 0.16964893294705286,
+      "note": "rung R1, folds [0, 1]",
+      "replay": false,
+      "status": "HEURISTIC_PRUNED"
+    },
+    {
+      "config_id": "S11",
+      "full_5fold": false,
+      "gpu_h": 0.2504439589712355,
+      "note": "rung R1, folds [0, 1]",
+      "replay": false,
+      "status": "HEURISTIC_PRUNED"
+    }
+  ],
+  "schema": "tb_1_19_scheduler_ledger_v1"
+}

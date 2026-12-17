@@ -1,0 +1,115 @@
+{
+ "classes": {
+  "A1_tiling_border": {
+   "note": null,
+   "records": 1028,
+   "row_fraction": 0.13943132086095258,
+   "rows": 76272,
+   "style": {
+    "color": "#E69F00",
+    "marker": "square"
+   }
+  },
+  "A2_segmentation": {
+   "note": null,
+   "records": 913,
+   "row_fraction": 0.2943062619053713,
+   "rows": 160992,
+   "style": {
+    "color": "#CC79A7",
+    "marker": "diamond"
+   }
+  },
+  "A3_unconfirmed_single_view": {
+   "note": "explicit 0: no detector was executed (RETIRED_G1A_SKIPP)",
+   "records": 0,
+   "row_fraction": 0.0,
+   "rows": 0,
+   "style": {
+    "color": "#56B4E9",
+    "marker": "triangle_up"
+   }
+  },
+  "A4_replicated_candidate": {
+   "note": "explicit 0: no detector was executed (RETIRED_G1A_SKIPP)",
+   "records": 0,
+   "row_fraction": 0.0,
+   "rows": 0,
+   "style": {
+    "color": "#009E73",
+    "marker": "circle"
+   }
+  },
+  "A5_unresolved": {
+   "note": null,
+   "records": 2257,
+   "row_fraction": 0.5662624172336762,
+   "rows": 309758,
+   "style": {
+    "color": "#999999",
+    "marker": "x"
+   }
+  }
+ },
+ "crops": "benchmark_artifact/artefact_atlas_a1_a5.json (exemplars[*].crop_192px)",
+ "encoding_rule": "colour is always paired with a marker shape (Okabe-Ito palette)",
+ "exemplars": [
+  {
+   "cell": "Tile_29481199_2_c207_0",
+   "class": "A1_tiling_border",
+   "color": "#E69F00",
+   "id": "20250629_005322:Tile_29481199_2_c207_0|IM|1347",
+   "index": 24,
+   "length_nm": 408,
+   "length_rows": 192,
+   "map": "20250629_005322",
+   "marker": "square",
+   "membrane": "IM",
+   "reason": "MS2_SEAM_BAND",
+   "split_tag": "tune_oof (selection-biased)",
+   "start_row": 1347,
+   "tile": "Tile_29481199_2"
+  },
+  {
+   "cell": "Tile_29481199_2_c207_0",
+   "class": "A2_segmentation",
+   "color": "#CC79A7",
+   "id": "20250629_005322:Tile_29481199_2_c207_0|IM|801",
+   "index": 21,
+   "length_nm": 408,
+   "length_rows": 192,
+   "map": "20250629_005322",
+   "marker": "diamond",
+   "membrane": "IM",
+   "reason": "MS4_DP_OFFSET",
+   "split_tag": "tune_oof (selection-biased)",
+   "start_row": 801,
+   "tile": "Tile_29481199_2"
+  },
+  {
+   "cell": "Tile_29481199_2_c207_0",
+   "class": "A5_unresolved",
+   "color": "#999999",
+   "id": "20250629_005322:Tile_29481199_2_c207_0|IM|225",
+   "index": 18,
+   "length_nm": 408,
+   "length_rows": 192,
+   "map": "20250629_005322",
+   "marker": "x",
+   "membrane": "IM",
+   "reason": "no_executed_detector",
+   "split_tag": "tune_oof (selection-biased)",
+   "start_row": 225,
+   "tile": "Tile_29481199_2"
+  }
+ ],
+ "figure": "fig1e_atlas_exemplars",
+ "label": "selection_biased_tune_oof",
+ "pixel_nm": 2.12815,
+ "split_tag": "tune_oof (selection-biased)",
+ "title": "Artefact classes A1-A5 (geometry-only)",
+ "unpopulated": [
+  "A3_unconfirmed_single_view",
+  "A4_replicated_candidate"
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "a1_registration_status": "KILL",
+ "al_status": "MEASURED_LEARNING_CURVES_ONLY",
+ "checkpoints": {
+  "0": {
+   "bytes": 13247448,
+   "dtype": "float32",
+   "in_git": false,
+   "path": "runs/1_19_v11/checkpoints/b1_r1/b1_fold_0.pt",
+   "sha256": "97b3d34dac5c7877afc5f9c0ff2d2b2cff10128100f9901c9c07b572ffb51ab9"
+  },
+  "1": {
+   "bytes": 13247448,
+   "dtype": "float32",
+   "in_git": false,
+   "path": "runs/1_19_v11/checkpoints/b1_r1/b1_fold_1.pt",
+   "sha256": "b61266d2b660347ed5aa91e8802a029c224c2523ddd862c1d9f5f63282108626"
+  },
+  "2": {
+   "bytes": 13247512,
+   "dtype": "float32",
+   "in_git": false,
+   "path": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_2.pt",
+   "sha256": "8c75a3aa25937387408465906b5a379056e04f5c360b14bf715ef01d19190175"
+  },
+  "3": {
+   "bytes": 13247512,
+   "dtype": "float32",
+   "in_git": false,
+   "path": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_3.pt",
+   "sha256": "9e6cf8e2293a2bc8cc7f023789348dd825427d25d183ff7fec2822cd2853953e"
+  },
+  "4": {
+   "bytes": 13247512,
+   "dtype": "float32",
+   "in_git": false,
+   "path": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_4.pt",
+   "sha256": "9dbb0c761ab4bfbaabf500c5479300f4448936ab797e4ab485d43ff5af645ea1"
+  }
+ },
+ "checkpoints_total_bytes": 66237432,
+ "checkpoints_total_mib": 63.17,
+ "code_hashes": {
+  "colab/run_1_19_v11_al.py": "63c05b2b4036f827818773a7b4f171018fc2746ec16e8324625d7c1365aa794d",
+  "colab/run_1_19_v11_geom.py": "825e18a6ace68d4117a904f3a767f84c7cb66688dd11bb39f7f2b986a1efeb74",
+  "scripts/tb_1_19_dashboard_v11.py": "9fcf03c0c0f41b6de52eb7533caec4dc9c5ff106e829dcf2ade4835ca3aa0f59",
+  "scripts/tb_1_19_v11_al.py": "ba7a9e5e103d092627ec664039160f0c853cf0f196e00248df00da5b92f127b9",
+  "scripts/tb_1_19_v11_b1_1.py": "78432d3eec31d28c7b551ee0a1043656dffb9905e5e1f28a558fc131280046f8",
+  "scripts/tb_1_19_v11_freeze.py": "6f8cbb352c74468692cdbb82375b5e45a9f159b90bd1d3bc555d392bd14caeb6",
+  "scripts/tb_1_19_v11_geometry.py": "665e268e7c80104453e7bb8caf49cae1a37722e766b8013a5731b4c8554f936e",
+  "scripts/tb_1_19_v11_locked_reread.py": "c89c1bc20212defff7bc4a138e95a13a0525c68479a47a9c8439e54f079fdf8d",
+  "scripts/tb_1_19_v11_reg.py": "47636da469d87e028d90d134be1e70a9cc435bc2d3346c569e987093379915b6",
+  "src/mic_agent/tilebac_1_19/al_v11.py": "60c71f5144c56098132ec30957e69953f9234ae9b7d32667bb4569509133a45b",
+  "src/mic_agent/tilebac_1_19/geometry_b1_1.py": "8a06f3307e47f7c759a1f406515bb6a3bc0499c1b6b7025cbaf8d942c35b3c0a",
+  "src/mic_agent/tilebac_1_19/geometry_v11.py": "6c2472d6df1e8a65b4a638564d9e1753901854c680e9e31eeaddc8fced02d2e5",
+  "src/mic_agent/tilebac_1_19/registration_v11.py": "632a92005097f4b4bbf1bf282e3a37763b910a75287ef7d685fea3821284dd90"
+ },
+ "colab_calls": 0,
+ "dated": "2026-12-17",
+ "ensemble_disclosure": "the five-checkpoint equal-weight ensemble is a new deployment rule that was never evaluated on tune and must not be checked there (it would be in-sample)",
+ "ensemble_rule": "equal_1_over_5_inverse_tta4_fp32",
+ "external_release_asset_plan": {
+  "assets": [
+   "b1_fold_0.pt",
+   "b1_fold_1.pt",
+   "b1_fold_2.pt",
+   "b1_fold_3.pt",
+   "b1_fold_4.pt",
+   "SHA256SUMS.txt"
+  ],
+  "channel": "release assets of the public challenge repository (a human act; not done by any script)",
+  "git_file_limit_bytes": 10485760,
+  "in_git": false,
+  "licence": "MIT",
+  "load_time_check": "byte length and SHA-256 are verified fail-closed before a tensor is used",
+  "sha256sums": {
+   "b1_fold_0.pt": "97b3d34dac5c7877afc5f9c0ff2d2b2cff10128100f9901c9c07b572ffb51ab9",
+   "b1_fold_1.pt": "b61266d2b660347ed5aa91e8802a029c224c2523ddd862c1d9f5f63282108626",
+   "b1_fold_2.pt": "8c75a3aa25937387408465906b5a379056e04f5c360b14bf715ef01d19190175",
+   "b1_fold_3.pt": "9e6cf8e2293a2bc8cc7f023789348dd825427d25d183ff7fec2822cd2853953e",
+   "b1_fold_4.pt": "9dbb0c761ab4bfbaabf500c5479300f4448936ab797e4ab485d43ff5af645ea1"
+  }
+ },
+ "falsification_bar": {
+  "border_closures_max": 0,
+  "delta_bf1_min": 0.03,
+  "maps_won_min": 5,
+  "n_locked_maps": 6,
+  "on_failure": "published as measured; v0.1.0 ships unchanged",
+  "ordering_error_max": 0.02,
+  "pooled_bf1_5px_needed": 0.7166636986219016,
+  "v0_1_0_anchor": "4d57361",
+  "v0_1_0_baseline_per_map_bf1_5px": {
+   "20250629_232628": 0.7061038544816252,
+   "20250630_013149": 0.6862098638147561,
+   "20250630_022609": 0.6798965200236583,
+   "20250630_024108": 0.636893015739308,
+   "20250630_033356": 0.7014897398425474,
+   "20250630_035030": 0.691450067210109
+  },
+  "v0_1_0_baseline_pooled_bf1_5px": 0.6866636986219016
+ },
+ "gpu_h": 0,
+ "label": "prior_exposed_reread (falsification comparison vs v0.1.0 4d57361)",
+ "optional_ablation_arm": "B1.1-B",
+ "primary_arm": "B1.1-C",
+ "protocol_amendment_3c": {
+  "path": "knowledge/handoff/protocol_amendment_3c_locked_reread_2026_12_17.md",
+  "sha256": "a4b8441dba018c4b110b1137cd4da809dcc55a0ee3af123b750a3a9f24605c54"
+ },
+ "reread_driver": {
+  "bundle_authentication": "--bundle-sha256 <sha256 of this file>, required for a live run and for --dry-run",
+  "executed": false,
+  "live_run_needs": "--confirm-human-reread-authorization",
+  "locked_dev_accessed": false,
+  "script": "scripts/tb_1_19_v11_locked_reread.py",
+  "sealed_test_accessed": false
+ },
+ "reruns": 0,
+ "schema": "tb_1_19_v11_frozen_bundle_v1",
+ "sealed_test_excluded": true,
+ "sealed_test_exclusion_reason": "registration gate A1 ended in KILL, which leaves level L2 unmet",
+ "split_1_19_v2": {
+  "path": "bench/results/2026-12-16-1-19-rd-m0/split_1_19_v2.json",
+  "sha256": "2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9"
+ },
+ "thresholds": {
+  "t_bnd": 0.35,
+  "t_int": 0.5
+ },
+ "thresholds_source": "medians of the five per-fold early_stop selections of B1.1-C in the committed B1.1 run: t_int [0.5, 0.5, 0.5, 0.5, 0.6], t_bnd [0.50, 0.55, 0.35, 0.30, 0.35]",
+ "training_epochs_on_locked_dev": 0,
+ "tta": 4,
+ "tune_status": "B1.1-C passed 7/7 checks of the 5-fold promotion gate; selection_biased_tune_oof, second pass, non-confirmatory",
+ "v0_1_0_evaluator_hashes": {
+  "src/mic_agent/tilebac_1_19/locked_eval.py": "dd2699df080e6ae5b48d098555d4fb244178dd4e21e1e46d75e337e8a98353b8"
+ },
+ "v0_1_0_library_hashes": {
+  "scripts/tb_1_19_audit.py": "787033110b503c6ea338b75229c546a75918ff665f71dc55035e563999b61368",
+  "scripts/tb_1_19_explore.py": "dbf08a59b3d990fcea7806a6d361096741653eb42b58bfaa327c7ee8074a6b44",
+  "scripts/tb_1_19_freeze.py": "35cd712e1124b585c28e207addd9f1ee62240639994e8f21d26b0678614ae489",
+  "scripts/tb_1_19_m3_diagnostics.py": "c5a381b3112004028fd2feb8f5a993f45f20d87b6337fd8c7d1debf55bc2e6e3",
+  "scripts/tb_1_19_morphometry.py": "c9301f0de406a764270436b22faa720586f361093784b57b51657b52b6e4bbff",
+  "scripts/tb_1_19_track_s.py": "2458e9f20e5fde51f857008b566a8c63ea1f04ea690e4beb116ec83afd815949",
+  "src/mic_agent/tilebac_1_19/__init__.py": "65cbc3c89cf6ee5e988961735eb613d552d4de688d2aa28de6341ec8763d2652",
+  "src/mic_agent/tilebac_1_19/acquisition.py": "309c70d5ab0098e70221c129381b1da5d115571d4144b63e3178a43e410cb9c1",
+  "src/mic_agent/tilebac_1_19/denoising.py": "6a24d418d877ab3bd37452c9094b0f2175d0f4d16d66cdf6188fa0057659d2f1",
+  "src/mic_agent/tilebac_1_19/falsifiers.py": "d5bf8bb285a54ddb099a32b05ce921c5a03b3503434d4dd1256ac64b3cfe4d4e",
+  "src/mic_agent/tilebac_1_19/freeze.py": "3f9bc45f64820be2d565fcbbc773b39c82124fba5a653d9bb61b075e17bf0be9",
+  "src/mic_agent/tilebac_1_19/geometry.py": "20657a5a045adb692da056e351c36528631ed597d0c6a625297d9721e07cd87a",
+  "src/mic_agent/tilebac_1_19/glrt.py": "c2228b44d3d3c7ebad00d9f68dbee433bf234d147fad88c8cffc560d42dacda1",
+  "src/mic_agent/tilebac_1_19/isolation.py": "7f2ba6598e5019da354683766acb099bb56083b962196bbe87cccf6a1ab052a1",
+  "src/mic_agent/tilebac_1_19/ledger.py": "1d23ac73f062ec588d35f2bfa2b405a83cfe9dd84a3b9bc78e8c0c296ecd63aa",
+  "src/mic_agent/tilebac_1_19/losses.py": "fc56914477c28d5ca260a9b227e6a8e0477f14c99237df2f49c70082e98d73c4",
+  "src/mic_agent/tilebac_1_19/morphometry.py": "3b46fb2a06dddf05e062a73cbe3c9320e242c21afc3ff8dbc51db5a7461022de",
+  "src/mic_agent/tilebac_1_19/pilot_adapters.py": "9b9add3ba3254edbda1866003a7f1de47fc9adcf76ffe65621deb12189c8a244",
+  "src/mic_agent/tilebac_1_19/registration.py": "a07a48d3aec9cf9649b464875c9681e3d3aa9120a414e6f05d951984e031d389",
+  "src/mic_agent/tilebac_1_19/scheduler.py": "a0156218e73b0d43da7b7c9af4f0ad3bc033adbf4af68c5aaff66f46b341781f",
+  "src/mic_agent/tilebac_1_19/schema.py": "3f4239635cb75d832e183e27361b5cc55adb8e985df6c1759f4fc5367c31233c",
+  "src/mic_agent/tilebac_1_19/taxonomy.py": "ba54d4162fd369cdc5a71b838db14891326480f4595ffc814812528d5f027bba",
+  "src/mic_agent/tilebac_1_19/unet.py": "cd40dd76af74baa2b75bcee4a3ea4373babf5ef1d98d5eba19150a2ce4c7542e"
+ },
+ "v0_1_0_locked_summary": {
+  "path": "bench/results/2026-12-16-1-19-rd-m4-locked/locked_read_summary.json",
+  "sha256": "9608988a7e0e5d06c1a6143f5bd8a60939aa9669c6834a81f306ea7a049a4d22"
+ },
+ "v0_1_0_zero_diff_check": {
+  "frozen_result_folders": {
+   "anchor": "c113f66",
+   "command": "git diff --stat c113f66..HEAD -- <paths>",
+   "diff_stat": "",
+   "paths": [
+    "bench/results/2026-12-16-1-19-rd-m3-freeze-v4",
+    "bench/results/2026-12-16-1-19-rd-m4-locked"
+   ],
+   "working_tree_equal": true
+  },
+  "frozen_v0_1_0_evaluator": {
+   "anchors": [
+    "c113f66",
+    "4d57361"
+   ],
+   "command": "git diff --stat c113f66..HEAD -- <locked_eval.py> (and 4d57361..HEAD)",
+   "diff_stat": "",
+   "paths": [
+    "src/mic_agent/tilebac_1_19/locked_eval.py"
+   ],
+   "working_tree_equal": true
+  },
+  "frozen_v0_1_0_modules": {
+   "anchor": "517c191",
+   "command": "git diff --stat 517c191..HEAD -- <23 files>",
+   "diff_stat": "",
+   "n_files": 23,
+   "working_tree_equal": true
+  },
+  "head": "a122572ca0e8c548a528f0c862df75012f5340e4",
+  "ok": true,
+  "untouched_v1_1_0": {
+   "command": "git diff --quiet HEAD -- <paths>",
+   "paths": [
+    "bench/results/2026-12-17-1-19-v11-b1-5fold",
+    "src/mic_agent/tilebac_1_19/geometry_v11.py",
+    "src/mic_agent/tilebac_1_19/geometry_b1_1.py",
+    "src/mic_agent/tilebac_1_19/al_v11.py"
+   ],
+   "working_tree_equal": true
+  }
+ },
+ "verification": {
+  "commands": [
+   {
+    "command": "python -m pytest -q tests/test_1_19_v11.py tests/test_1_19_dashboard_v11.py (environment with torch)",
+    "result": "61 passed, 0 failed, 0 skipped (51 in tests/test_1_19_v11.py, 10 in tests/test_1_19_dashboard_v11.py)"
+   },
+   {
+    "command": "python -m pytest -q tests/test_1_19_v11.py tests/test_1_19_dashboard_v11.py (environment without torch)",
+    "result": "52 passed, 0 failed, 9 skipped (the 9 skips are the tests that need torch)"
+   },
+   {
+    "command": "python scripts/tb_1_19_v11_locked_reread.py --dry-run --bundle-sha256 <sha256 of the bundle> --ckpt-dirs runs/1_19_v11/checkpoints/b1_r1 runs/1_19_v11/checkpoints/b1_5fold --out <new folder>",
+    "result": "exit 0, DRY_RUN_OK: data_reads 0, bundle digest equal to --bundle-sha256, 13 code hashes, 23 library hashes and 1 evaluator hash (locked_eval.py) verified, 5 fp32 checkpoints (66,237,432 B) verified, firewall self-test 8 of 8 probes stopped, output folder not created"
+   },
+   {
+    "command": "python scripts/tb_1_19_v11_locked_reread.py --dry-run ... with no --bundle-sha256, with a 63-digit value, and with 64 zeros",
+    "result": "exit 2 each, REFUSED (required; not a SHA-256 digest; SHA-256 differs from --bundle-sha256), output folder not created"
+   },
+   {
+    "command": "python scripts/tb_1_19_v11_locked_reread.py with the abbreviated options --con, --conf, --bun, --dry",
+    "result": "exit 2 each, REFUSED: invalid arguments (unrecognized arguments)"
+   },
+   {
+    "command": "python scripts/tb_1_19_dashboard_v11.py --v11-dir bench/results --check-page --out <temporary file>",
+    "result": "exit 0, CHECK_PAGE PASS"
+   },
+   {
+    "command": "git diff --quiet 517c191 -- <23 frozen v0.1.0 modules>",
+    "result": "exit 0 (no difference)"
+   },
+   {
+    "command": "git diff --quiet c113f66 -- src/mic_agent/tilebac_1_19/locked_eval.py (and against 4d57361)",
+    "result": "exit 0 for both anchors (no difference); git diff --stat <anchor>..HEAD is empty for both"
+   },
+   {
+    "command": "git diff --quiet c113f66 -- <2 frozen v0.1.0 result folders>",
+    "result": "exit 0 (no difference); also exit 0 against 4d57361 for the locked-read folder"
+   },
+   {
+    "command": "git diff --quiet HEAD -- geometry_v11.py geometry_b1_1.py al_v11.py <5-fold B1, B1.1 and active-learning result folders>",
+    "result": "exit 0 (no difference)"
+   }
+  ],
+  "environment": "two Python 3 virtual environments (one with numpy, scipy and torch; one with numpy and scipy only); CPU only for every command below",
+  "locked_dev_accessed": false,
+  "pass": "first pass (RT-12 round 2), run on the tree whose code hashes this bundle pins; the bundle of that pass had SHA-256 e17bdd8f11d28b8f58c32907b3d49ba2f9d740ff4ddbe1e1c3df76a62f59e723 and differs from this one in the verification record only",
+  "sealed_test_accessed": false,
+  "status": "recorded",
+  "synthetic_end_to_end": "the live path of the re-read driver ran on a synthetic data root only (tests/test_1_19_v11.py); no live run on locked_dev was made"
+ },
+ "version": "v1.1.0-pre-locked-freeze"
+}

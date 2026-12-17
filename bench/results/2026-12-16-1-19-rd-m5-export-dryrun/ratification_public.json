@@ -1,0 +1,22 @@
+{
+  "schema": "tb_1_19_human_ratification_v1",
+  "status": "RATIFIED_IN_SESSION",
+  "ratified_by": "project_maintainer",
+  "ratified_at_iso": "2026-12-16T10:20:47+09:00",
+  "classical_geometry_pass_ratified": true,
+  "option1_l1_as_frozen_ratified": true,
+  "mf05_mf06_residuals_acknowledged": true,
+  "null_primary_2se_convention_ratified": true,
+  "sealed_test_unlocked": false,
+  "protocol_s10_clauses": {
+    "classical_geometry_pass": "Ratified 2026-12-16 10:20 JST after tune S0 metrics were observed and before any locked dev_fold 2-3 read. S0 fails Track S trigger thresholds on tune (BF1@5px 0.7047 < 0.75; coverage 0.5578 < 0.70) and is reported as such; no learned Track S arm was admitted (S10/S11 R1 HEURISTIC_PRUNED at 0.425 GPU-h incl. profiling). Classical geometry_pass := G1 Rule 1 AND G1 Rule 2 (>=50% eligible arc retention, both membranes) AND med_disp <= 5 px AND ordering_error <= 2% AND 0 border closures, recomputed on locked dev_fold 2-3 in the single M4 pass. Zero thresholds loosened (B-3). Both strict_level (L0) and ratified_level (L1) are dual-reported openly.",
+    "null_primary_2se_reporting_convention": "Ratified 2026-12-16 10:20 JST as a conservative reporting convention before G3_FROZEN: when the SearchMap-clustered primary polar-minus-lateral contrast is within 2 map SE of zero, relative-effect falsifiers F1..F5 are reported as not_evaluable_null_primary alongside the SearchMap-clustered effect, SE, minimum detectable difference (2 * map SE), and kappa@102nm physical measurement/support sanity note. F6 (exact 45 map-label permutations) is reported separately as exploratory.",
+    "option1_l1_as_frozen": "Option 1 ratified: L1-as-frozen (0 morphometry/Rule-3 amendments; d_peri paired repeatability remains UNRESOLVED/descriptive; sealed_test/ remains strictly locked and untouched).",
+    "mf05_mf06_residuals": "CPython 3.12 sys.addaudithook stat/lstat and uninstallability trust-boundary residuals acknowledged and accepted for publication disclosure."
+  },
+  "original_private_receipt_sha256": "a3e9b0774ab0a02c70685dbf3dc0f2a756b69fc718dcd9f6e7d289ff60f4d2c4",
+  "scrubbed_fields": [
+    "ratified_by",
+    "user_verbatim_directive"
+  ]
+}

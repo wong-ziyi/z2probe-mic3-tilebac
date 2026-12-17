@@ -1,0 +1,103 @@
+{
+ "argv": [
+  "--out",
+  "bench/results/2026-12-16-1-19-rd-m3-diagnostics",
+  "--morph-summary",
+  "bench/results/2026-12-16-1-19-rd-m3-morph-v2/m3_morph_summary.json",
+  "--workers",
+  "16",
+  "--seed",
+  "119"
+ ],
+ "banned_term_hits": [],
+ "code_git_status": [
+  "M src/mic_agent/tilebac_1_19/registration.py",
+  "?? scripts/tb_1_19_m3_diagnostics.py",
+  "?? src/mic_agent/tilebac_1_19/falsifiers.py",
+  "?? src/mic_agent/tilebac_1_19/freeze.py",
+  "?? src/mic_agent/tilebac_1_19/morphometry.py"
+ ],
+ "code_sha256": {
+  "scripts/tb_1_19_m3_diagnostics.py": "c5a381b3112004028fd2feb8f5a993f45f20d87b6337fd8c7d1debf55bc2e6e3",
+  "src/mic_agent/tilebac_1_19/falsifiers.py": "d5bf8bb285a54ddb099a32b05ce921c5a03b3503434d4dd1256ac64b3cfe4d4e",
+  "src/mic_agent/tilebac_1_19/freeze.py": "1eb62ead0bb9d4953385a361b1ab74089ca4f6b4ddac26a718ff1e812187b0c5",
+  "src/mic_agent/tilebac_1_19/geometry.py": "20657a5a045adb692da056e351c36528631ed597d0c6a625297d9721e07cd87a",
+  "src/mic_agent/tilebac_1_19/glrt.py": "c2228b44d3d3c7ebad00d9f68dbee433bf234d147fad88c8cffc560d42dacda1",
+  "src/mic_agent/tilebac_1_19/isolation.py": "7f2ba6598e5019da354683766acb099bb56083b962196bbe87cccf6a1ab052a1",
+  "src/mic_agent/tilebac_1_19/morphometry.py": "3b46fb2a06dddf05e062a73cbe3c9320e242c21afc3ff8dbc51db5a7461022de",
+  "src/mic_agent/tilebac_1_19/registration.py": "a07a48d3aec9cf9649b464875c9681e3d3aa9120a414e6f05d951984e031d389",
+  "src/mic_agent/tilebac_1_19/schema.py": "3f4239635cb75d832e183e27361b5cc55adb8e985df6c1759f4fc5367c31233c"
+ },
+ "command": "python scripts/tb_1_19_m3_diagnostics.py --out bench/results/2026-12-16-1-19-rd-m3-diagnostics --morph-summary bench/results/2026-12-16-1-19-rd-m3-morph-v2/m3_morph_summary.json --workers 16 --seed 119",
+ "cpu_min": 1.12,
+ "cpu_min_definition": "main process plus the CPU time of every worker task (worker start-up is not counted; the upper bound is wall time x (workers + 1))",
+ "cpu_min_upper_bound": 14.33,
+ "firewall_selftest": {
+  "all_denied": true,
+  "locked": true,
+  "mode": "TUNE_ONLY",
+  "probes": {
+   "downgrade_mode": "DENIED",
+   "listdir_sealed_partition": "DENIED",
+   "open_locked_searchmap": "DENIED",
+   "open_sealed_searchmap": "DENIED",
+   "stat_sealed_partition": "DENIED"
+  }
+ },
+ "gating": false,
+ "git_head": "882904e03bb566ae656c9c3b11dd5b690bc0eb49",
+ "gpu_h": 0.0,
+ "inputs": {
+  "S10": {
+   "path": "bench/results/2026-12-16-1-19-rd-m3-tracks-r1-s10/track_s_summary.json",
+   "present": true,
+   "sha256": "d8f08e8d27f17991bbf9aac8bfc8c437ec84b29d2b57f6ab165d2103fc950829"
+  },
+  "S11": {
+   "path": "bench/results/2026-12-16-1-19-rd-m3-tracks-r1-s11/track_s_summary.json",
+   "present": true,
+   "sha256": "3bce971010ec9f1a7f13c2ece3f3a2af921fbf757d69d1edf7d6c8b37eb5e409"
+  },
+  "exploration": {
+   "path": "bench/results/2026-12-16-1-19-rd-m0/exploration_space.yaml",
+   "present": true,
+   "sha256": "4b6728ae53a49f9e970756026bfb448ea390704a1c9edb6856fe6c3f7f4fc837"
+  },
+  "morph": {
+   "path": "bench/results/2026-12-16-1-19-rd-m3-morph-v2/m3_morph_summary.json",
+   "present": true,
+   "sha256": "470b8cc1e442c00dbcbfc535d64370e2e60c82b6c319a00a74a04ccb8805e968"
+  },
+  "profile": {
+   "path": "bench/results/2026-12-16-1-19-rd-m3-tracks-prof/run_record.json",
+   "present": true,
+   "sha256": "68ad13b7dd4abd9041c8cfd11c94af146eda923e9209a3c7d1213c1866b20077"
+  },
+  "split": {
+   "path": "bench/results/2026-12-16-1-19-rd-m0/split_1_19_v2.json",
+   "present": true,
+   "sha256": "2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9"
+  }
+ },
+ "label": "selection_biased_tune_oof",
+ "notes_lint": {
+  "claim_or_export_findings": 0,
+  "findings_by_rule": {
+   "de_dev:internal_gate_or_track": 2,
+   "de_dev:internal_id": 1
+  },
+  "ran": true
+ },
+ "outputs_sha256": {
+  "NOTES.md": "29028139ea7b07504f9fbe3ff1d6082972f6334fc1c4226586bed6af2a398c71",
+  "m3_diagnostics_summary.json": "cd15c79b498901b3f91a76b0e01ac6a889371f2ecf401b43454ea7ddac01df6a"
+ },
+ "scope": "TUNE_ONLY",
+ "seed": 119,
+ "smoke": false,
+ "stage": "m3_step2b",
+ "start_method": "forkserver",
+ "threads_per_worker": 1,
+ "wall_s": 50.6,
+ "workers": 16
+}

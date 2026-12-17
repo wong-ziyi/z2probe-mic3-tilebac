@@ -1,0 +1,143 @@
+{
+  "break_count": null,
+  "l_min_status": "UNRESOLVED",
+  "label": "dev_review_v2_prior_exposed",
+  "pixel_nm": 2.12815,
+  "split_tag": "locked_dev (prior-exposed review)",
+  "strict_level": "L0",
+  "table1_slots": {
+    "E0_P03_S204": {
+      "IM": 0.14241486068111456,
+      "OM": 0.13609467455621302
+    },
+    "E0_P03_S408": {
+      "IM": 0.3281733746130031,
+      "OM": 0.28402366863905326
+    },
+    "E0_P03_agree": {
+      "IM": {
+        "median_abs_diff": 2.7032817980125836,
+        "n_blocks": 10,
+        "rank_correlation": -0.2121212121212121
+      },
+      "OM": {
+        "median_abs_diff": 1.6569552267312777,
+        "n_blocks": 10,
+        "rank_correlation": -0.18787878787878787
+      }
+    },
+    "E0_P03_auc": {
+      "IM": {
+        "at_102nm": 0.5391166406272465,
+        "at_408nm": 0.6645132225939097
+      },
+      "OM": {
+        "at_102nm": 0.569776093274045,
+        "at_408nm": 0.647246244879381
+      }
+    },
+    "E0_P03_intact": {
+      "IM": 0.05263157894736842,
+      "OM": 0.05621301775147929
+    },
+    "RD_S204": {
+      "note": "retired at feasibility screen (D_m < 2.58); no threshold fitted or break call made on locked_dev",
+      "status": "not_executed_g1a_skipp",
+      "value": null
+    },
+    "RD_S408": {
+      "note": "retired at feasibility screen (D_m < 2.58); no threshold fitted or break call made on locked_dev",
+      "status": "not_executed_g1a_skipp",
+      "value": null
+    },
+    "RD_agree": {
+      "note": "retired at feasibility screen (D_m < 2.58); no threshold fitted or break call made on locked_dev",
+      "status": "not_executed_g1a_skipp",
+      "value": null
+    },
+    "RD_auc": {
+      "note": "retired at feasibility screen (D_m < 2.58); no threshold fitted or break call made on locked_dev",
+      "status": "not_executed_g1a_skipp",
+      "value": null
+    },
+    "RD_intact": {
+      "note": "retired at feasibility screen (D_m < 2.58); no threshold fitted or break call made on locked_dev",
+      "status": "not_executed_g1a_skipp",
+      "value": null
+    },
+    "dperi_iqr_nm": null,
+    "dperi_median_nm": 30.73638923100159,
+    "dperi_pair_mae_nm": {
+      "n_arcs": 23,
+      "n_maps": 6,
+      "n_partition_maps": 6,
+      "note": "descriptive only under frozen registration criteria; L1-as-frozen",
+      "status": "UNRESOLVED",
+      "value": 3.224146112584473
+    },
+    "frac_A1": 0.16158662750072927,
+    "frac_A2": 0.29014225918714853,
+    "frac_A3": 0.0,
+    "frac_A4": 0.0,
+    "frac_A5": 0.5482711133121222,
+    "geom_strict_audit": {
+      "locked_classical_geometry_pass": true,
+      "ratified_level": "L1",
+      "rule1_ok": true,
+      "rule2_im": 0.5265454792450267,
+      "rule2_om": 0.5509980556805543,
+      "rule2_per_map": {
+        "20250629_232628": {
+          "IM": 0.6137797594010264,
+          "OM": 0.48456296794817866,
+          "pooled": 0.5491713636746025
+        },
+        "20250630_013149": {
+          "IM": 0.5355648535564853,
+          "OM": 0.5228133094241881,
+          "pooled": 0.5291890814903367
+        },
+        "20250630_022609": {
+          "IM": 0.4837070994920084,
+          "OM": 0.5867922190558791,
+          "pooled": 0.5352496592739437
+        },
+        "20250630_024108": {
+          "IM": 0.45176470588235296,
+          "OM": 0.533903743315508,
+          "pooled": 0.4928342245989305
+        },
+        "20250630_033356": {
+          "IM": 0.5506382500140584,
+          "OM": 0.5560366642298825,
+          "pooled": 0.5533374571219705
+        },
+        "20250630_035030": {
+          "IM": 0.5298573190065176,
+          "OM": 0.5749515589219658,
+          "pooled": 0.5524044389642416
+        }
+      },
+      "s0_pooled": {
+        "BF1_5px": 0.6866636986219016,
+        "border_closures": 0,
+        "coverage": 0.5387717674627904,
+        "median_disp_px": 1.9999450586640406,
+        "n_covered_rows": 126912,
+        "n_curves": 208,
+        "n_eligible_rows": 235558,
+        "n_reference_points": 235558,
+        "n_separation_rows": 77952,
+        "ordering_error": 0.0,
+        "precision_5px": 0.9674814044377206,
+        "recall_5px": 0.5321916470678134,
+        "reference_kind": "prior_contour",
+        "tolerance_px": 5.0
+      },
+      "strict_level": "L0"
+    }
+  },
+  "variant_L0": "Conservative failure-analysis breakdown (detectability floor, registration aperture floor, and strict geometry audit) labelled 'L_min unresolved: conservative reproducible failure analysis'.",
+  "variant_L1": "Exhaustive A1 (13.9%)/A2 (29.4%)/A5 (56.6%) failure-mode breakdown plus explicit abstention bar labelled 'L_min unresolved: break count not reported (descriptive single-view morphometry only)'.",
+  "variant_selected": "L1"
+}

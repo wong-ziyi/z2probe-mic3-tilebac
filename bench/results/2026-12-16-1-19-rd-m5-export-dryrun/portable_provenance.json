@@ -1,0 +1,171 @@
+{
+  "schema": "tb_1_19_portable_provenance_v1",
+  "m3_freeze_commit": "a2b1e65",
+  "m4_anchor_commit": "4d57361",
+  "semver_version": "0.1.0",
+  "release_scope": "dev_only_v0.1.x-dev",
+  "v0_2_0_blocked": true,
+  "sealed_test_status": "PERMANENTLY_UNTOUCHED_CONFIRMED_DEV_ONLY_V0_1_X_DEV",
+  "train_hardware_and_hours": {
+    "frozen_release_algorithm": "0 GPU-h (frozen classical open-contour + CTF physics S0 on CPU)",
+    "historical_exploratory_track_s_r1_gpu_h": 0.425,
+    "historical_track_s_hardware": "RTX 3090",
+    "replay_reserve_untouched_gpu_h": 2.5,
+    "admitted_neural_weights": 0,
+    "reconciliation_note": "0.420093 GPU-h training (S10: 0.169649 + S11: 0.250444 in gpu_budget_ledger_public.json) + 0.004586 GPU-h separate profiling = 0.424678 GPU-h (0.425 GPU-h rounded total)."
+  },
+  "frozen_23_m4_code_hashes": {
+    "scripts/tb_1_19_audit.py": "787033110b503c6ea338b75229c546a75918ff665f71dc55035e563999b61368",
+    "scripts/tb_1_19_explore.py": "dbf08a59b3d990fcea7806a6d361096741653eb42b58bfaa327c7ee8074a6b44",
+    "scripts/tb_1_19_freeze.py": "35cd712e1124b585c28e207addd9f1ee62240639994e8f21d26b0678614ae489",
+    "scripts/tb_1_19_m3_diagnostics.py": "c5a381b3112004028fd2feb8f5a993f45f20d87b6337fd8c7d1debf55bc2e6e3",
+    "scripts/tb_1_19_morphometry.py": "c9301f0de406a764270436b22faa720586f361093784b57b51657b52b6e4bbff",
+    "scripts/tb_1_19_track_s.py": "2458e9f20e5fde51f857008b566a8c63ea1f04ea690e4beb116ec83afd815949",
+    "src/mic_agent/tilebac_1_19/__init__.py": "e99ed17637f81374e4e1faade20f830467ea639555ee87235c4304738f66d65d",
+    "src/mic_agent/tilebac_1_19/acquisition.py": "309c70d5ab0098e70221c129381b1da5d115571d4144b63e3178a43e410cb9c1",
+    "src/mic_agent/tilebac_1_19/denoising.py": "6a24d418d877ab3bd37452c9094b0f2175d0f4d16d66cdf6188fa0057659d2f1",
+    "src/mic_agent/tilebac_1_19/falsifiers.py": "d5bf8bb285a54ddb099a32b05ce921c5a03b3503434d4dd1256ac64b3cfe4d4e",
+    "src/mic_agent/tilebac_1_19/freeze.py": "3f9bc45f64820be2d565fcbbc773b39c82124fba5a653d9bb61b075e17bf0be9",
+    "src/mic_agent/tilebac_1_19/geometry.py": "20657a5a045adb692da056e351c36528631ed597d0c6a625297d9721e07cd87a",
+    "src/mic_agent/tilebac_1_19/glrt.py": "c2228b44d3d3c7ebad00d9f68dbee433bf234d147fad88c8cffc560d42dacda1",
+    "src/mic_agent/tilebac_1_19/isolation.py": "7f2ba6598e5019da354683766acb099bb56083b962196bbe87cccf6a1ab052a1",
+    "src/mic_agent/tilebac_1_19/ledger.py": "1d23ac73f062ec588d35f2bfa2b405a83cfe9dd84a3b9bc78e8c0c296ecd63aa",
+    "src/mic_agent/tilebac_1_19/losses.py": "fc56914477c28d5ca260a9b227e6a8e0477f14c99237df2f49c70082e98d73c4",
+    "src/mic_agent/tilebac_1_19/morphometry.py": "3b46fb2a06dddf05e062a73cbe3c9320e242c21afc3ff8dbc51db5a7461022de",
+    "src/mic_agent/tilebac_1_19/pilot_adapters.py": "9b9add3ba3254edbda1866003a7f1de47fc9adcf76ffe65621deb12189c8a244",
+    "src/mic_agent/tilebac_1_19/registration.py": "a07a48d3aec9cf9649b464875c9681e3d3aa9120a414e6f05d951984e031d389",
+    "src/mic_agent/tilebac_1_19/scheduler.py": "a0156218e73b0d43da7b7c9af4f0ad3bc033adbf4af68c5aaff66f46b341781f",
+    "src/mic_agent/tilebac_1_19/schema.py": "3f4239635cb75d832e183e27361b5cc55adb8e985df6c1759f4fc5367c31233c",
+    "src/mic_agent/tilebac_1_19/taxonomy.py": "ba54d4162fd369cdc5a71b838db14891326480f4595ffc814812528d5f027bba",
+    "src/mic_agent/tilebac_1_19/unet.py": "cd40dd76af74baa2b75bcee4a3ea4373babf5ef1d98d5eba19150a2ce4c7542e"
+  },
+  "m5_static_export_updates": {
+    "src/mic_agent/tilebac_1_19/__init__.py": {
+      "pre_m5_m4_sha256": "e99ed17637f81374e4e1faade20f830467ea639555ee87235c4304738f66d65d",
+      "post_m5_sha256": "65cbc3c89cf6ee5e988961735eb613d552d4de688d2aa28de6341ec8763d2652",
+      "reason": "PEP 562 static relative imports replacing dynamic import_module for public_export AST compliance post-M4; zero algorithmic change"
+    }
+  },
+  "execution_layer_5_at_4d57361": {
+    "src/mic_agent/tilebac_1_19/locked_eval.py": "dd2699df080e6ae5b48d098555d4fb244178dd4e21e1e46d75e337e8a98353b8",
+    "src/mic_agent/tilebac_1_19/blind_review.py": "f17f47f0233a1f26118d69fdac1e3cadc8549053369d3496307a068fc5b1af18",
+    "src/mic_agent/tilebac_1_19/locked_runner.py": "7728d35229e9f6b045f79fe1ff09dbfdb32c63e158ee5849a2df744a4f913373",
+    "src/mic_agent/tilebac_1_19/locked_outputs.py": "944254815c0af2fb553f747b9cb79e7ba599237f90f1bdec6659d72054936123",
+    "scripts/tb_1_19_evaluate_locked.py": "8516ec35cdbbf8d5f7c49a1f35c48e1ba09499fb110d138e32c703d7bc2f8dd4"
+  },
+  "portable_governance_files": {
+    "gpu_budget_ledger_path": "bench/results/2026-12-16-1-19-rd-m5-export-dryrun/gpu_budget_ledger_public.json",
+    "gpu_budget_ledger_sha256": "34da245a55e10806d7b9992b45c3cf21215a3a76c27d818e2139aff1252cac54",
+    "ratification_path": "bench/results/2026-12-16-1-19-rd-m5-export-dryrun/ratification_public.json",
+    "ratification_public_sha256": "3347faf4085f678a5242521d7cf1676be3098133a8ebb3991586946fd5493687",
+    "ratification_original_private_sha256": "a3e9b0774ab0a02c70685dbf3dc0f2a756b69fc718dcd9f6e7d289ff60f4d2c4"
+  },
+  "m4_lock_digests": {
+    "frozen_bundle.json": {
+      "file_sha256": "d02115216759bf8b7171edccd330f79028d8757e58bd398452bf6e85aa079a20",
+      "bundle_sha256": "068f454f2c2385783032a0d204cc4c8ed2324d7b3e072516e6762f273fdd5ae1"
+    },
+    "predictions_sha256.json": {
+      "file_sha256": "c1cf01923798e6fb6b5bee4a75e3d5e3576aa9cf0e87d1cffea6efc123ffa9ee",
+      "predictions_sha256": "2a011ab5821c31ac572a2543ecb804ff1ebc4984b392ffdbefcd654d7db720c4"
+    },
+    "q_eval_blind_manifest.json": {
+      "file_sha256": "cf16cea8e0f4412238a37a6531ac4d52029fc7f4ff67a9d9d6ff8622cdf85d93"
+    },
+    "q_eval_commit.json": {
+      "file_sha256": "b221c1713f9aabdd9cd90d3a350d75a4c9bb13d0756c1791ea59a15e402f6bdb"
+    },
+    "locked_read_summary.json": {
+      "file_sha256": "9608988a7e0e5d06c1a6143f5bd8a60939aa9669c6834a81f306ea7a049a4d22"
+    },
+    "g4_claim_lock.json": {
+      "file_sha256": "b7391309577a443bb9f3f9285d0b29f3ff8fe34282c6c3ca6a603488dc85ba8f"
+    }
+  },
+  "sanitized_public_derivatives": {
+    "frozen_bundle_m3_public": {
+      "public_path": "bench/results/2026-12-16-1-19-rd-m5-export-dryrun/frozen_bundle_m3_public.json",
+      "public_sha256": "c0478ae403aac6d30fef3020dc17dbdd86229edeb50d849a291385d7e65bbd1e",
+      "original_path": "bench/results/2026-12-16-1-19-rd-m3-freeze-v4/frozen_bundle.json",
+      "original_file_sha256": "d02115216759bf8b7171edccd330f79028d8757e58bd398452bf6e85aa079a20",
+      "original_bundle_sha256": "068f454f2c2385783032a0d204cc4c8ed2324d7b3e072516e6762f273fdd5ae1",
+      "scrubbed_fields": [
+        "g4_level_derivation.human_ratification.ratified_by",
+        "g4_level_derivation.human_ratification.user_verbatim_directive",
+        "gpu_accounting.ledger.path"
+      ]
+    },
+    "fig3d_outcome_panel_m3_public": {
+      "public_path": "bench/results/2026-12-16-1-19-rd-m5-export-dryrun/fig3d_outcome_panel_m3_public.json",
+      "public_sha256": "06eda43df1baa2c17fd09c44427100a4dfabfeb18fae5645e6e905b4d8590ab2",
+      "original_path": "bench/results/2026-12-16-1-19-rd-m3-freeze-v4/figures_data/fig3d_outcome_panel.json",
+      "original_file_sha256": "98874b4e3c3497b337fcb68c155015f14dca3526f557b84b4f15b5424fa94c08",
+      "scrubbed_fields": [
+        "g4_level_derivation.human_ratification.ratified_by",
+        "g4_level_derivation.human_ratification.user_verbatim_directive"
+      ]
+    }
+  },
+  "m4_excluded_oversize_or_crop_files": {
+    "bench/results/2026-12-16-1-19-rd-m4-locked/figures_data/fig3a_cell_overlay.json": {
+      "size_bytes": 21370391,
+      "sha256": "ecccc16e43e73dda4094c8b0d0f555eea7bcf450d5d2afaead9f262ae0159c21",
+      "reason": "Excluded from public export (>10 MiB raw-float overlay array); represented via metadata-stripped PNGs"
+    },
+    "bench/results/2026-12-16-1-19-rd-m4-locked/figures_data/fig1e_atlas_exemplars.json": {
+      "size_bytes": 4540330,
+      "sha256": "5a5257d1dab375a1119a0f956e42ef2b341ddbcd17d6f1168ae150833e779189",
+      "reason": "Excluded raw pixel crop arrays; represented via metadata-stripped PNGs"
+    },
+    "bench/results/2026-12-16-1-19-rd-m4-locked/locked_display_crops.json": {
+      "size_bytes": 4538717,
+      "sha256": "0b978e311fa11a7b043ae55253d5735d4bba315e0b2895ab1add5d9906734a43",
+      "reason": "Excluded raw descriptive visual QC crop JSON; embedded cleanly as metadata-stripped PNGs in the dashboard release artifact"
+    }
+  },
+  "excluded_unsanitized_historical_files": {
+    "bench/results/2026-12-16-1-19-rd-m3-freeze-v4/NOTES.md": {
+      "sha256": "1ed44060b115fc9297429e187f1f09b4f441e22a89825f821c4eba872f58d776",
+      "reason": "Excluded from public export because it contains private team-role / runs/ strings; original retained untouched on private workbench"
+    },
+    "bench/results/2026-12-16-1-19-rd-m3-freeze-v4/run_record.json": {
+      "sha256": "8254c4ad8cc328f9824a8c447d68cc6644b4f5b8ee6421bfe8ab6fd5edb702c9",
+      "reason": "Excluded from public export because it records runs/ input paths; original retained untouched on private workbench"
+    }
+  },
+  "upstream_annotations": {
+    "primary_upstream_coco_train": {
+      "dataset": "LynnMass/tilebac-ULDM-benchmark-dataset",
+      "filename": "annotated/2048p-COCO/BCET Montage 2048-Tile.v10i.coco-segmentation/train/_annotations.coco.json",
+      "size_bytes": 468189,
+      "sha256": "0862e341a5d40f443eb19ddaf08994d11be9cdbdce6e52052bac2efb4efaba66"
+    },
+    "upstream_coco_valid": {
+      "dataset": "LynnMass/tilebac-ULDM-benchmark-dataset",
+      "filename": "annotated/2048p-COCO/BCET Montage 2048-Tile.v10i.coco-segmentation/valid/_annotations.coco.json",
+      "size_bytes": 36665,
+      "sha256": "3e7a88197546ad89ae479460d7794c94cdd5b258a44ea8e00f8318893a4061f5"
+    },
+    "github_mit_mirror_manifest": {
+      "repo": "Lynnicia/TileBac-ultralow-dose-montage-tiles@32dcc64671a58d855fd46b29abd45978f7a43f89",
+      "filename": "manifest.csv",
+      "size_bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    "derived_dev_native_annotations_jsonl": {
+      "filename": "dev_native_annotations.jsonl",
+      "sha256": "a7f4a27a41cf9e13648ca527e042725855df19db22eadac98b77e9612ea59ab1"
+    },
+    "derived_annotated_dev_index_csv": {
+      "filename": "annotated_dev_index.csv",
+      "sha256": "448abe05f86e106f21b0f322f2a2e0fc15869e9c4525c04182431f453d7c3702"
+    }
+  },
+  "verification_scope_note": "Recomputed from the files on disk at every replay: the 22 unchanged frozen code files and the updated __init__.py, the 5 execution-layer files, the 2 public governance files, the 2 sanitized public derivatives and the 5 committed M4 lock and summary files (plus the raw frozen bundle and the other excluded originals whenever a checkout holds them). Registered reference digests, validated for form only: every upstream_annotations entry, ratification_original_private_sha256, the original_file_sha256 of the excluded M3 originals and the m4_excluded_oversize_or_crop_files entries. They are anchored to external or private sources that a public clone does not contain, so a public replay cannot recompute them.",
+  "m4_interpretation_addendum": {
+    "registration_vectors_vs_landmarks": "abs_radial_px (0.39 px median, P75 1.71 px, P90 6.52 px) and abs_tangential_px (0.61 px median, P75 5.50 px, P90 10.18 px) measure whole-arc estimator disagreement, not landmark-residual components; independent withheld-landmark residual is 8.29 px median (n=27 arcs) vs 9.09 px 180-deg rotated null (AUC 0.602, p=0.100 -> noise floor, Rule 3 fail).",
+    "locked_falsifiers": "F1 is vacuous (no -10 um map on locked split; F1..F5 not_evaluable_null_primary on d_peri_nm within 2 map SE of zero); F4 was called without jitter_effects (H_d unresolved); nested F1..F5 objects carry a legacy selection_biased_tune_oof string from falsifiers.py while the true split is dev_review_v2_prior_exposed; morphometry.polar_vs_lateral H_d uses mean_diff=+0.0354 (se_map=0.0101) while falsifier primary H_d uses median-based +0.0425 (se_map=0.0150); F6 pairwise permutation requires C(16,2)=120 labellings and f6_post_g4_16map is unresolved_missing_tune_map_medians.",
+    "schema_and_count_notes": "table1_slots.dperi_iqr_nm is null because morphometry.cohort uses key d_peri_cell_iqr_nm ([28.9732, 32.1905] nm); predictions_sha256.json reports n_units=0 across 6 maps whereas locked_read_summary morphometry reports n_units=404 (105 cells); taxonomy covers 294,814 rows (16.16% A1, 29.01% A2, 54.83% A5 incl. 34,726 UNPACKED) vs 235,558 geometry eligible rows.",
+    "per_map_rule2_exceptions": "Pooled Rule-2 retention passes (OM 55.10%, IM 52.65%, combined 53.88%; BF1@5px 0.6867, median_disp 2.00 px, 0 ordering error, 0 border closures), while 3/12 individual map-membrane observations fell below 50%: 20250629_232628 OM 0.4846, 20250630_022609 IM 0.4837, and 20250630_024108 IM 0.4518."
+  }
+}

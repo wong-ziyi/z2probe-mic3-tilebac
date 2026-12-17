@@ -1,0 +1,64 @@
+{
+ "argv": [
+  "--step",
+  "b0-decomp",
+  "--cache-dir",
+  "<external>/v11_1_19_cache",
+  "--s11-ckpt-dir",
+  "<external>/S11",
+  "--out",
+  "bench/results/2026-12-17-1-19-v11-b0-decomp",
+  "--batch-size",
+  "8",
+  "--seed",
+  "119"
+ ],
+ "banned_term_hits": [],
+ "code_git_status": [
+  "?? scripts/tb_1_19_v11_geometry.py",
+  "?? src/mic_agent/tilebac_1_19/geometry_v11.py"
+ ],
+ "code_sha256": {
+  "scripts/tb_1_19_morphometry.py": "c9301f0de406a764270436b22faa720586f361093784b57b51657b52b6e4bbff",
+  "scripts/tb_1_19_track_s.py": "2458e9f20e5fde51f857008b566a8c63ea1f04ea690e4beb116ec83afd815949",
+  "scripts/tb_1_19_v11_geometry.py": "89a530e8f3252e5ec45b8c4c4bad725374016c2c080a2de3a72f15e3f6aa2778",
+  "src/mic_agent/tilebac_1_19/geometry.py": "20657a5a045adb692da056e351c36528631ed597d0c6a625297d9721e07cd87a",
+  "src/mic_agent/tilebac_1_19/geometry_v11.py": "055c003609174e281ce2df84549dc283cda36289e0c715ada7663632b99ebb0d",
+  "src/mic_agent/tilebac_1_19/isolation.py": "7f2ba6598e5019da354683766acb099bb56083b962196bbe87cccf6a1ab052a1",
+  "src/mic_agent/tilebac_1_19/losses.py": "fc56914477c28d5ca260a9b227e6a8e0477f14c99237df2f49c70082e98d73c4",
+  "src/mic_agent/tilebac_1_19/morphometry.py": "3b46fb2a06dddf05e062a73cbe3c9320e242c21afc3ff8dbc51db5a7461022de",
+  "src/mic_agent/tilebac_1_19/registration.py": "a07a48d3aec9cf9649b464875c9681e3d3aa9120a414e6f05d951984e031d389",
+  "src/mic_agent/tilebac_1_19/scheduler.py": "a0156218e73b0d43da7b7c9af4f0ad3bc033adbf4af68c5aaff66f46b341781f",
+  "src/mic_agent/tilebac_1_19/schema.py": "3f4239635cb75d832e183e27361b5cc55adb8e985df6c1759f4fc5367c31233c",
+  "src/mic_agent/tilebac_1_19/unet.py": "cd40dd76af74baa2b75bcee4a3ea4373babf5ef1d98d5eba19150a2ce4c7542e"
+ },
+ "command": "python scripts/tb_1_19_v11_geometry.py --step b0-decomp --cache-dir <external>/v11_1_19_cache --s11-ckpt-dir <external>/S11 --out bench/results/2026-12-17-1-19-v11-b0-decomp --batch-size 8 --seed 119",
+ "device": "cuda",
+ "device_status": "CUDA",
+ "firewall_selftest": {
+  "all_denied": true,
+  "locked": true,
+  "mode": "TUNE_ONLY",
+  "probes": {
+   "downgrade_mode": "DENIED",
+   "listdir_sealed_partition": "DENIED",
+   "open_locked_searchmap": "DENIED",
+   "open_sealed_searchmap": "DENIED",
+   "stat_sealed_partition": "DENIED"
+  }
+ },
+ "git_head": "8a940fab10b58faeac4607ec539de7d6396dbec2",
+ "gpu_h": 0.06604080511464012,
+ "gpu_ledger": "not written by this script; book gpu_h separately",
+ "internal_token_hits": [],
+ "label": "selection_biased_tune_oof",
+ "outputs_sha256": {
+  "NOTES.md": "2b44da9a7135d36da2844b6f3c5e4b6624f65bafac78f6b1b7eea5b36b607d99",
+  "b0_decomp_summary.json": "73fddf82aefe65b5a2bcc5ced5e061b8669e1ec3c9bc4a1e7d5f927bc609286c"
+ },
+ "seed": 119,
+ "stage": "v11_geometry:b0-decomp",
+ "threads_per_worker": 1,
+ "wall_s": 237.8,
+ "workers": 8
+}

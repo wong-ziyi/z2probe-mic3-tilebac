@@ -1,0 +1,62 @@
+{
+ "argv": [
+  "--stage",
+  "m1",
+  "--data-root",
+  "data/challenges_2026/1.19",
+  "--out",
+  "bench/results/2026-12-16-1-19-rd-m1-v3",
+  "--workers",
+  "16",
+  "--seed",
+  "119"
+ ],
+ "code_git_status": [
+  "M src/mic_agent/tilebac_1_19/geometry.py",
+  " M src/mic_agent/tilebac_1_19/glrt.py",
+  " M src/mic_agent/tilebac_1_19/registration.py",
+  "?? scripts/tb_1_19_explore.py"
+ ],
+ "code_sha256": {
+  "scripts/tb_1_19_explore.py": "dbf08a59b3d990fcea7806a6d361096741653eb42b58bfaa327c7ee8074a6b44",
+  "src/mic_agent/tilebac_1_19/geometry.py": "20657a5a045adb692da056e351c36528631ed597d0c6a625297d9721e07cd87a",
+  "src/mic_agent/tilebac_1_19/glrt.py": "c2228b44d3d3c7ebad00d9f68dbee433bf234d147fad88c8cffc560d42dacda1",
+  "src/mic_agent/tilebac_1_19/isolation.py": "7f2ba6598e5019da354683766acb099bb56083b962196bbe87cccf6a1ab052a1",
+  "src/mic_agent/tilebac_1_19/ledger.py": "1d23ac73f062ec588d35f2bfa2b405a83cfe9dd84a3b9bc78e8c0c296ecd63aa",
+  "src/mic_agent/tilebac_1_19/registration.py": "52082060b192db8554e0b0b1dc8835dbe3142e29456e52ed5d250a62ab50443f",
+  "src/mic_agent/tilebac_1_19/schema.py": "3f4239635cb75d832e183e27361b5cc55adb8e985df6c1759f4fc5367c31233c"
+ },
+ "command": "python scripts/tb_1_19_explore.py --stage m1 --data-root data/challenges_2026/1.19 --out bench/results/2026-12-16-1-19-rd-m1-v3 --workers 16 --seed 119",
+ "firewall_selftest": {
+  "all_denied": true,
+  "locked": true,
+  "mode": "TUNE_ONLY",
+  "probes": {
+   "downgrade_mode": "DENIED",
+   "listdir_sealed_partition": "DENIED",
+   "open_locked_searchmap": "DENIED",
+   "open_sealed_searchmap": "DENIED",
+   "stat_sealed_partition": "DENIED"
+  }
+ },
+ "git_head": "01e10c35434de68fe29e3744eef8c27968d55584",
+ "gpu_h": 0,
+ "label": "selection_biased_tune_oof",
+ "outputs_sha256": {
+  "exploration_ledger.jsonl": "9a17cb3cb447f3b9912c21f302d4ff7649242dff162aeb0ac19280ef0c950726",
+  "exploration_ledger_export.jsonl": "0cbe1b3b63f0d10035754c324d1748034e8d1a96c27b4386c1198666a9f666e8",
+  "figures_data/fig1a_tile_hazards.json": "b0add25e1e52b442063a6693cbe413842a1fcf434ae8f9407ec24c4ec5913b9e",
+  "figures_data/fig1b_naive_calls.json": "1f10228f34b00601e8caae6ad43e8b936c4e4798a8fabd2948e2e5bb9d4c5a76",
+  "figures_data/fig1c_normal_profile.json": "a811a10f4a07be2e8ecefb08a1d3755132fab20323875507e3029d97afa16b45",
+  "figures_data/fig1d_noise_acf.json": "497a165c34304892651685c16ba936743fb5552080bd6aba93e1197a86cf114d",
+  "figures_data/fig4b_reg_qc.json": "fe9fde022804b04d50479932b6c443fc36bd2ef0c4f6f3693ba051bd24462af7",
+  "m1_summary.json": "cf7130b18199b90a7380bc758c7355ef6882769c6bdab3eaf57c161d3f72a8c5"
+ },
+ "seed": 119,
+ "smoke": false,
+ "stage": "m1",
+ "start_method": "forkserver",
+ "threads_per_worker": 1,
+ "wall_s": 179.0,
+ "workers": 16
+}

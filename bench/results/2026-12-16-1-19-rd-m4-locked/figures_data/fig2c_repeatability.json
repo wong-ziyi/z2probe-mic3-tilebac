@@ -1,0 +1,1346 @@
+{
+  "d_peri_status": "UNRESOLVED",
+  "label": "dev_review_v2_prior_exposed",
+  "note": "descriptive only under frozen registration criteria; L1-as-frozen",
+  "paired_census": {
+    "M20": {
+      "all_both_view_qc": {
+        "arc_units": [
+          {
+            "H_d_F": 0.533334375423327,
+            "H_d_T": 0.1853220849790451,
+            "arc": "20250629_232628:Tile_30513543_18_c36_0:Tile_30513543_18>Tile_30513558_19:28",
+            "cell": "Tile_30513543_18_c36_0",
+            "d_peri_F": 25.723297137315164,
+            "d_peri_T": 27.107570139200792,
+            "kappa_F": 0.0047621277174511355,
+            "kappa_T": 0.00011093828656905808,
+            "map": "20250629_232628",
+            "median_align_dist_px": 0.9999999999999981,
+            "n_rows": 51,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.46578724346045036,
+            "H_d_T": 0.4143581384833727,
+            "arc": "20250629_232628:Tile_30513543_18_c36_0:Tile_30513543_18>Tile_30513558_19:880",
+            "cell": "Tile_30513543_18_c36_0",
+            "d_peri_F": 31.459147854467087,
+            "d_peri_T": 32.02383651429022,
+            "kappa_F": -0.0018040869031358908,
+            "kappa_T": -0.00047916945885375343,
+            "map": "20250629_232628",
+            "median_align_dist_px": 1.3983582802467696,
+            "n_rows": 56,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.5414506132223376,
+            "H_d_T": 0.40664217895987936,
+            "arc": "20250630_013149:Tile_30521484_41_c178_0:Tile_30521484_41>Tile_30521498_42:38",
+            "cell": "Tile_30521484_41_c178_0",
+            "d_peri_F": 34.71594080352383,
+            "d_peri_T": 30.147289553894563,
+            "kappa_F": 0.0011675722209518841,
+            "kappa_T": 0.0008400707030924208,
+            "map": "20250630_013149",
+            "median_align_dist_px": 0.9999999999997375,
+            "n_rows": 55,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.3538355953985525,
+            "H_d_T": 0.13360182100552848,
+            "arc": "20250630_013149:Tile_30521484_41_c178_0:Tile_30521484_41>Tile_30521498_42:655",
+            "cell": "Tile_30521484_41_c178_0",
+            "d_peri_F": 37.83714768403899,
+            "d_peri_T": 33.83863561507041,
+            "kappa_F": 0.00010981678479096319,
+            "kappa_T": 0.001828042206975558,
+            "map": "20250630_013149",
+            "median_align_dist_px": 1.0000000000000393,
+            "n_rows": 87,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.5058435500314278,
+            "H_d_T": 0.5977285777881296,
+            "arc": "20250630_022609:Tile_30524558_17_c440_1:Tile_30524558_17>Tile_30524572_18:35",
+            "cell": "Tile_30524558_17_c440_1",
+            "d_peri_F": 31.421861250705494,
+            "d_peri_T": 35.32403783045811,
+            "kappa_F": 0.0017068037590896883,
+            "kappa_T": 0.0012001666144923389,
+            "map": "20250630_022609",
+            "median_align_dist_px": 0.9999999999998556,
+            "n_rows": 49,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.5620320930524094,
+            "H_d_T": 0.32998323977166355,
+            "arc": "20250630_024108:Tile_30525648_27_c545_0:Tile_30525648_27>Tile_30525663_28:118",
+            "cell": "Tile_30525648_27_c545_0",
+            "d_peri_F": 25.578213748636525,
+            "d_peri_T": 26.131210953952156,
+            "kappa_F": 0.0040890328088735856,
+            "kappa_T": 0.0013515116568432136,
+            "map": "20250630_024108",
+            "median_align_dist_px": 1.0000000000001295,
+            "n_rows": 91,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.4253678492578782,
+            "H_d_T": 0.2833825042750234,
+            "arc": "20250630_024108:Tile_30525788_37_c225_0:Tile_30525788_37>Tile_30525802_38:31",
+            "cell": "Tile_30525788_37_c225_0",
+            "d_peri_F": 39.52325344119546,
+            "d_peri_T": 40.368976299357186,
+            "kappa_F": 0.0022549800560590864,
+            "kappa_T": 0.0033104708404254448,
+            "map": "20250630_024108",
+            "median_align_dist_px": 1.000000000000135,
+            "n_rows": 152,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.40488383101231734,
+            "H_d_T": 0.4400296786986837,
+            "arc": "20250630_033356:Tile_30528598_1_c15_0:Tile_30528598_1>Tile_30528616_2:839",
+            "cell": "Tile_30528598_1_c15_0",
+            "d_peri_F": 29.78453595236101,
+            "d_peri_T": 33.64893398677566,
+            "kappa_F": 0.0023393089527691193,
+            "kappa_T": 0.004101043032157023,
+            "map": "20250630_033356",
+            "median_align_dist_px": 1.0000000000001967,
+            "n_rows": 67,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.3609374036932697,
+            "H_d_T": 0.6880263623977557,
+            "arc": "20250630_033356:Tile_30528598_1_c15_0:Tile_30528598_1>Tile_30528714_9:1042",
+            "cell": "Tile_30528598_1_c15_0",
+            "d_peri_F": 28.282883000333285,
+            "d_peri_T": 23.257386679708087,
+            "kappa_F": 0.006261622869738994,
+            "kappa_T": 0.00035246744375310736,
+            "map": "20250630_033356",
+            "median_align_dist_px": 1.000000000000296,
+            "n_rows": 55,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.41323574766520704,
+            "H_d_T": 0.35070918561633846,
+            "arc": "20250630_033356:Tile_30528672_6_c435_1:Tile_30528672_6>Tile_30528687_7:29",
+            "cell": "Tile_30528672_6_c435_1",
+            "d_peri_F": 30.848714845956707,
+            "d_peri_T": 33.4868787076209,
+            "kappa_F": 0.0036314344329852477,
+            "kappa_T": 0.0024043967417186132,
+            "map": "20250630_033356",
+            "median_align_dist_px": 1.0000000000000009,
+            "n_rows": 104,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.3089714482689572,
+            "H_d_T": 0.328479919241538,
+            "arc": "20250630_033356:Tile_30528672_6_c435_1:Tile_30528672_6>Tile_30528687_7:697",
+            "cell": "Tile_30528672_6_c435_1",
+            "d_peri_F": 32.83346096676851,
+            "d_peri_T": 25.095931003453458,
+            "kappa_F": -0.00015775841648858668,
+            "kappa_T": 0.002570515499351301,
+            "map": "20250630_033356",
+            "median_align_dist_px": 0.9999999999999707,
+            "n_rows": 78,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.3677731844314061,
+            "H_d_T": 0.34949440128847586,
+            "arc": "20250630_033356:Tile_30528923_24_c350_0:Tile_30528923_24>Tile_30528937_25:35",
+            "cell": "Tile_30528923_24_c350_0",
+            "d_peri_F": 38.21412388632505,
+            "d_peri_T": 37.40059267477653,
+            "kappa_F": 0.0011138829517023424,
+            "kappa_T": 0.0022919948410828677,
+            "map": "20250630_033356",
+            "median_align_dist_px": 0.9999999999999425,
+            "n_rows": 203,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.5006444064393971,
+            "H_d_T": 0.37182920505176376,
+            "arc": "20250630_033356:Tile_30528992_29_c61_0:Tile_30528992_29>Tile_30529006_30:1746",
+            "cell": "Tile_30528992_29_c61_0",
+            "d_peri_F": 30.0676133930721,
+            "d_peri_T": 31.777509914497458,
+            "kappa_F": 0.0025874899648542843,
+            "kappa_T": 0.0028258192670126236,
+            "map": "20250630_033356",
+            "median_align_dist_px": 0.9999999999999797,
+            "n_rows": 108,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.42088067482083413,
+            "H_d_T": 0.29839599633393776,
+            "arc": "20250630_033356:Tile_30529160_41_c95_0:Tile_30529160_41>Tile_30529257_48:47",
+            "cell": "Tile_30529160_41_c95_0",
+            "d_peri_F": 28.7402235687739,
+            "d_peri_T": 30.16642142586527,
+            "kappa_F": 0.0016472385466736214,
+            "kappa_T": 0.001789421699503321,
+            "map": "20250630_033356",
+            "median_align_dist_px": 1.0000000000000064,
+            "n_rows": 101,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.3750098174294683,
+            "H_d_T": 0.46771668425784363,
+            "arc": "20250630_033356:Tile_30529160_41_c95_0:Tile_30529160_41>Tile_30529271_49:225",
+            "cell": "Tile_30529160_41_c95_0",
+            "d_peri_F": 28.485691244212436,
+            "d_peri_T": 24.29994693954545,
+            "kappa_F": 0.0013105971220883593,
+            "kappa_T": 0.0016541406918581987,
+            "map": "20250630_033356",
+            "median_align_dist_px": 0.0,
+            "n_rows": 143,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.5274427707649761,
+            "H_d_T": 0.32535662225414214,
+            "arc": "20250630_033356:Tile_30529186_43_c430_0:Tile_30529186_43>Tile_30529201_44:182",
+            "cell": "Tile_30529186_43_c430_0",
+            "d_peri_F": 31.528665199454778,
+            "d_peri_T": 32.859234452483484,
+            "kappa_F": 0.001773989876464806,
+            "kappa_T": 0.0018489089230916272,
+            "map": "20250630_033356",
+            "median_align_dist_px": 1.0000000000000995,
+            "n_rows": 153,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.3158843389971532,
+            "H_d_T": 0.35332661568193485,
+            "arc": "20250630_033356:Tile_30529201_44_c404_1:Tile_30529201_44>Tile_30529215_45:42",
+            "cell": "Tile_30529201_44_c404_1",
+            "d_peri_F": 35.433903327757086,
+            "d_peri_T": 29.013285966999653,
+            "kappa_F": 0.0036818782497137176,
+            "kappa_T": 0.00432876336299959,
+            "map": "20250630_033356",
+            "median_align_dist_px": 0.9999999999999328,
+            "n_rows": 115,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 1.4319220698435287,
+            "H_d_T": 1.382705354687144,
+            "arc": "20250630_033356:Tile_30529257_48_c340_0:Tile_30529257_48>Tile_30529271_49:44",
+            "cell": "Tile_30529257_48_c340_0",
+            "d_peri_F": 14.539959401762397,
+            "d_peri_T": 1.3583276613623112,
+            "kappa_F": 0.006197446552364708,
+            "kappa_T": 0.005801527556296686,
+            "map": "20250630_033356",
+            "median_align_dist_px": 0.9999982268708256,
+            "n_rows": 65,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.28639807192986505,
+            "H_d_T": 0.46955013263258794,
+            "arc": "20250630_033356:Tile_30529257_48_c340_0:Tile_30529257_48>Tile_30529271_49:1049",
+            "cell": "Tile_30529257_48_c340_0",
+            "d_peri_F": 30.142651987885014,
+            "d_peri_T": 29.352019356459703,
+            "kappa_F": 0.0007756110385758005,
+            "kappa_T": 0.0009225999610619357,
+            "map": "20250630_033356",
+            "median_align_dist_px": 0.9999999999999638,
+            "n_rows": 127,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.4012595648903197,
+            "H_d_T": 0.23448368319124052,
+            "arc": "20250630_035030:Tile_30529787_11_c236_0:Tile_30529787_11>Tile_30529801_12:29",
+            "cell": "Tile_30529787_11_c236_0",
+            "d_peri_F": 28.71490744261171,
+            "d_peri_T": 28.67756958784004,
+            "kappa_F": 0.001328205434540171,
+            "kappa_T": 0.0009530991902411542,
+            "map": "20250630_035030",
+            "median_align_dist_px": 0.9999999999999962,
+            "n_rows": 278,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.5036425998212658,
+            "H_d_T": 0.5510574110488295,
+            "arc": "20250630_035030:Tile_30530150_37_c104_0:Tile_30530150_37>Tile_30530248_44:495",
+            "cell": "Tile_30530150_37_c104_0",
+            "d_peri_F": 30.170501103311654,
+            "d_peri_T": 35.76170533154865,
+            "kappa_F": 0.003066554630031647,
+            "kappa_T": 0.0028987188596267294,
+            "map": "20250630_035030",
+            "median_align_dist_px": 1.0000000000001887,
+            "n_rows": 56,
+            "region_F": "polar",
+            "region_T": "polar",
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.45439688062118794,
+            "H_d_T": 0.5409313762207569,
+            "arc": "20250630_035030:Tile_30530305_48_c477_3:Tile_30530305_48>Tile_30530319_49:0",
+            "cell": "Tile_30530305_48_c477_3",
+            "d_peri_F": 28.226575605527067,
+            "d_peri_T": 27.243070687858765,
+            "kappa_F": 0.0014362645515226722,
+            "kappa_T": 0.0015487228383746247,
+            "map": "20250630_035030",
+            "median_align_dist_px": 1.000000000000041,
+            "n_rows": 132,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.33199085775323006,
+            "H_d_T": 0.33205398003049164,
+            "arc": "20250630_035030:Tile_30530305_48_c477_3:Tile_30530305_48>Tile_30530319_49:1595",
+            "cell": "Tile_30530305_48_c477_3",
+            "d_peri_F": 34.621657624071844,
+            "d_peri_T": 32.01977471920537,
+            "kappa_F": 0.002460689165996289,
+            "kappa_T": 0.00200054843141222,
+            "map": "20250630_035030",
+            "median_align_dist_px": 1.0000000000000189,
+            "n_rows": 89,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          }
+        ],
+        "by_unit": {
+          "arc": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.1217236396179773,
+                "n_maps": 6,
+                "n_paired_units": 23,
+                "pearson_r": 0.7967586161170349,
+                "rank_correlation": 0.12351778656126483,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 3.224146112584473,
+                "P90_pair_nm": 6.254734734253345,
+                "bias_F_minus_T_nm": 1.1536862812105595,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 6,
+                "n_paired_units": 23,
+                "pearson_r": 0.8290361686535785,
+                "rank_correlation": 0.6739130434782609,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.0012273958711925164,
+                "n_maps": 6,
+                "n_paired_units": 23,
+                "pearson_r": 0.3525789822707191,
+                "rank_correlation": 0.274703557312253,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "polar_lateral": {
+                "agreement": 1.0,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": false,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 6,
+            "n_paired_units": 23,
+            "n_units_input": 23,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 3.224146112584473,
+              "rank_correlation": 0.6739130434782609
+            },
+            "statuses": {
+              "H_d": "UNRESOLVED_FLOOR",
+              "d_peri": "UNRESOLVED_FLOOR",
+              "kappa_102nm": "UNRESOLVED_FLOOR",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          },
+          "block_192": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.11939893780424234,
+                "n_maps": 6,
+                "n_paired_units": 24,
+                "pearson_r": 0.795597872319699,
+                "rank_correlation": 0.16173913043478258,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 3.2399579806244696,
+                "P90_pair_nm": 6.171793421001301,
+                "bias_F_minus_T_nm": 1.1973469779771715,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 6,
+                "n_paired_units": 24,
+                "pearson_r": 0.8275321193259074,
+                "rank_correlation": 0.6634782608695651,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.0012103226693733766,
+                "n_maps": 6,
+                "n_paired_units": 24,
+                "pearson_r": 0.35818513134198215,
+                "rank_correlation": 0.2817391304347826,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "polar_lateral": {
+                "agreement": 1.0,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": false,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 6,
+            "n_paired_units": 24,
+            "n_units_input": 24,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 3.2399579806244696,
+              "rank_correlation": 0.6634782608695651
+            },
+            "statuses": {
+              "H_d": "UNRESOLVED_FLOOR",
+              "d_peri": "UNRESOLVED_FLOOR",
+              "kappa_102nm": "UNRESOLVED_FLOOR",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          },
+          "cell": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.11253916574326465,
+                "n_maps": 6,
+                "n_paired_units": 16,
+                "pearson_r": 0.506595431940964,
+                "rank_correlation": 0.14705882352941177,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 2.3008843072162426,
+                "P90_pair_nm": 5.288353174839903,
+                "bias_F_minus_T_nm": 0.439897018478143,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 6,
+                "n_paired_units": 16,
+                "pearson_r": 0.7792602352695945,
+                "rank_correlation": 0.7999999999999999,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.0007506185823559915,
+                "n_maps": 6,
+                "n_paired_units": 16,
+                "pearson_r": 0.5018749638828103,
+                "rank_correlation": 0.5882352941176471,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "polar_lateral": {
+                "agreement": 1.0,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": false,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 6,
+            "n_paired_units": 16,
+            "n_units_input": 16,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 2.3008843072162426,
+              "rank_correlation": 0.7999999999999999
+            },
+            "statuses": {
+              "H_d": "UNRESOLVED_FLOOR",
+              "d_peri": "UNRESOLVED_FLOOR",
+              "kappa_102nm": "UNRESOLVED_FLOOR",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          },
+          "segment_48": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.14608092657973135,
+                "n_maps": 6,
+                "n_paired_units": 41,
+                "pearson_r": 0.708903214469104,
+                "rank_correlation": 0.23257839721254359,
+                "status": "PASS"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 3.14877698997918,
+                "P90_pair_nm": 5.770522207155835,
+                "bias_F_minus_T_nm": -0.6895688135587067,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 6,
+                "n_paired_units": 41,
+                "pearson_r": 0.7880576984856131,
+                "rank_correlation": 0.6986062717770035,
+                "status": "UNRESOLVED",
+                "status_note": "UNRESOLVED (descriptive only under frozen Rule 3; L1-as-frozen)",
+                "suppressed_under_rule3": true
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.0014704534176846575,
+                "n_maps": 6,
+                "n_paired_units": 41,
+                "pearson_r": 0.31933016747767723,
+                "rank_correlation": 0.22334494773519173,
+                "status": "FAIL"
+              },
+              "polar_lateral": {
+                "agreement": 1.0,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": true,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 6,
+            "n_paired_units": 41,
+            "n_units_input": 41,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 3.14877698997918,
+              "rank_correlation": 0.6986062717770035
+            },
+            "statuses": {
+              "H_d": "PASS",
+              "d_peri": "UNRESOLVED",
+              "kappa_102nm": "FAIL",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          }
+        },
+        "n_arcs": 27,
+        "n_maps": 6,
+        "rows_paired": 2415,
+        "rows_valid_both": 6957
+      },
+      "relaxed_le_5px": {
+        "arc_units": [
+          {
+            "H_d_F": 0.3158843389971532,
+            "H_d_T": 0.35332661568193485,
+            "arc": "20250630_033356:Tile_30529201_44_c404_1:Tile_30529201_44>Tile_30529215_45:42",
+            "cell": "Tile_30529201_44_c404_1",
+            "d_peri_F": 35.433903327757086,
+            "d_peri_T": 29.013285966999653,
+            "kappa_F": 0.0036818782497137176,
+            "kappa_T": 0.00432876336299959,
+            "map": "20250630_033356",
+            "median_align_dist_px": 0.9999999999999328,
+            "n_rows": 115,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 1.4319220698435287,
+            "H_d_T": 1.382705354687144,
+            "arc": "20250630_033356:Tile_30529257_48_c340_0:Tile_30529257_48>Tile_30529271_49:44",
+            "cell": "Tile_30529257_48_c340_0",
+            "d_peri_F": 14.539959401762397,
+            "d_peri_T": 1.3583276613623112,
+            "kappa_F": 0.006197446552364708,
+            "kappa_T": 0.005801527556296686,
+            "map": "20250630_033356",
+            "median_align_dist_px": 0.9999982268708256,
+            "n_rows": 65,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          },
+          {
+            "H_d_F": 0.33199085775323006,
+            "H_d_T": 0.33205398003049164,
+            "arc": "20250630_035030:Tile_30530305_48_c477_3:Tile_30530305_48>Tile_30530319_49:1595",
+            "cell": "Tile_30530305_48_c477_3",
+            "d_peri_F": 34.621657624071844,
+            "d_peri_T": 32.01977471920537,
+            "kappa_F": 0.002460689165996289,
+            "kappa_T": 0.00200054843141222,
+            "map": "20250630_035030",
+            "median_align_dist_px": 1.0000000000000189,
+            "n_rows": 89,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          }
+        ],
+        "by_unit": {
+          "arc": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.028907371372809316,
+                "n_maps": 2,
+                "n_paired_units": 3,
+                "pearson_r": 0.999540974349402,
+                "rank_correlation": 0.5,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 7.40137733534133,
+                "P90_pair_nm": 11.829428864471556,
+                "bias_F_minus_T_nm": 7.40137733534133,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 2,
+                "n_paired_units": 3,
+                "pearson_r": 0.9923983850647833,
+                "rank_correlation": 0.5,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.0005009816146459879,
+                "n_maps": 2,
+                "n_paired_units": 3,
+                "pearson_r": 0.947138693703301,
+                "rank_correlation": 1.0,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "polar_lateral": {
+                "agreement": null,
+                "n_maps": 0,
+                "n_paired_units": 0,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": false,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 2,
+            "n_paired_units": 3,
+            "n_units_input": 3,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 7.40137733534133,
+              "rank_correlation": 0.5
+            },
+            "statuses": {
+              "H_d": "UNRESOLVED_FLOOR",
+              "d_peri": "UNRESOLVED_FLOOR",
+              "kappa_102nm": "UNRESOLVED_FLOOR",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          },
+          "block_192": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.028907371372809316,
+                "n_maps": 2,
+                "n_paired_units": 3,
+                "pearson_r": 0.999540974349402,
+                "rank_correlation": 0.5,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 7.40137733534133,
+                "P90_pair_nm": 11.829428864471556,
+                "bias_F_minus_T_nm": 7.40137733534133,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 2,
+                "n_paired_units": 3,
+                "pearson_r": 0.9923983850647833,
+                "rank_correlation": 0.5,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.0005009816146459879,
+                "n_maps": 2,
+                "n_paired_units": 3,
+                "pearson_r": 0.947138693703301,
+                "rank_correlation": 1.0,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "polar_lateral": {
+                "agreement": null,
+                "n_maps": 0,
+                "n_paired_units": 0,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": false,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 2,
+            "n_paired_units": 3,
+            "n_units_input": 3,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 7.40137733534133,
+              "rank_correlation": 0.5
+            },
+            "statuses": {
+              "H_d": "UNRESOLVED_FLOOR",
+              "d_peri": "UNRESOLVED_FLOOR",
+              "kappa_102nm": "UNRESOLVED_FLOOR",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          },
+          "cell": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.028907371372809316,
+                "n_maps": 2,
+                "n_paired_units": 3,
+                "pearson_r": 0.999540974349402,
+                "rank_correlation": 0.5,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 7.401377335341331,
+                "P90_pair_nm": 11.829428864471556,
+                "bias_F_minus_T_nm": 7.401377335341331,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 2,
+                "n_paired_units": 3,
+                "pearson_r": 0.9923983850647833,
+                "rank_correlation": 0.5,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.0005009816146459879,
+                "n_maps": 2,
+                "n_paired_units": 3,
+                "pearson_r": 0.947138693703301,
+                "rank_correlation": 1.0,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "polar_lateral": {
+                "agreement": null,
+                "n_maps": 0,
+                "n_paired_units": 0,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": false,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 2,
+            "n_paired_units": 3,
+            "n_units_input": 3,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 7.401377335341331,
+              "rank_correlation": 0.5
+            },
+            "statuses": {
+              "H_d": "UNRESOLVED_FLOOR",
+              "d_peri": "UNRESOLVED_FLOOR",
+              "kappa_102nm": "UNRESOLVED_FLOOR",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          },
+          "segment_48": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.055448315076449706,
+                "n_maps": 2,
+                "n_paired_units": 4,
+                "pearson_r": 0.99534116575135,
+                "rank_correlation": 0.7999999999999999,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 3.6569284597854637,
+                "P90_pair_nm": 8.015782718467303,
+                "bias_F_minus_T_nm": 2.608876070993375,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 2,
+                "n_paired_units": 4,
+                "pearson_r": 0.8579092900890701,
+                "rank_correlation": 0.39999999999999997,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.0008893431309799169,
+                "n_maps": 2,
+                "n_paired_units": 4,
+                "pearson_r": 0.9271020740843574,
+                "rank_correlation": 0.7999999999999999,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "polar_lateral": {
+                "agreement": null,
+                "n_maps": 0,
+                "n_paired_units": 0,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": false,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 2,
+            "n_paired_units": 4,
+            "n_units_input": 4,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 3.6569284597854637,
+              "rank_correlation": 0.39999999999999997
+            },
+            "statuses": {
+              "H_d": "UNRESOLVED_FLOOR",
+              "d_peri": "UNRESOLVED_FLOOR",
+              "kappa_102nm": "UNRESOLVED_FLOOR",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          }
+        },
+        "n_arcs": 4,
+        "n_maps": 2,
+        "rows_paired": 269,
+        "rows_valid_both": 692
+      },
+      "strict_le_2px": {
+        "arc_units": [
+          {
+            "H_d_F": 1.4319220698435287,
+            "H_d_T": 1.382705354687144,
+            "arc": "20250630_033356:Tile_30529257_48_c340_0:Tile_30529257_48>Tile_30529271_49:44",
+            "cell": "Tile_30529257_48_c340_0",
+            "d_peri_F": 14.539959401762397,
+            "d_peri_T": 1.3583276613623112,
+            "kappa_F": 0.006197446552364708,
+            "kappa_T": 0.005801527556296686,
+            "map": "20250630_033356",
+            "median_align_dist_px": 0.9999982268708256,
+            "n_rows": 65,
+            "region_F": null,
+            "region_T": null,
+            "unit": 0
+          }
+        ],
+        "by_unit": {
+          "arc": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.049216715156384705,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 13.181631740400086,
+                "P90_pair_nm": 13.181631740400086,
+                "bias_F_minus_T_nm": 13.181631740400086,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.00039591899606802265,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "polar_lateral": {
+                "agreement": null,
+                "n_maps": 0,
+                "n_paired_units": 0,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": false,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 1,
+            "n_paired_units": 1,
+            "n_units_input": 1,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 13.181631740400086,
+              "rank_correlation": null
+            },
+            "statuses": {
+              "H_d": "UNRESOLVED_FLOOR",
+              "d_peri": "UNRESOLVED_FLOOR",
+              "kappa_102nm": "UNRESOLVED_FLOOR",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          },
+          "block_192": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.049216715156384705,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 13.181631740400086,
+                "P90_pair_nm": 13.181631740400086,
+                "bias_F_minus_T_nm": 13.181631740400086,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.00039591899606802265,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "polar_lateral": {
+                "agreement": null,
+                "n_maps": 0,
+                "n_paired_units": 0,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": false,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 1,
+            "n_paired_units": 1,
+            "n_units_input": 1,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 13.181631740400086,
+              "rank_correlation": null
+            },
+            "statuses": {
+              "H_d": "UNRESOLVED_FLOOR",
+              "d_peri": "UNRESOLVED_FLOOR",
+              "kappa_102nm": "UNRESOLVED_FLOOR",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          },
+          "cell": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.049216715156384705,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 13.181631740400086,
+                "P90_pair_nm": 13.181631740400086,
+                "bias_F_minus_T_nm": 13.181631740400086,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.00039591899606802265,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "polar_lateral": {
+                "agreement": null,
+                "n_maps": 0,
+                "n_paired_units": 0,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": false,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 1,
+            "n_paired_units": 1,
+            "n_units_input": 1,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 13.181631740400086,
+              "rank_correlation": null
+            },
+            "statuses": {
+              "H_d": "UNRESOLVED_FLOOR",
+              "d_peri": "UNRESOLVED_FLOOR",
+              "kappa_102nm": "UNRESOLVED_FLOOR",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          },
+          "segment_48": {
+            "biomarkers": {
+              "H_d": {
+                "MAE_pair": 0.0400217837840211,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "d_peri": {
+                "MAE_pair_nm": 0.3611414577301453,
+                "P90_pair_nm": 0.3611414577301453,
+                "bias_F_minus_T_nm": -0.3611414577301453,
+                "label": "IM-OM fringe-centre separation d_peri (nm)",
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "kappa_102nm": {
+                "MAE_pair": 0.0006281331972481288,
+                "n_maps": 1,
+                "n_paired_units": 1,
+                "pearson_r": null,
+                "rank_correlation": null,
+                "status": "UNRESOLVED_FLOOR"
+              },
+              "polar_lateral": {
+                "agreement": null,
+                "n_maps": 0,
+                "n_paired_units": 0,
+                "status": "UNRESOLVED_FLOOR"
+              }
+            },
+            "criteria": {
+              "d_peri_mae_nm_max": 6.4,
+              "d_peri_p90_nm_max": 15.0,
+              "min_maps": 4,
+              "min_paired_units": 30,
+              "polar_lateral_agreement_min": 0.9,
+              "r_min": 0.6
+            },
+            "floor_met": false,
+            "g3_morphometry_pass": false,
+            "l2_morphometry_pass": false,
+            "label": "selection_biased_tune_oof",
+            "n_maps": 1,
+            "n_paired_units": 1,
+            "n_units_input": 1,
+            "n_units_rejected_bad_map": 0,
+            "selection": {
+              "MAE_pair": 0.3611414577301453,
+              "rank_correlation": null
+            },
+            "statuses": {
+              "H_d": "UNRESOLVED_FLOOR",
+              "d_peri": "UNRESOLVED_FLOOR",
+              "kappa_102nm": "UNRESOLVED_FLOOR",
+              "polar_lateral": "UNRESOLVED_FLOOR"
+            }
+          }
+        },
+        "n_arcs": 2,
+        "n_maps": 2,
+        "rows_paired": 65,
+        "rows_valid_both": 234
+      }
+    }
+  },
+  "pixel_nm": 2.12815,
+  "registration": {
+    "abs_radial_px": {
+      "median": 0.3893797842364733,
+      "n": 27,
+      "p10": 0.07649667337025702,
+      "p25": 0.19781915404149825,
+      "p75": 1.7093175302065537,
+      "p90": 6.515462053217671
+    },
+    "abs_tangential_px": {
+      "median": 0.6086011473548718,
+      "n": 27,
+      "p10": 0.07507828108463606,
+      "p25": 0.21874073453507706,
+      "p75": 5.502592290081212,
+      "p90": 10.182423873887716
+    },
+    "arcs_accepted_both_views_qc": 27,
+    "arcs_ge96_tested": 50,
+    "checks": {
+      "median_le_2px": false,
+      "n_arcs_ge_30": false,
+      "n_maps_ge_4": true,
+      "p90_le_5px": false
+    },
+    "median_nm": 17.633293950919313,
+    "median_px": 8.28573829425525,
+    "n_arcs_le_2px": 2,
+    "n_arcs_measured": 27,
+    "n_arcs_not_measurable": 0,
+    "n_arcs_passing_qc": 27,
+    "n_maps": 6,
+    "null_control_mismatched_partner": {
+      "auc_matched_below": 0.6021947873799726,
+      "definition": "withheld-landmark residual against the later view rotated by 180 degrees (mismatched partner); one-sided Mann-Whitney, matched < mismatched",
+      "matched_px": {
+        "median": 8.28573829425525,
+        "n": 27,
+        "p10": 4.649500794843357,
+        "p25": 6.102404485002119,
+        "p75": 9.973632724986853,
+        "p90": 11.119607746810532
+      },
+      "mismatched_px": {
+        "median": 9.093807043324311,
+        "n": 27,
+        "p10": 4.052289184167621,
+        "p25": 6.985648616608615,
+        "p75": 13.23693065716541,
+        "p90": 16.912349176646487
+      },
+      "n_matched": 27,
+      "n_mismatched": 27,
+      "p_value": 0.10023770821032518
+    },
+    "overlap_pairs": 936,
+    "p90_nm": 23.664193226374834,
+    "p90_px": 11.119607746810532,
+    "radial_px": {
+      "median": -0.042416933575312024,
+      "n": 27,
+      "p10": -1.654982765133259,
+      "p25": -0.41067131266674817,
+      "p75": 0.3164067816939808,
+      "p90": 4.477480283085486
+    },
+    "registration_gate_input": {
+      "n_maps": 6,
+      "n_paired_arcs": 27,
+      "residual_median_px": 8.28573829425525,
+      "residual_p90_px": 11.119607746810532,
+      "withheld_landmarks_measured": true
+    },
+    "reject_reasons": {
+      "LOW_PEAK_SNR": 1,
+      "MF02_NAN_FRACTION": 12,
+      "MF02_VALID_ROWS": 4,
+      "NCC_NOT_RETAINED": 4,
+      "NO_COMMON_CROP": 2,
+      "accepted": 27
+    },
+    "residual_definition": "per overlap arc: |(dx, dy) of an independent local phase correlation on a withheld landmark patch (32 arc rows, +/- 48 px band) minus (dx_est, dy_est) estimated by phase correlation on the estimation pixels only|; estimation and withheld pixels are disjoint in both views: at least 24 px apart in view T, and their view F search regions (the T pixels grown by ceil(max_shift) + LANDMARK_SEARCH_PAD_PX = 11 px) at least 2 px apart; an arc with several landmarks reports the median over its landmarks; no landmark is dropped for a low correlation peak",
+    "residual_px": {
+      "median": 8.28573829425525,
+      "n": 27,
+      "p10": 4.649500794843357,
+      "p25": 6.102404485002119,
+      "p75": 9.973632724986853,
+      "p90": 11.119607746810532
+    },
+    "rule3_ok": false,
+    "tangential_px": {
+      "median": -0.12319088514787552,
+      "n": 27,
+      "p10": -7.010681730990221,
+      "p25": -0.6716545348494557,
+      "p75": 0.5010351918198952,
+      "p90": 6.1195149986396995
+    },
+    "thresholds": {
+      "median_max_px": 2.0,
+      "min_arcs": 30,
+      "min_maps": 4,
+      "p90_max_px": 5.0
+    },
+    "two_landmark_cosine": {
+      "median": 0.32734977136968285,
+      "n": 14,
+      "p10": -0.8866714874274707,
+      "p25": -0.4692982105585438,
+      "p75": 0.855140367109694,
+      "p90": 0.9727945170790965
+    },
+    "withheld_landmarks_measured": true
+  },
+  "split_tag": "locked_dev (prior-exposed review)"
+}

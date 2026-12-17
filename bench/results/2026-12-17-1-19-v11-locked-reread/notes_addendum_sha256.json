@@ -1,0 +1,19 @@
+{
+  "addendum_date": "2026-12-17",
+  "authorization_timestamp_jst": "2026-12-17 10:56 JST",
+  "final_notes_bytes": 10589,
+  "final_notes_sha256": "076311b68ea06e6d8ee8a1437e28948fdd6f800dbcb43778c6894a792dc0c6eb",
+  "notes_file": "NOTES.md",
+  "original_notes_bytes": 2959,
+  "original_run_record_notes_sha256": "394d6696f92e0dc08c4e0b7dd458bcebf8885a7d4e8e54b79daa6cfef935ed09",
+  "schema": "tb_1_19_notes_addendum_sha256_v1",
+  "unchanged_files_sha256": {
+    "locked_reread_summary.json": "6f56fc232e1733778e78fc831d09b7fde1ffcdd7d709c279fbab35cf40dd169d",
+    "predictions_b1_1_b.npz": "61f8ebb51f025e83515c0dcbd568cb091af5c21cc735b90f3f642c99bc518e77",
+    "predictions_b1_1_c.npz": "e0df73f3e06fb56ffea3e4a7ff4914e2938f01a1b626e712e31836a6fac7c51f",
+    "predictions_index.json": "ec8cd5d343c2b0fbed4f3766aa0072e7b83a91d05403b1c585e5128a38b32d73",
+    "predictions_morphometry.json": "53cc407c139ab4561dd3d5e5e8d84125e8719498dbe147410f99932dbd3afe6e",
+    "predictions_sha256.json": "49a6ebcc317c9c825ff9830f133f9a023fc70bcd6eefac78493b2ee5483fa947",
+    "run_record.json": "218485cb453094454f78d0cbbbc0d1bbb999a138fbf106a67b5db79a0cb15605"
+  }
+}

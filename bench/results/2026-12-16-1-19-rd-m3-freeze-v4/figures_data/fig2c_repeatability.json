@@ -1,0 +1,122 @@
+{
+ "arcs_by_tier": {
+  "all_both_view_qc": 43,
+  "relaxed_le_5px": 18,
+  "strict_le_2px": 9
+ },
+ "config": "M20",
+ "criteria": {
+  "d_peri_mae_nm_max": 6.4,
+  "d_peri_p90_nm_max": 15.0,
+  "min_maps": 4,
+  "min_paired_units": 30,
+  "polar_lateral_agreement_min": 0.9,
+  "r_min": 0.6
+ },
+ "figure": "fig2c_repeatability",
+ "governing_tier": "not chosen by this run",
+ "label": "selection_biased_tune_oof",
+ "morphometry_g3_status": {
+  "floor_met": true,
+  "g3_morphometry_pass": false,
+  "status": "NOT_PASSED",
+  "statuses": {
+   "H_d": "FAIL",
+   "d_peri": "PASS",
+   "kappa_102nm": "FAIL",
+   "polar_lateral": "UNRESOLVED_FLOOR"
+  },
+  "tier": "all_both_view_qc",
+  "tier_role": "reported"
+ },
+ "pixel_nm": 2.12815,
+ "selected_by_tier": {
+  "all_both_view_qc": {
+   "claim_level_if_this_tier_governs": "L1",
+   "floor_met": true,
+   "g3_morphometry_pass": false,
+   "n_arcs": 43,
+   "n_maps": 10,
+   "statuses": {
+    "H_d": "FAIL",
+    "d_peri": "PASS",
+    "kappa_102nm": "FAIL",
+    "polar_lateral": "UNRESOLVED_FLOOR"
+   }
+  },
+  "relaxed_le_5px": {
+   "claim_level_if_this_tier_governs": "L1",
+   "floor_met": false,
+   "g3_morphometry_pass": false,
+   "n_arcs": 18,
+   "n_maps": 8,
+   "statuses": {
+    "H_d": "UNRESOLVED_FLOOR",
+    "d_peri": "UNRESOLVED_FLOOR",
+    "kappa_102nm": "UNRESOLVED_FLOOR",
+    "polar_lateral": "UNRESOLVED_FLOOR"
+   }
+  },
+  "strict_le_2px": {
+   "claim_level_if_this_tier_governs": "L1",
+   "floor_met": false,
+   "g3_morphometry_pass": false,
+   "n_arcs": 9,
+   "n_maps": 6,
+   "statuses": {
+    "H_d": "UNRESOLVED_FLOOR",
+    "d_peri": "UNRESOLVED_FLOOR",
+    "kappa_102nm": "UNRESOLVED_FLOOR",
+    "polar_lateral": "UNRESOLVED_FLOOR"
+   }
+  }
+ },
+ "split_tag": "tune_oof (selection-biased)",
+ "title": "Paired-exposure repeatability",
+ "track_s": [
+  {
+   "arm": "S10",
+   "g3_admission": {
+    "admitted": false,
+    "reasons": [
+     "bf1_5px<0.75",
+     "coverage<0.70",
+     "repeatability_degradation>10%",
+     "no_win_over_s0",
+     "metric_regression>0.02"
+    ]
+   },
+   "repeatability": {
+    "definition": "repeatability_deg = max(0, 1 - paired BF1@5px); the paired BF1 compares the contours traced in the later exposure (mapped back by the overlap-table shift) with those traced in the earlier exposure inside the corridor of each annotated overlap arc. The reference is a perfect repeat, so the value is an upper bound of the degradation against classical S0; it is NaN (refused) when no arc has a contour in both exposures.",
+    "n_arcs": 28,
+    "n_paired_curves": 56,
+    "paired_bf1_5px": 0.461781957446166,
+    "repeatability_deg": 0.538218042553834
+   },
+   "run_status": "HEURISTIC_PRUNED",
+   "rung": "R1"
+  },
+  {
+   "arm": "S11",
+   "g3_admission": {
+    "admitted": false,
+    "reasons": [
+     "bf1_5px<0.75",
+     "coverage<0.70",
+     "repeatability_degradation>10%",
+     "no_win_over_s0",
+     "metric_regression>0.02"
+    ]
+   },
+   "repeatability": {
+    "definition": "repeatability_deg = max(0, 1 - paired BF1@5px); the paired BF1 compares the contours traced in the later exposure (mapped back by the overlap-table shift) with those traced in the earlier exposure inside the corridor of each annotated overlap arc. The reference is a perfect repeat, so the value is an upper bound of the degradation against classical S0; it is NaN (refused) when no arc has a contour in both exposures.",
+    "n_arcs": 28,
+    "n_paired_curves": 54,
+    "paired_bf1_5px": 0.5278738695531398,
+    "repeatability_deg": 0.47212613044686025
+   },
+   "run_status": "HEURISTIC_PRUNED",
+   "rung": "R1"
+  }
+ ]
+}

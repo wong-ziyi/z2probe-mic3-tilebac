@@ -1,0 +1,103 @@
+{
+ "allowlist_manifest_sha256": "0d6fe081fd0d982825e650b3147a8ed5a80be764747522186aa1dd821a7c1ae3",
+ "argv": [
+  "--step",
+  "train-b1",
+  "--folds",
+  "0,1,2,3,4",
+  "--reuse-checkpoints",
+  "bench/results/2026-12-17-1-19-v11-b1-r1/checkpoints",
+  "--checkpoint-dir",
+  "runs/1_19_v11/checkpoints/b1_5fold",
+  "--cache-dir",
+  "<external>/v11_1_19_cache",
+  "--out",
+  "bench/results/2026-12-17-1-19-v11-b1-5fold",
+  "--epochs",
+  "60",
+  "--batch-size",
+  "8",
+  "--workers",
+  "8",
+  "--seed",
+  "119"
+ ],
+ "banned_term_hits": [],
+ "cache_manifest_sha256": "f1066d179ca60aadcb89d8cb614a279dda4018cccc4a234f5059839b2a8af9b9",
+ "checkpoints_sha256": {
+  "fold_0": {
+   "path": "bench/results/2026-12-17-1-19-v11-b1-r1/checkpoints/b1_fold_0.pt",
+   "reused_checkpoint": true,
+   "sha256": "97b3d34dac5c7877afc5f9c0ff2d2b2cff10128100f9901c9c07b572ffb51ab9"
+  },
+  "fold_1": {
+   "path": "bench/results/2026-12-17-1-19-v11-b1-r1/checkpoints/b1_fold_1.pt",
+   "reused_checkpoint": true,
+   "sha256": "b61266d2b660347ed5aa91e8802a029c224c2523ddd862c1d9f5f63282108626"
+  },
+  "fold_2": {
+   "path": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_2.pt",
+   "reused_checkpoint": false,
+   "sha256": "8c75a3aa25937387408465906b5a379056e04f5c360b14bf715ef01d19190175"
+  },
+  "fold_3": {
+   "path": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_3.pt",
+   "reused_checkpoint": false,
+   "sha256": "9e6cf8e2293a2bc8cc7f023789348dd825427d25d183ff7fec2822cd2853953e"
+  },
+  "fold_4": {
+   "path": "runs/1_19_v11/checkpoints/b1_5fold/b1_fold_4.pt",
+   "reused_checkpoint": false,
+   "sha256": "9dbb0c761ab4bfbaabf500c5479300f4448936ab797e4ab485d43ff5af645ea1"
+  }
+ },
+ "code_git_status": [],
+ "code_sha256": {
+  "scripts/tb_1_19_morphometry.py": "c9301f0de406a764270436b22faa720586f361093784b57b51657b52b6e4bbff",
+  "scripts/tb_1_19_track_s.py": "2458e9f20e5fde51f857008b566a8c63ea1f04ea690e4beb116ec83afd815949",
+  "scripts/tb_1_19_v11_geometry.py": "f1edc4740e97bacbf8572740b85eddc8204cb11e5baf67c758ad584c3a867ba3",
+  "src/mic_agent/tilebac_1_19/geometry.py": "20657a5a045adb692da056e351c36528631ed597d0c6a625297d9721e07cd87a",
+  "src/mic_agent/tilebac_1_19/geometry_v11.py": "6c2472d6df1e8a65b4a638564d9e1753901854c680e9e31eeaddc8fced02d2e5",
+  "src/mic_agent/tilebac_1_19/isolation.py": "7f2ba6598e5019da354683766acb099bb56083b962196bbe87cccf6a1ab052a1",
+  "src/mic_agent/tilebac_1_19/losses.py": "fc56914477c28d5ca260a9b227e6a8e0477f14c99237df2f49c70082e98d73c4",
+  "src/mic_agent/tilebac_1_19/morphometry.py": "3b46fb2a06dddf05e062a73cbe3c9320e242c21afc3ff8dbc51db5a7461022de",
+  "src/mic_agent/tilebac_1_19/registration.py": "a07a48d3aec9cf9649b464875c9681e3d3aa9120a414e6f05d951984e031d389",
+  "src/mic_agent/tilebac_1_19/scheduler.py": "a0156218e73b0d43da7b7c9af4f0ad3bc033adbf4af68c5aaff66f46b341781f",
+  "src/mic_agent/tilebac_1_19/schema.py": "3f4239635cb75d832e183e27361b5cc55adb8e985df6c1759f4fc5367c31233c",
+  "src/mic_agent/tilebac_1_19/unet.py": "cd40dd76af74baa2b75bcee4a3ea4373babf5ef1d98d5eba19150a2ce4c7542e"
+ },
+ "command": "python scripts/tb_1_19_v11_geometry.py --step train-b1 --folds 0,1,2,3,4 --reuse-checkpoints bench/results/2026-12-17-1-19-v11-b1-r1/checkpoints --checkpoint-dir runs/1_19_v11/checkpoints/b1_5fold --cache-dir <external>/v11_1_19_cache --out bench/results/2026-12-17-1-19-v11-b1-5fold --epochs 60 --batch-size 8 --workers 8 --seed 119",
+ "device": "cuda",
+ "device_status": "CUDA",
+ "firewall_selftest": {
+  "all_denied": true,
+  "locked": true,
+  "mode": "TUNE_ONLY",
+  "probes": {
+   "downgrade_mode": "DENIED",
+   "listdir_sealed_partition": "DENIED",
+   "open_locked_searchmap": "DENIED",
+   "open_sealed_searchmap": "DENIED",
+   "stat_sealed_partition": "DENIED"
+  }
+ },
+ "git_head": "e1903ac0788a921eb5565b8c9e4211df9d247901",
+ "gpu_h": 0.8483148376809226,
+ "gpu_ledger": "not written by this script; book gpu_h separately",
+ "internal_token_hits": [],
+ "label": "selection_biased_tune_oof",
+ "outputs_sha256": {
+  "NOTES.md": "c4db9ef5579400c141daa9464824eb619bc387389410979ba2daa4661742d21c",
+  "autonomous_contours.npz": "4f7dfe027b389c95da42de30c977f40c07f8942e472bf7e2fdf432272e9571dc",
+  "autonomous_contours_index.json": "c6f9cd21898a5c8c910f8c4967c37f6c30e423140212ce04adf53aecb5313ed1",
+  "autonomous_morphometry.json": "8d750917e0bec93973eba1364eacc4c60568c13168fca49151e557552615e896",
+  "b1_summary.json": "d945c94532cec671895f3dfd60c8c58b8017b4a61092d7fe715e5c8e69003a0f"
+ },
+ "seed": 119,
+ "split_1_19_v2": "bench/results/2026-12-16-1-19-rd-m0/split_1_19_v2.json",
+ "split_1_19_v2_sha256": "2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9",
+ "stage": "v11_geometry:train-b1",
+ "threads_per_worker": 1,
+ "wall_s": 3053.9,
+ "workers": 8
+}

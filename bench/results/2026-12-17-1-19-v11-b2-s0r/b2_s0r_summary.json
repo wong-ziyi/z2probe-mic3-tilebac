@@ -1,0 +1,469 @@
+{
+ "arm": "S0-R",
+ "arm_type": "annotation_conditioned_refiner_NOT_autonomous",
+ "baseline_S0": {
+  "all_tune_maps": {
+   "arm_type": "annotation_conditioned_classical_S0",
+   "available": true,
+   "exact": true,
+   "maps": [
+    "20250629_005322",
+    "20250629_135741",
+    "20250630_014853",
+    "20250630_020821",
+    "20250630_025955",
+    "20250630_031607",
+    "20250630_040556",
+    "20250630_043322",
+    "20250630_200447",
+    "20250630_202817"
+   ],
+   "note": "S0 snaps the annotated prior contour; it is shown as the simple baseline, not as a like-for-like competitor of an annotation-free arm",
+   "per_map": {
+    "20250629_005322": {
+     "BF1_5px": 0.7190675222890719,
+     "border_closures": 0,
+     "coverage": 0.5728962078863876,
+     "median_disp_px": 1.9999266402380285,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9754087552742616,
+     "recall_5px": 0.5694213627436169
+    },
+    "20250629_135741": {
+     "BF1_5px": 0.7228598189481239,
+     "border_closures": 0,
+     "coverage": 0.5660624590521948,
+     "median_disp_px": 1.000084135867259,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9884259259259259,
+     "recall_5px": 0.5697750600567809
+    },
+    "20250630_014853": {
+     "BF1_5px": 0.7066895777633712,
+     "border_closures": 0,
+     "coverage": 0.5818611870796068,
+     "median_disp_px": 1.9998974922851895,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9482977642276422,
+     "recall_5px": 0.5631975755783871
+    },
+    "20250630_020821": {
+     "BF1_5px": 0.7942772482969591,
+     "border_closures": 0,
+     "coverage": 0.6653608558083471,
+     "median_disp_px": 1.0000143175851042,
+     "ordering_error": 0.0,
+     "precision_5px": 0.985733695652174,
+     "recall_5px": 0.6650971824619557
+    },
+    "20250630_025955": {
+     "BF1_5px": 0.6762969794163124,
+     "border_closures": 0,
+     "coverage": 0.5382576103848615,
+     "median_disp_px": 1.999966680726027,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9531533061594203,
+     "recall_5px": 0.5240728890514063
+    },
+    "20250630_031607": {
+     "BF1_5px": 0.6887747157819055,
+     "border_closures": 0,
+     "coverage": 0.5377084933951275,
+     "median_disp_px": 1.9999479407188432,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9715154867256637,
+     "recall_5px": 0.533507645790478
+    },
+    "20250630_040556": {
+     "BF1_5px": 0.6694314627570709,
+     "border_closures": 0,
+     "coverage": 0.51661918328585,
+     "median_disp_px": 1.9999454805647123,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9698004201680672,
+     "recall_5px": 0.5111246777913444
+    },
+    "20250630_043322": {
+     "BF1_5px": 0.7197425016982095,
+     "border_closures": 0,
+     "coverage": 0.5748502994011976,
+     "median_disp_px": 1.9998553044906102,
+     "ordering_error": 0.0,
+     "precision_5px": 0.973664314516129,
+     "recall_5px": 0.5708663318524242
+    },
+    "20250630_200447": {
+     "BF1_5px": 0.71074478843776,
+     "border_closures": 0,
+     "coverage": 0.5506984649705211,
+     "median_disp_px": 1.999956160303288,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9864004629629629,
+     "recall_5px": 0.5555053911934987
+    },
+    "20250630_202817": {
+     "BF1_5px": 0.6971464573719003,
+     "border_closures": 0,
+     "coverage": 0.5490794204161673,
+     "median_disp_px": 1.0001085043692073,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9711309523809524,
+     "recall_5px": 0.5437411482732324
+    }
+   },
+   "source": "matched_eval_subsets.R2",
+   "strata": {
+    "IM": {
+     "BF1_5px": 0.6780016084179245,
+     "border_closures": 0,
+     "coverage": 0.5287608946153127,
+     "median_disp_px": 1.9999452379485532,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9660658992999461,
+     "recall_5px": 0.5222697282074326
+    },
+    "OM": {
+     "BF1_5px": 0.7303707929041628,
+     "border_closures": 0,
+     "coverage": 0.5868477134098867,
+     "median_disp_px": 1.0001643165056888,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9765662906356137,
+     "recall_5px": 0.5833151663722878
+    },
+    "pooled": {
+     "BF1_5px": 0.7046624111280853,
+     "border_closures": 0,
+     "coverage": 0.5578043040125997,
+     "median_disp_px": 1.999895406014605,
+     "ordering_error": 0.0,
+     "precision_5px": 0.971589458907606,
+     "recall_5px": 0.5527924472898602
+    }
+   }
+  },
+  "fold_0_1_eval_maps": {
+   "arm_type": "annotation_conditioned_classical_S0",
+   "available": true,
+   "exact": true,
+   "maps": [
+    "20250629_005322",
+    "20250630_043322",
+    "20250630_200447",
+    "20250630_202817"
+   ],
+   "note": "S0 snaps the annotated prior contour; it is shown as the simple baseline, not as a like-for-like competitor of an annotation-free arm",
+   "per_map": {
+    "20250629_005322": {
+     "BF1_5px": 0.7190675222890719,
+     "border_closures": 0,
+     "coverage": 0.5728962078863876,
+     "median_disp_px": 1.9999266402380285,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9754087552742616,
+     "recall_5px": 0.5694213627436169
+    },
+    "20250630_043322": {
+     "BF1_5px": 0.7197425016982095,
+     "border_closures": 0,
+     "coverage": 0.5748502994011976,
+     "median_disp_px": 1.9998553044906102,
+     "ordering_error": 0.0,
+     "precision_5px": 0.973664314516129,
+     "recall_5px": 0.5708663318524242
+    },
+    "20250630_200447": {
+     "BF1_5px": 0.71074478843776,
+     "border_closures": 0,
+     "coverage": 0.5506984649705211,
+     "median_disp_px": 1.999956160303288,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9864004629629629,
+     "recall_5px": 0.5555053911934987
+    },
+    "20250630_202817": {
+     "BF1_5px": 0.6971464573719003,
+     "border_closures": 0,
+     "coverage": 0.5490794204161673,
+     "median_disp_px": 1.0001085043692073,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9711309523809524,
+     "recall_5px": 0.5437411482732324
+    }
+   },
+   "source": "matched_eval_subsets.R1",
+   "strata": {
+    "IM": {
+     "BF1_5px": 0.6793886471930529,
+     "border_closures": 0,
+     "coverage": 0.5234149983998863,
+     "median_disp_px": 1.9999401430024144,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9739583333333334,
+     "recall_5px": 0.5216252414986547
+    },
+    "OM": {
+     "BF1_5px": 0.7443253414811791,
+     "border_closures": 0,
+     "coverage": 0.6030651068520428,
+     "median_disp_px": 1.9998703735083998,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9786360062893081,
+     "recall_5px": 0.6005404828787825
+    },
+    "pooled": {
+     "BF1_5px": 0.7126636994403969,
+     "border_closures": 0,
+     "coverage": 0.5632400526259645,
+     "median_disp_px": 1.9999107121116897,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9764625420875421,
+     "recall_5px": 0.5610828621887186
+    }
+   }
+  }
+ },
+ "counts": {
+  "cells": 187,
+  "eligible_rows": 224767,
+  "rows_in_runs": 224318,
+  "runs": 218,
+  "runs_failed": 0,
+  "tiles": 141
+ },
+ "definition": "coupled dp_cut_ribbon (search +/- 8 px, min separation 3 px) over every contiguous run of at least 24 eligible rows; full_run keeps every solved row, offset_le_6 keeps a row only when its DP offset is within 6 px of the prior",
+ "device": "cpu",
+ "fold_0_1_eval_maps": [
+  "20250629_005322",
+  "20250630_043322",
+  "20250630_200447",
+  "20250630_202817"
+ ],
+ "gpu_h": 0,
+ "label": "selection_biased_tune_oof",
+ "maps": [
+  "20250629_005322",
+  "20250629_135741",
+  "20250630_014853",
+  "20250630_020821",
+  "20250630_025955",
+  "20250630_031607",
+  "20250630_040556",
+  "20250630_043322",
+  "20250630_200447",
+  "20250630_202817"
+ ],
+ "max_tiles_per_map": null,
+ "note": "S0-R starts from the annotated prior contour and moves it by at most the DP search range. It is never directly comparable with annotation-free autonomous detection.",
+ "reference_caveat": "the reference is the annotated prior contour, so BF1 and displacement measure agreement with the annotation and are bounded by the DP search range",
+ "schema": "tb_1_19_v11_b2_s0r_v1",
+ "smoke": false,
+ "split": "tune SearchMaps (all ten, and the fold 0-1 eval subset)",
+ "variants": {
+  "full_run": {
+   "all_tune_maps": {
+    "IM": {
+     "BF1_5px": 0.832708120280018,
+     "border_closures": 0,
+     "coverage": 0.9980023757935996,
+     "median_disp_px": 2.0000000000001372,
+     "n_covered_rows": 224318,
+     "n_curves": 179,
+     "n_eligible_rows": 224767,
+     "n_reference_points": 224767,
+     "n_separation_rows": 224318,
+     "ordering_error": 0.0,
+     "precision_5px": 0.8103852566445849,
+     "recall_5px": 0.8562956305863405,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    },
+    "OM": {
+     "BF1_5px": 0.8793355030283173,
+     "border_closures": 0,
+     "coverage": 0.9980023757935996,
+     "median_disp_px": 1.9999999999999445,
+     "n_covered_rows": 224318,
+     "n_curves": 179,
+     "n_eligible_rows": 224767,
+     "n_reference_points": 224767,
+     "n_separation_rows": 224318,
+     "ordering_error": 0.0,
+     "precision_5px": 0.8622669602974349,
+     "recall_5px": 0.897093434534429,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    },
+    "pooled": {
+     "BF1_5px": 0.8560346666839728,
+     "border_closures": 0,
+     "coverage": 0.9980023757935996,
+     "median_disp_px": 2.0000000000000124,
+     "n_covered_rows": 448636,
+     "n_curves": 358,
+     "n_eligible_rows": 449534,
+     "n_reference_points": 449534,
+     "n_separation_rows": 448636,
+     "ordering_error": 0.0,
+     "precision_5px": 0.8363261084710099,
+     "recall_5px": 0.8766945325603848,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    }
+   },
+   "fold_0_1_eval_maps": {
+    "IM": {
+     "BF1_5px": 0.8399325270940635,
+     "border_closures": 0,
+     "coverage": 0.9982813592670293,
+     "median_disp_px": 2.000000000000068,
+     "n_covered_rows": 84224,
+     "n_curves": 67,
+     "n_eligible_rows": 84369,
+     "n_reference_points": 84369,
+     "n_separation_rows": 84224,
+     "ordering_error": 0.0,
+     "precision_5px": 0.8193745250759878,
+     "recall_5px": 0.8615486730908272,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    },
+    "OM": {
+     "BF1_5px": 0.8825984380575597,
+     "border_closures": 0,
+     "coverage": 0.9982813592670293,
+     "median_disp_px": 1.9999999999999536,
+     "n_covered_rows": 84224,
+     "n_curves": 67,
+     "n_eligible_rows": 84369,
+     "n_reference_points": 84369,
+     "n_separation_rows": 84224,
+     "ordering_error": 0.0,
+     "precision_5px": 0.8661545402735562,
+     "recall_5px": 0.8996787919733551,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    },
+    "pooled": {
+     "BF1_5px": 0.8612735065163557,
+     "border_closures": 0,
+     "coverage": 0.9982813592670293,
+     "median_disp_px": 2.0000000000000018,
+     "n_covered_rows": 168448,
+     "n_curves": 134,
+     "n_eligible_rows": 168738,
+     "n_reference_points": 168738,
+     "n_separation_rows": 168448,
+     "ordering_error": 0.0,
+     "precision_5px": 0.842764532674772,
+     "recall_5px": 0.8806137325320912,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    }
+   }
+  },
+  "offset_le_6": {
+   "all_tune_maps": {
+    "IM": {
+     "BF1_5px": 0.8713242371416935,
+     "border_closures": 0,
+     "coverage": 0.9116774259566574,
+     "median_disp_px": 2.0000000000000266,
+     "n_covered_rows": 204915,
+     "n_curves": 179,
+     "n_eligible_rows": 224767,
+     "n_reference_points": 224767,
+     "n_separation_rows": 192907,
+     "ordering_error": 0.0,
+     "precision_5px": 0.8868945660395774,
+     "recall_5px": 0.8562911815346559,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    },
+    "OM": {
+     "BF1_5px": 0.9067097960421955,
+     "border_closures": 0,
+     "coverage": 0.9387899469228134,
+     "median_disp_px": 1.9999999999998705,
+     "n_covered_rows": 211009,
+     "n_curves": 179,
+     "n_eligible_rows": 224767,
+     "n_reference_points": 224767,
+     "n_separation_rows": 192907,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9165438441014364,
+     "recall_5px": 0.8970845364310597,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    },
+    "pooled": {
+     "BF1_5px": 0.8891329266574971,
+     "border_closures": 0,
+     "coverage": 0.9252336864397354,
+     "median_disp_px": 1.9999999999999627,
+     "n_covered_rows": 415924,
+     "n_curves": 358,
+     "n_eligible_rows": 449534,
+     "n_reference_points": 449534,
+     "n_separation_rows": 385814,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9019364114597859,
+     "recall_5px": 0.8766878589828578,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    }
+   },
+   "fold_0_1_eval_maps": {
+    "IM": {
+     "BF1_5px": 0.876530745992504,
+     "border_closures": 0,
+     "coverage": 0.9165333238511776,
+     "median_disp_px": 2.0000000000000018,
+     "n_covered_rows": 77327,
+     "n_curves": 67,
+     "n_eligible_rows": 84369,
+     "n_reference_points": 84369,
+     "n_separation_rows": 72804,
+     "ordering_error": 0.0,
+     "precision_5px": 0.8920558149158767,
+     "recall_5px": 0.861536820396117,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    },
+    "OM": {
+     "BF1_5px": 0.9101888263028365,
+     "border_closures": 0,
+     "coverage": 0.938887506074506,
+     "median_disp_px": 1.9999999999998905,
+     "n_covered_rows": 79213,
+     "n_curves": 67,
+     "n_eligible_rows": 84369,
+     "n_reference_points": 84369,
+     "n_separation_rows": 72804,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9209473192531529,
+     "recall_5px": 0.8996787919733551,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    },
+    "pooled": {
+     "BF1_5px": 0.8934516066590762,
+     "border_closures": 0,
+     "coverage": 0.9277104149628418,
+     "median_disp_px": 1.999999999999956,
+     "n_covered_rows": 156540,
+     "n_curves": 134,
+     "n_eligible_rows": 168738,
+     "n_reference_points": 168738,
+     "n_separation_rows": 145608,
+     "ordering_error": 0.0,
+     "precision_5px": 0.9066756100677144,
+     "recall_5px": 0.8806078061847361,
+     "reference_kind": "prior_contour_eligible_rows",
+     "tolerance_px": 5.0
+    }
+   }
+  }
+ },
+ "wall_s": 47.1
+}

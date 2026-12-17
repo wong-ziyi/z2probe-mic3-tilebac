@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "z2probe-mic3-tilebac"
+version = "1.1.0"
+description = "Annotation-free two-stage envelope geometry for bacterial cryo-EM montages (v1.1.0, five external float32 checkpoints) next to the gate-controlled classical v0.1.0 pipeline, with SearchMap-level splits, simple baselines and a CPU-only fail-closed replay of both releases."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+keywords = ["cryo-em", "microscopy", "bioimage-analysis", "membrane-integrity", "image-segmentation", "machine-learning", "reproducible-research"]
+dependencies = ["numpy", "scipy", "matplotlib", "jsonschema", "pyyaml"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["slow: integration checks taking more than a few seconds", "m0: stage 0 checks (constants, split and census)", "m1: stage 1 checks (exploration and registration quality control)", "m3: stage 3 checks (morphometry, diagnostics and freeze)", "m4: stage 4 checks (single locked evaluation)", "m5: stage 5 checks (export, provenance and replay)"]

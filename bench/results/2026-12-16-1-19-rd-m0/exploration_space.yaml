@@ -1,0 +1,248 @@
+constants:
+  block_px: 192
+  conformal_min_n_c: 99
+  cp_min_independent_n: 299
+  curvature_primary_nm: 102
+  curvature_sensitivity_nm:
+  - 51
+  - 204
+  d_prime_scan: 3.28
+  d_prime_single: 2.58
+  eta_abstain: 0.25
+  eta_warn: 0.5
+  flank_px: 32
+  g1a_rows:
+  - 96
+  - 144
+  - 192
+  lengths_nm_to_rows:
+    '102': 48
+    '204': 96
+    '306': 144
+    '408': 192
+    '51': 24
+  margin_b_px: 24
+  mf02_max_nan_fraction: 0.1
+  mf02_tolerance: 0.15
+  pixel_nm: 2.12815
+  reach_registry_px:
+    ar1_whitening_lag: 1
+    clutter_dilation: 4
+    clutter_rolling_half: 4
+    ridge_gaussian_4sigma: 8
+  reach_total_px: 17
+  scales_px:
+  - 24
+  - 48
+  - 96
+  - 192
+  seed: 119
+  splice_rows:
+  - 96
+  - 144
+  - 192
+  stride_px:
+    '192': 192
+    '24': 12
+    '48': 24
+    '96': 24
+ledger:
+  file: exploration_ledger.jsonl
+  key: SHA256(canonical_json([C, P, S, D, F, E, R]))
+  statuses:
+  - PLANNED
+  - RUNNING
+  - PASSED
+  - FAILED
+  - FUTILITY_PRUNED
+  - HEURISTIC_PRUNED
+  - SAFETY_PRUNED
+  - TIMEOUT
+  - INVALID
+resources:
+  admission: t90 <= min(hard - spent - reserve, M3_wall_remaining x gpu_share)
+  cpu_stages:
+  - E0
+  - E1
+  - E2
+  gpu: one RTX 3090
+  gpu_h_breakdown:
+    S10: 2.0
+    S11_R1: 4.0
+    S12: 1.5
+    final_5fold_refit: 3.0
+    optional_structn2v: 2.0
+    optional_tier1_family: 2.5
+    profiling: 0.5
+  gpu_h_contingency: 4.0
+  gpu_h_hard: 22.0
+  gpu_h_pre_replay_target: 15.5
+  gpu_h_replay_reserve: 2.5
+  gpu_h_target: 18.0
+scales_note:
+  detector_search_scales_nm:
+  - 51
+  - 102
+  - 204
+  - 408
+  detector_search_scales_px:
+  - 24
+  - 48
+  - 96
+  - 192
+  rows_144: 306 nm is a splice length and a G1a row count only; it has no separate
+    detector search scale (v1 protocol section 10.4.1)
+  splice_and_g1a_nm:
+  - 204
+  - 306
+  - 408
+  splice_and_g1a_rows:
+  - 96
+  - 144
+  - 192
+schema: exploration_space_1_19_v2
+scope: tune dev_fold 0-1 only; every tune summary is labelled selection_biased_tune_oof
+split_1_19_v2_sha256: 2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9
+stages:
+  E0:
+    baselines:
+    - P00_legacy_5px_snr
+    - P01_ridge_untuned
+    - P02_frozen_v1_raw_ncc
+    - P03_detrended_local_contrast
+    - S00_raw_open_polygon
+    - S01_ridge_snap
+    - S02_coupled_dp_b24
+    cap: 7
+    folds: 5
+    missing_baseline_label: INCOMPLETE_COMPARISON
+    pruned: false
+  E1:
+    cap_K_P: 12
+    configs:
+    - id: P100
+      kernel: ctf_informed_h
+      mode: single_view_glrt
+      whitening: none
+    - id: P101
+      kernel: empirical_residual
+      mode: single_view_glrt
+      whitening: none
+    - id: P102
+      kernel: ctf_informed_h
+      mode: single_view_glrt
+      whitening: sigma_u
+    - id: P103
+      kernel: empirical_residual
+      mode: single_view_glrt
+      whitening: sigma_u
+    - id: P104
+      kernel: ctf_informed_h
+      mode: single_view_glrt
+      whitening: sigma_s_x_sigma_u
+    - id: P105
+      kernel: empirical_residual
+      mode: single_view_glrt
+      whitening: sigma_s_x_sigma_u
+    - id: P106
+      kernel: ctf_informed_h
+      mode: fused_T_F
+      whitening: none
+    - id: P107
+      kernel: empirical_residual
+      mode: fused_T_F
+      whitening: none
+    - id: P108
+      kernel: ctf_informed_h
+      mode: fused_T_F
+      whitening: sigma_u
+    - id: P109
+      kernel: empirical_residual
+      mode: fused_T_F
+      whitening: sigma_u
+    - id: P110
+      kernel: ctf_informed_h
+      mode: fused_T_F
+      whitening: sigma_s_x_sigma_u
+    - id: P111
+      kernel: empirical_residual
+      mode: fused_T_F
+      whitening: sigma_s_x_sigma_u
+    rung_R1:
+      enabled_only_after: per-membrane, per-mode N_final frozen at M1/M2 (the M0 census
+        values are M0_ANNOTATION_UPPER_BOUND_ESTIMATE)
+      folds: 2
+      never_prune_for_204nm_alone: true
+      pruning: exact futility on final pooled denominators only
+      rule: prune iff f_intact > 0.01 N_intact_final or f_sham > 0.02 N_sham_final
+        or (h_408 + N_408_final - n_408) / N_408_final < 0.60
+    rung_R2:
+      advance_top: 3
+      folds: 5
+      max_delta_s408_pp: 15
+      stratum_leave_one_out:
+      - r2a_-5um
+      - MOPSglu
+      - -10um
+  E2:
+    cap: 4
+    configs:
+    - correspondence: normal_intersection
+      id: M20
+      subpixel: 'off'
+    - correspondence: normal_intersection
+      id: M21
+      subpixel: parabolic
+    - correspondence: monotone_DP
+      id: M22
+      subpixel: 'off'
+    - correspondence: monotone_DP
+      id: M23
+      subpixel: parabolic
+    select_on:
+    - MAE_pair
+    - rank_correlation
+    - jitter_2px_stability
+    sensitivity_only_nm:
+    - 51
+    - 204
+  E3:
+    activation: only if classical S0 trips the G3 bottleneck trigger
+    arms:
+    - S10_region_only_unet
+    - S11_dual_head
+    - S12_skeleton_recall_or_cldice_if_fragmenting
+    - optional_one_tier1_family
+    - optional_fold_safe_structn2v
+    cap_K_S: 6
+    full_epochs: 30
+    install_kill_switch_min: 30
+    max_full_5fold_arms: 2
+    oom_batch_halving_retries: 1
+    rung_R1:
+      drop_if: BF1 < S0 - 0.05 or zero gain over 4 checks
+      epochs: 12
+      folds: 2
+      label: HEURISTIC_PRUNED
+    unet:
+      crop_px: 512
+      levels:
+      - 24
+      - 48
+      - 96
+      - 192
+      lr: 0.0003
+      norm: GroupNorm
+      optimizer: AdamW
+      sdf_clip_px: 16
+      seed: 119
+  E4:
+    cap: 3
+    frozen_bundles: 1
+    selection_order:
+    - hard_safety_calibration_leakage_filter
+    - n_passing_maps
+    - worst_map_floor
+    - primary_metric
+    - parsimony_0.01_or_5pct
+    - canonical_config_hash

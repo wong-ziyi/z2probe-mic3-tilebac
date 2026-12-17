@@ -1,0 +1,24 @@
+{
+ "files": {
+  "predictions_b1_1_b.npz": {
+   "bytes": 3621177,
+   "sha256": "61f8ebb51f025e83515c0dcbd568cb091af5c21cc735b90f3f642c99bc518e77"
+  },
+  "predictions_b1_1_c.npz": {
+   "bytes": 3647262,
+   "sha256": "e0df73f3e06fb56ffea3e4a7ff4914e2938f01a1b626e712e31836a6fac7c51f"
+  },
+  "predictions_index.json": {
+   "bytes": 256628,
+   "sha256": "ec8cd5d343c2b0fbed4f3766aa0072e7b83a91d05403b1c585e5128a38b32d73"
+  },
+  "predictions_morphometry.json": {
+   "bytes": 1317303,
+   "sha256": "53cc407c139ab4561dd3d5e5e8d84125e8719498dbe147410f99932dbd3afe6e"
+  }
+ },
+ "label": "prior_exposed_reread (falsification comparison vs v0.1.0 4d57361)",
+ "predictions_persisted_before_reference_open": true,
+ "references_released": false,
+ "schema": "tb_1_19_v11_locked_reread_predictions_sha256_v1"
+}

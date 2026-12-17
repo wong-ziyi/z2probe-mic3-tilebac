@@ -1,0 +1,91 @@
+{
+ "argv": [
+  "--bundle-sha256",
+  "373eae90d7f8721452eeec55b85497fe88f597b28b8d04872dde8a6daf8b5c87",
+  "--ckpt-dirs",
+  "runs/1_19_v11/checkpoints/b1_r1",
+  "runs/1_19_v11/checkpoints/b1_5fold",
+  "--data-root",
+  "1.19",
+  "--device",
+  "cuda",
+  "--workers",
+  "16",
+  "--with-ablation-b",
+  "--confirm-human-reread-authorization",
+  "--out",
+  "bench/results/2026-12-17-1-19-v11-locked-reread"
+ ],
+ "authorized_bundle_sha256": "373eae90d7f8721452eeec55b85497fe88f597b28b8d04872dde8a6daf8b5c87",
+ "banned_term_hits": [],
+ "code_sha256": {
+  "colab/run_1_19_v11_al.py": "63c05b2b4036f827818773a7b4f171018fc2746ec16e8324625d7c1365aa794d",
+  "colab/run_1_19_v11_geom.py": "825e18a6ace68d4117a904f3a767f84c7cb66688dd11bb39f7f2b986a1efeb74",
+  "scripts/tb_1_19_dashboard_v11.py": "9fcf03c0c0f41b6de52eb7533caec4dc9c5ff106e829dcf2ade4835ca3aa0f59",
+  "scripts/tb_1_19_v11_al.py": "ba7a9e5e103d092627ec664039160f0c853cf0f196e00248df00da5b92f127b9",
+  "scripts/tb_1_19_v11_b1_1.py": "78432d3eec31d28c7b551ee0a1043656dffb9905e5e1f28a558fc131280046f8",
+  "scripts/tb_1_19_v11_freeze.py": "6f8cbb352c74468692cdbb82375b5e45a9f159b90bd1d3bc555d392bd14caeb6",
+  "scripts/tb_1_19_v11_geometry.py": "665e268e7c80104453e7bb8caf49cae1a37722e766b8013a5731b4c8554f936e",
+  "scripts/tb_1_19_v11_locked_reread.py": "c89c1bc20212defff7bc4a138e95a13a0525c68479a47a9c8439e54f079fdf8d",
+  "scripts/tb_1_19_v11_reg.py": "47636da469d87e028d90d134be1e70a9cc435bc2d3346c569e987093379915b6",
+  "src/mic_agent/tilebac_1_19/al_v11.py": "60c71f5144c56098132ec30957e69953f9234ae9b7d32667bb4569509133a45b",
+  "src/mic_agent/tilebac_1_19/geometry_b1_1.py": "8a06f3307e47f7c759a1f406515bb6a3bc0499c1b6b7025cbaf8d942c35b3c0a",
+  "src/mic_agent/tilebac_1_19/geometry_v11.py": "6c2472d6df1e8a65b4a638564d9e1753901854c680e9e31eeaddc8fced02d2e5",
+  "src/mic_agent/tilebac_1_19/registration_v11.py": "632a92005097f4b4bbf1bf282e3a37763b910a75287ef7d685fea3821284dd90"
+ },
+ "command": "python scripts/tb_1_19_v11_locked_reread.py --bundle-sha256 373eae90d7f8721452eeec55b85497fe88f597b28b8d04872dde8a6daf8b5c87 --ckpt-dirs runs/1_19_v11/checkpoints/b1_r1 runs/1_19_v11/checkpoints/b1_5fold --data-root 1.19 --device cuda --workers 16 --with-ablation-b --confirm-human-reread-authorization --out bench/results/2026-12-17-1-19-v11-locked-reread",
+ "device": "cuda",
+ "evaluator_hashes_checked": 1,
+ "firewall_selftest": {
+  "failed": [],
+  "locked": true,
+  "mode": "LOCKED_DEV_ONCE",
+  "ok": true,
+  "probes": {
+   "downgrade_to_TUNE_ONLY": "blocked",
+   "listdir_sealed_partition": "blocked",
+   "open_annotations_before_predictions": "blocked",
+   "open_sealed_searchmap": "blocked",
+   "request_sealed_searchmap": "blocked",
+   "request_tune_searchmap": "blocked",
+   "stat_sealed_partition": "blocked",
+   "switch_to_ARTIFACT_REPLAY_ONLY": "blocked"
+  }
+ },
+ "frozen_bundle": "bench/results/2026-12-17-1-19-v11-freeze/frozen_bundle.json",
+ "frozen_bundle_sha256": "373eae90d7f8721452eeec55b85497fe88f597b28b8d04872dde8a6daf8b5c87",
+ "git_head": "e03aed31931372451c8a90ab3215ad469aed6829",
+ "human_reread_authorization_confirmed": true,
+ "label": "prior_exposed_reread (falsification comparison vs v0.1.0 4d57361)",
+ "outputs_sha256": {
+  "NOTES.md": "394d6696f92e0dc08c4e0b7dd458bcebf8885a7d4e8e54b79daa6cfef935ed09",
+  "locked_reread_summary.json": "6f56fc232e1733778e78fc831d09b7fde1ffcdd7d709c279fbab35cf40dd169d",
+  "predictions_b1_1_b.npz": "61f8ebb51f025e83515c0dcbd568cb091af5c21cc735b90f3f642c99bc518e77",
+  "predictions_b1_1_c.npz": "e0df73f3e06fb56ffea3e4a7ff4914e2938f01a1b626e712e31836a6fac7c51f",
+  "predictions_index.json": "ec8cd5d343c2b0fbed4f3766aa0072e7b83a91d05403b1c585e5128a38b32d73",
+  "predictions_morphometry.json": "53cc407c139ab4561dd3d5e5e8d84125e8719498dbe147410f99932dbd3afe6e",
+  "predictions_sha256.json": "49a6ebcc317c9c825ff9830f133f9a023fc70bcd6eefac78493b2ee5483fa947"
+ },
+ "oversize_files": [],
+ "pins": {
+  "protocol_amendment_3c": {
+   "path": "knowledge/handoff/protocol_amendment_3c_locked_reread_2026_12_17.md",
+   "sha256": "a4b8441dba018c4b110b1137cd4da809dcc55a0ee3af123b750a3a9f24605c54"
+  },
+  "split_1_19_v2": {
+   "path": "bench/results/2026-12-16-1-19-rd-m0/split_1_19_v2.json",
+   "sha256": "2ac3df8011af5f270d69c98579a8187d6467cad8aec251d33a3e16a8b79916a9"
+  },
+  "v0_1_0_locked_summary": {
+   "path": "bench/results/2026-12-16-1-19-rd-m4-locked/locked_read_summary.json",
+   "sha256": "9608988a7e0e5d06c1a6143f5bd8a60939aa9669c6834a81f306ea7a049a4d22"
+  }
+ },
+ "predictions_persisted_before_reference_open": true,
+ "sealed_test_touched": false,
+ "stage": "v11_geometry:locked-reread",
+ "status": "FALSIFICATION_BAR_MET",
+ "training_epochs": 0,
+ "tune_touched": false,
+ "workers": 16
+}

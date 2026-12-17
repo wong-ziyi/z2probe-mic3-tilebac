@@ -1,0 +1,233 @@
+{
+  "all_match": true,
+  "anchor_commits": [
+    "181f98f",
+    "18a2551",
+    "64e1978"
+  ],
+  "files": {
+    "bench/results/2026-12-15-pilot-1-19-dev/NOTES.md": {
+      "actual": "db7841522c2004afd8ac9927a0d2734234b2fa9c15e2405f2fd3f0f879e02372",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "db7841522c2004afd8ac9927a0d2734234b2fa9c15e2405f2fd3f0f879e02372",
+      "anchor_commit": "181f98f",
+      "expected": "db7841522c2004afd8ac9927a0d2734234b2fa9c15e2405f2fd3f0f879e02372",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "bench/results/2026-12-15-pilot-1-19-dev/blind_seal.json": {
+      "actual": "996e07fe48f8cdfda954acaa3e135765e4742ba05f33ddaede07be746a084910",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "996e07fe48f8cdfda954acaa3e135765e4742ba05f33ddaede07be746a084910",
+      "anchor_commit": "64e1978",
+      "expected": "996e07fe48f8cdfda954acaa3e135765e4742ba05f33ddaede07be746a084910",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "bench/results/2026-12-15-pilot-1-19-dev/scoring_manifest.json": {
+      "actual": "bb02888bcd510c08938acc80e7fcef6a728500ff3e10bfe3ae6280c0491d0958",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "bb02888bcd510c08938acc80e7fcef6a728500ff3e10bfe3ae6280c0491d0958",
+      "anchor_commit": "64e1978",
+      "expected": "bb02888bcd510c08938acc80e7fcef6a728500ff3e10bfe3ae6280c0491d0958",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "bench/results/2026-12-15-pilot-1-19-dev/summary.json": {
+      "actual": "b77ce1cd9cbf541ed29504a5fa8a65324c62691a94e95ba5b1d4bc9be4f00788",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "b77ce1cd9cbf541ed29504a5fa8a65324c62691a94e95ba5b1d4bc9be4f00788",
+      "anchor_commit": "64e1978",
+      "expected": "b77ce1cd9cbf541ed29504a5fa8a65324c62691a94e95ba5b1d4bc9be4f00788",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "knowledge/selection/pilot_protocol_1_19_1_11_v1.md": {
+      "actual": "75117f61184dff7c94ae4f0056601712b8de1fc00ace0b856fc94f716450656f",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "75117f61184dff7c94ae4f0056601712b8de1fc00ace0b856fc94f716450656f",
+      "anchor_commit": "64e1978",
+      "expected": "75117f61184dff7c94ae4f0056601712b8de1fc00ace0b856fc94f716450656f",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "scripts/mic_1_19_eval.py": {
+      "actual": "09c47fcf11985067dc815af05a52fce6c1d5adc248985b297074f09006f21167",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "09c47fcf11985067dc815af05a52fce6c1d5adc248985b297074f09006f21167",
+      "anchor_commit": "64e1978",
+      "expected": "09c47fcf11985067dc815af05a52fce6c1d5adc248985b297074f09006f21167",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "scripts/mic_bio_loss_registry.py": {
+      "actual": "a57009d95ace2657913e72e0362bcc12ef3eb122dd24961173d4b807e2ddd3db",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "a57009d95ace2657913e72e0362bcc12ef3eb122dd24961173d4b807e2ddd3db",
+      "anchor_commit": "18a2551",
+      "expected": "a57009d95ace2657913e72e0362bcc12ef3eb122dd24961173d4b807e2ddd3db",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "scripts/pilot_1_19_cli.py": {
+      "actual": "f2b98e5de553f63c8e4c2c6559534140c19a96b69d6929833f893107cacbefab",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "f2b98e5de553f63c8e4c2c6559534140c19a96b69d6929833f893107cacbefab",
+      "anchor_commit": "64e1978",
+      "expected": "f2b98e5de553f63c8e4c2c6559534140c19a96b69d6929833f893107cacbefab",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "src/mic_agent/pilot_1_19/__init__.py": {
+      "actual": "4db8ba73303ce931ee3a996db6088f5ceab0c3f8ba8dbeadcce5cacc67eed837",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "4db8ba73303ce931ee3a996db6088f5ceab0c3f8ba8dbeadcce5cacc67eed837",
+      "anchor_commit": "64e1978",
+      "expected": "4db8ba73303ce931ee3a996db6088f5ceab0c3f8ba8dbeadcce5cacc67eed837",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "src/mic_agent/pilot_1_19/baselines.py": {
+      "actual": "052cd873ef710139100bf0048b7ecc44d06d1cbba2b08102c85ee74fed828e7a",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "052cd873ef710139100bf0048b7ecc44d06d1cbba2b08102c85ee74fed828e7a",
+      "anchor_commit": "64e1978",
+      "expected": "052cd873ef710139100bf0048b7ecc44d06d1cbba2b08102c85ee74fed828e7a",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "src/mic_agent/pilot_1_19/blind_packet.py": {
+      "actual": "b53b8e56a8eb25d27bedbc149972fd085e84d05496247fdfebb617748bed9d31",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "b53b8e56a8eb25d27bedbc149972fd085e84d05496247fdfebb617748bed9d31",
+      "anchor_commit": "64e1978",
+      "expected": "b53b8e56a8eb25d27bedbc149972fd085e84d05496247fdfebb617748bed9d31",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "src/mic_agent/pilot_1_19/dp_snapper.py": {
+      "actual": "a61061fbe9556746dfa295f6bb222152385357e0f9d9b8b93dac67ab608dac9d",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "a61061fbe9556746dfa295f6bb222152385357e0f9d9b8b93dac67ab608dac9d",
+      "anchor_commit": "64e1978",
+      "expected": "a61061fbe9556746dfa295f6bb222152385357e0f9d9b8b93dac67ab608dac9d",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "src/mic_agent/pilot_1_19/io_mrc.py": {
+      "actual": "9b779a32ad01efc8e5a67cf214b73e7694b46bad828816a604842c51f58c7d86",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "9b779a32ad01efc8e5a67cf214b73e7694b46bad828816a604842c51f58c7d86",
+      "anchor_commit": "64e1978",
+      "expected": "9b779a32ad01efc8e5a67cf214b73e7694b46bad828816a604842c51f58c7d86",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "src/mic_agent/pilot_1_19/overlap_reg.py": {
+      "actual": "92bdf1a5685129bdb1eaa737ebd0c31396d17b91f2772ad2f54eae49c237dc16",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "92bdf1a5685129bdb1eaa737ebd0c31396d17b91f2772ad2f54eae49c237dc16",
+      "anchor_commit": "64e1978",
+      "expected": "92bdf1a5685129bdb1eaa737ebd0c31396d17b91f2772ad2f54eae49c237dc16",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "src/mic_agent/pilot_1_19/pipeline.py": {
+      "actual": "de70ed7206d89c7ad973a8fd78d256564e437f1a4b3abaa5e1c09aa5c8b7bfd6",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "de70ed7206d89c7ad973a8fd78d256564e437f1a4b3abaa5e1c09aa5c8b7bfd6",
+      "anchor_commit": "64e1978",
+      "expected": "de70ed7206d89c7ad973a8fd78d256564e437f1a4b3abaa5e1c09aa5c8b7bfd6",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "src/mic_agent/pilot_1_19/q9_diagnostics.py": {
+      "actual": "9666d7164d5a7d63d9bd3c02a07b17b8d1e2e8521e8c392be8b2bb81bb1dfd47",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "9666d7164d5a7d63d9bd3c02a07b17b8d1e2e8521e8c392be8b2bb81bb1dfd47",
+      "anchor_commit": "64e1978",
+      "expected": "9666d7164d5a7d63d9bd3c02a07b17b8d1e2e8521e8c392be8b2bb81bb1dfd47",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "src/mic_agent/pilot_1_19/records.py": {
+      "actual": "acb38e053eb43b3baf5af1e64718b557b9a06536e996266a95d68f3d80f0767a",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "acb38e053eb43b3baf5af1e64718b557b9a06536e996266a95d68f3d80f0767a",
+      "anchor_commit": "64e1978",
+      "expected": "acb38e053eb43b3baf5af1e64718b557b9a06536e996266a95d68f3d80f0767a",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "src/mic_agent/pilot_1_19/splices_lmin.py": {
+      "actual": "2f2822c5fdfb94d6ed0d54051659d170b02955b69b3a099334cca57209d4b4b6",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "2f2822c5fdfb94d6ed0d54051659d170b02955b69b3a099334cca57209d4b4b6",
+      "anchor_commit": "64e1978",
+      "expected": "2f2822c5fdfb94d6ed0d54051659d170b02955b69b3a099334cca57209d4b4b6",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    },
+    "src/mic_agent/pilot_1_19/strip_unet.py": {
+      "actual": "a3847aa702e17f0cece6b8501516f9b787d4e94e0c4d0cbb60f67b711f98979a",
+      "anchor_blob_match": true,
+      "anchor_blob_sha256": "a3847aa702e17f0cece6b8501516f9b787d4e94e0c4d0cbb60f67b711f98979a",
+      "anchor_commit": "64e1978",
+      "expected": "a3847aa702e17f0cece6b8501516f9b787d4e94e0c4d0cbb60f67b711f98979a",
+      "git_diff_clean": true,
+      "git_status_clean": true,
+      "match": true,
+      "working_tree_match": true
+    }
+  },
+  "git": {
+    "anchors_are_ancestors_of_head": {
+      "181f98f": true,
+      "18a2551": true,
+      "64e1978": true
+    },
+    "checked": true,
+    "clean": true,
+    "error": null,
+    "porcelain": []
+  },
+  "n_files": 19,
+  "ok": true,
+  "pinned_in": "src/mic_agent/tilebac_1_19/pilot_adapters.py (FROZEN_PILOT_SHA256, FROZEN_ANCHOR_COMMIT)"
+}

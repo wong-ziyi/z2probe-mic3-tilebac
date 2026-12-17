@@ -1,117 +1,142 @@
 <div align="center">
 
-# Z² Probe · Challenge 1.19 (TileBac) `v1.1.0`
+# Z² Probe · Challenge 1.19 (TileBac) `v1.1.1`
 
 **Autonomous Physics-Guided Cryo-EM Bacterial Envelope Localization & Single-View Detectability Limits (`0.293 e⁻/Å²`)**
 
-Machine Learning for Microscopy Hackathon 3 (MLM3) · Challenge 1.19 (TileBac) · Team Z² Probe · Okayama University, Japan  
-MIT License · `Copyright (c) 2026 Okayama University`
+Machine Learning for Microscopy Hackathon 3 (MLM3) · Challenge 1.19 (TileBac) · Team Z² Probe · Okayama University, Japan
 
 [![CI](https://img.shields.io/github/actions/workflow/status/wong-ziyi/z2probe-mic3-tilebac/ci.yml?branch=main&label=CI)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/static/v1?label=release&message=v1.1.0&color=0969da)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/tag/v1.1.0)
+[![Release](https://img.shields.io/static/v1?label=release&message=v1.1.1&color=0969da)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/tag/v1.1.1)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2da44e)](LICENSE)
-[![Interactive Explorer](https://img.shields.io/badge/Interactive%20Explorer-Online%20Zero--CDN-8250df)](https://www.wong-ziyi.com/z2probe-mic3-tilebac/)
-[![HF Weights](https://img.shields.io/badge/MIT%20Weights-Hugging%20Face%2063.17%20MiB-f59e0b)](https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights)
+[![Interactive Explorer](https://img.shields.io/badge/Interactive%20Explorer-Online-8250df)](https://www.wong-ziyi.com/z2probe-mic3-tilebac/)
+[![HF Weights](https://img.shields.io/badge/Weights-Hugging%20Face%2063.17%20MiB-f59e0b)](https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights)
 
-**[Two-Page Paper (PDF)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.0/Z2Probe_Challenge_1_19_Report.pdf)** · **[Two-Minute Video (1080p MP4)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.0/Z2Probe_Challenge_1_19_Video_1080p.mp4)** · **[Interactive Reviewer Explorer](https://www.wong-ziyi.com/z2probe-mic3-tilebac/)** · **[External MIT Weights (HF Hub)](https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights)** · **[What Does Not Work](#what-does-not-work-and-scope)** · **[Quick Start](#quick-start)**
+**[Two-Page Paper (PDF)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.1/Z2Probe_Challenge_1_19_Report.pdf)** · **[Two-Minute Video (1080p MP4)](https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.1/Z2Probe_Challenge_1_19_Video_1080p.mp4)** · **[Interactive Reviewer Explorer](https://www.wong-ziyi.com/z2probe-mic3-tilebac/)** · **[External Weights (HF Hub)](https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights)** · **[Run on Your Own Tile](#quick-start--run-on-your-own-tilebac-tile)**
 
 </div>
 
 ---
 
-This repository ships two releases side by side on native `2.128 nm/px` ultralow-dose (`0.293 e⁻/Å²`) cryo-EM montages of *Pantoea* sp. YR343:
+This repository quantifies bacterial outer-membrane (OM) and inner-membrane (IM) geometry in ultralow-dose (`0.293 e⁻/Å²`, `2.128 nm/px`) cryo-EM montages of *Pantoea* sp. YR343 and establishes when single-view break counting is physically identifiable:
 
-- **`v1.1.0` (Promoted Autonomous Geometry):** A two-stage pipeline requiring **zero manual annotation prior at inference time**. Stage 1 is a 5-fold full-precision whole-cell U-Net ensemble with 4-way dihedral test-time augmentation (`63.17 MiB` external MIT weights on Hugging Face Hub, never vendored in Git); Stage 2 turns probability maps into outer-membrane (OM) and inner-membrane (IM) contours via an evidence-gated `±4 px` coupled physics dynamic program (`B1.1-C`).
-- **`v0.1.0` (Frozen Classical Baseline):** The gate-controlled classical pipeline (`S0`) starting from an annotated prior contour, preserved untouched with its replay and provenance record alongside our analytic step-orthogonal CTF detectability ceiling, 5-class artefact atlas (`A1`–`A5`), and overlap registration audit.
+- **Autonomous Two-Stage Pipeline (`v1.1.0` / `v1.1.1`):** Requires **zero manual annotation prior at inference**. Stage 1 is a 5-fold cross-validation ensemble of one lightweight whole-cell U-Net (`RegionRimUNet4x`, 4-way dihedral TTA, `63.17 MiB` external checkpoints on Hugging Face Hub — *five CV folds of one architecture, not the five organizer pretrained architectures*, which mix AGPL/non-commercial/external weights we kept separate for permissive standalone deployment). Stage 2 refines sub-pixel OM/IM contours via an evidence-gated `±4 px` coupled physics dynamic program (`B1.1-C`).
+- **Frozen Classical Baseline & Physics Audit (`v0.1.0`):** Preserved untouched alongside our step-orthogonal CTF detectability gate, five-category artefact taxonomy (`A1`–`A5`), overlap-registration negative control, and 42-run structure-aware active-learning study.
 
 ![Physics-guided autonomous localization and ultralow-dose failure anatomy](docs/assets/fig1_mechanism_and_cryoem.png)
 
 ---
 
-## Headline Results (`v1.1.0` Autonomous vs. Frozen `v0.1.0` Baseline)
+## Quick Start & Run on Your Own TileBac Tile
 
-One single-pass locked re-read of the six `locked_dev` SearchMaps (`235,558` eligible rows, `50` arcs, `90` scored tiles), labeled **`prior_exposed_reread`**. Because these maps were seen during earlier development, this is a falsification comparison against the untouched `v0.1.0` baseline — **not** an unseen held-out test.
-
-| Method (`6` locked review maps, `prior_exposed_reread`) | Pooled BF1@5px | Precision@5px | Recall@5px | Coverage | Strict Point-Wise BF1@5px | Strict Precision@5px | SearchMaps Won |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Baseline: `v0.1.0 4d57361 S0` (classical, manual contour prior) | `0.6867` | `0.9675` | `0.5322` | `53.88%` | not recorded | not recorded | — |
-| **Promoted `v1.1.0` `B1.1-C` (zero prior, primary arm)** | **`0.7623`** (`+0.0757`) | `0.8451` | `0.6943` | **`80.57%`** | **`0.6287`** | `0.5744` | **`6/6`** |
-
-- **Gain (`FALSIFICATION_BAR_MET`):** Pooled `BF1@5px` rises from `0.6867` to **`0.7623`** (`+0.0757` = `+7.57 pp`, `2.5×` the pre-frozen `+0.03` bar; `OM 0.7754` / `IM 0.7491`), winning **`6/6` SearchMaps** (`+2.54` to `+18.70 pp`), lifting coverage from `53.88%` to **`80.57%`** (`+26.7 pp`), and reducing median displacement from `2.000 px` to **`1.632 px` (`3.47 nm`)** with `0.0%` ordering error and `0` border closures.
-- **Precision Trade-off & Strict Metrics:** The gain is recall- and coverage-driven. Official `Precision@5px` shifts from `0.9675` to `0.8451` (`-12.24 pp`). Under the strict point-wise scorer (counting every unmatched predicted point), `B1.1-C` reaches `BF1@5px = 0.6287` with strict precision `0.5744`; paired dual-membrane `paired_bf1_5px = 0.5808`.
-- **Pre-Declared Ablation Discipline:** Unconstrained ablation `B1.1-B` scored `0.7690` (`6/6` maps, strict `0.6384`), but was pre-declared non-promotable in [Protocol Amendment 3c](docs/protocols/protocol_amendment_3c_locked_reread_2026_12_17.md) before the run and intentionally not substituted.
-- **Detectability Ceiling, Artefact Atlas & Active Learning:** At `L = 408 nm`, median modeled single-view detectability `D_m(408 nm)` stays below our `2.58` feasibility threshold on both review (`1.890 OM / 1.761 IM`) and development (`1.949 OM / 1.842 IM`) cohorts, and translation-only overlap registration fails its `2.0 px` gate (`4.16 px` across `68` dev arcs, `AUC 0.736`; `8.29 px` across `27` review arcs, `p = 0.100`). Break counting is retired (`break_count: null`, `A3/A4 = N/A`) across `294,814` review intervals (`54.8% A5`, `29.0% A2`, `16.2% A1`). Across `42` from-scratch active-learning runs (`6` paired seed × fold units, `1,200` updates), active learning shows no consistent `BF1@5px` advantage over uniform sampling (`3/6` positive, mean `Δ = -0.0030`), with an exploratory `2.6×` narrower apparent `d_peri` SD at `K = 40` (`0.74 vs 1.95 nm`).
-- **Evidence Receipts:** [`locked_reread_summary.json`](bench/results/2026-12-17-1-19-v11-locked-reread/locked_reread_summary.json), [`frozen_bundle.json`](bench/results/2026-12-17-1-19-v11-freeze/frozen_bundle.json) (SHA-256 `373eae90d7f8721452eeec55b85497fe88f597b28b8d04872dde8a6daf8b5c87`), and [Protocol Amendment 3c](docs/protocols/protocol_amendment_3c_locked_reread_2026_12_17.md).
-
-![6/6 autonomous localization gains, detectability ceiling, and closed-loop active learning](docs/assets/fig2_v11_results_ceiling_and_al.png)
-
----
-
-## What Does Not Work and Scope
-
-- **Scope Rule (`sealed_test` Permanently Excluded):** `A1 = KILL -> L2 unmet -> sealed_test permanently excluded`. Because single-view break detectability and rigid overlap registration remain below feasibility, all three sealed test SearchMaps remain permanently untouched and excluded. No script here opens a sealed SearchMap.
-- **Not a Like-for-Like Comparison:** The `v0.1.0` baseline starts from an annotated contour prior, whereas `v1.1.0` is fully annotation-free and carries the unmatched false-positive penalty.
-- **Precision Cost & Unrecorded Strict Baseline:** Official `Precision@5px` drops `-12.24 pp` (`0.9675 -> 0.8451`), strict point-wise precision is `0.5744`, and `v0.1.0` did not record strict point-wise metrics.
-- **Single-Pass Ensemble Evaluation:** The 5-fold `float32` ensemble at fixed median thresholds (`t_int = 0.50`, `t_bnd = 0.35`) was evaluated for the first and only time on `locked_dev` (`prior_exposed_reread`).
-- **Apparent CTF Fringes & Descriptive Morphometry:** At `2.128 nm/px` (Nyquist `4.26 nm`), the ~`4–6 nm` lipid bilayer is unresolved; autonomous apparent `d_peri` (`29.60 nm/segment`, `29.63 nm/run`; `124/294 = 42.2%` tiles abstaining across `n = 6` maps) is an uncalibrated single-view description on run/segment units distinct from cell-level `v0.1.0` (`30.15 nm`), and autonomous `102 nm` curvature is `+21%` rougher on development (`0.00381 vs 0.00315 nm⁻¹`) while `204 nm` agrees (`0.00181 vs 0.00179`).
-- **Active Learning Scope:** `42` runs yield measured learning curves only (`3/6` positive `BF1@5px`, mean `-0.0030`); the `K = 40` spacing spread reduction is exploratory.
-
----
-
-## Quick Start
-
-Tier-1 verification requires **CPU only**, **no PyTorch**, **no external weights**, and **no raw micrographs**:
+### 1. Install & Instant CPU Demo (No PyTorch, No Downloads, `< 5 s`)
 
 ```bash
 git clone https://github.com/wong-ziyi/z2probe-mic3-tilebac && cd z2probe-mic3-tilebac
 python -m venv .venv && . .venv/bin/activate
 make install        # pip install -e ".[test]" (pure CPU; PyTorch not required)
-make test           # 11 test suites (unit, isolation, provenance & dashboard checks)
-make replay         # offline Tier-1 replay of both v0.1.0 & v1.1.0 (< 5 s on CPU)
+make infer-demo     # runs scripts/tb_1_19_infer.py --demo-synthetic -> runs/infer_demo/
+make replay         # offline verification of frozen code, manifests, receipts & Explorer (~4 s on CPU)
+make test           # full unit, isolation, provenance, inference & Explorer test suite
 ```
 
-`make replay` runs `scripts/tb_1_19_replay.py` (`v0.1.0`) and `scripts/tb_1_19_replay_v11.py` (`v1.1.0`), authenticating every frozen code file, execution-layer file, protocol pin, locked re-read receipt, weights manifest, and portable provenance digest by SHA-256 (failing closed with exit code `1` on a single-byte change), running a deterministic synthetic geometry check, and regenerating the zero-CDN Explorer at `runs/replay_v11/review_v11.html`.
-
----
-
-## External MIT Weights (Hugging Face Hub & GitHub Release)
-
-The five full-precision (`float32`) Stage-1 U-Net checkpoints (`66,237,432` bytes = `63.17 MiB`, MIT License, fitted exclusively on the `10` tuning SearchMaps) are **not** stored in Git. Their byte lengths and SHA-256 digests are pinned in [`weights_manifest_v11.json`](weights_manifest_v11.json) (identical copy at [`bench/results/2026-12-17-1-19-v11-export-kit/weights_manifest_v11.json`](bench/results/2026-12-17-1-19-v11-export-kit/weights_manifest_v11.json)).
-
-Fetch and verify all 5 checkpoints directly from **Hugging Face Hub** (pinned at commit `88e02f26b2e3d12f21121a7836d0efe1991338fb`):
+### 2. Run End-to-End Inference on Any Native `4096×4096` TileBac Tile (`.mrc`, `.npy`, `.tif`, `.png`)
 
 ```bash
-python scripts/fetch_v11_weights.py   --base-url https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights/resolve/88e02f26b2e3d12f21121a7836d0efe1991338fb   --out runs/1_19_v11/checkpoints/v11_ensemble
+# Install PyTorch (CPU or CUDA wheel for your platform)
+pip install torch
+
+# Fetch & SHA-256 verify all 5 external fold checkpoints (63.17 MiB) from Hugging Face Hub:
+python scripts/fetch_v11_weights.py \
+  --base-url https://huggingface.co/W751747834/z2probe-mic3-tilebac-weights/resolve/88e02f26b2e3d12f21121a7836d0efe1991338fb \
+  --out runs/1_19_v11/checkpoints/v11_ensemble
+
+# Run autonomous inference on a native 4096x4096 TileBac micrograph (add --device cuda if GPU available):
+make infer IMAGE=/path/to/native_tile.mrc OUT=runs/my_tile DEVICE=cpu
+# Or invoke directly with optional post-prediction reference masks:
+python scripts/tb_1_19_infer.py \
+  --image /path/to/native_tile.mrc \
+  --weights runs/1_19_v11/checkpoints/v11_ensemble \
+  --device cpu \
+  --out runs/my_tile \
+  [--om-mask /path/to/om_mask.png --im-mask /path/to/im_mask.png]
 ```
 
-*(Backup GitHub Release mirror: replace `--base-url` with `https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.0`, or audit an existing folder with `--verify-only`.)* Every download streams to a temporary `.part` file and atomically verifies both exact byte length and SHA-256 before placement; any mismatch fails closed (`exit 1`) without leaving unverified bytes on disk.
+*(Backup weight mirror: replace `--base-url` with `https://github.com/wong-ziyi/z2probe-mic3-tilebac/releases/download/v1.1.1`. Verified live on native `4096×4096` `Tile_30522420_31.mrc` in `6.8 s` on RTX 3090.)*
 
-### Optional PyTorch Dependency (Tier 2)
-`torch` (`BSD-3-Clause`, with `Apache-2.0`, `BSL-1.0`, and `MIT` wheel components) is needed only for GPU/checkpoint micrograph inference or retraining (`scripts/tb_1_19_v11_*.py`, `colab/run_1_19_v11_*.py`). It is intentionally omitted from `pyproject.toml` so automated Tier-1 licence checks remain clean and CPU-light.
+**Outputs written to `runs/my_tile/`:**
+- `overlay.png` — Colorblind-safe Okabe-Ito cryo-EM overlay (OM colored by local apparent `d_peri`, IM cyan, `200 nm` scale bar, break-status banner).
+- `contours.json` & `contours.csv` — Sub-pixel OM/IM trajectories (`membrane`, `trace_id`, `point_idx`, `x_px`, `y_px`).
+- `morphometry.csv` — Per-segment apparent `d_peri` (nm), `H_d`, and multi-scale `|κ|` (`102/204/408 nm`).
+- `summary.json` — Localization summary, morphometry, polar/lateral summary, modeled `D_m(204/306/408 nm)` ceiling vs `2.58`, `A1`–`A5` shares, reason-coded unavailable biological break counts (`null`), and structure-aware active-learning triage score.
+- `provenance.json` — Verified checkpoint SHA-256 digests, thresholds, device, and runtime (plus `metrics.json` when optional masks are supplied).
+
+*(Three cleanly distinct verification layers: `make replay` checks frozen code, reported receipts, and the weight manifest offline on CPU; `scripts/fetch_v11_weights.py` downloads and verifies the actual checkpoint bytes against SHA-256; `scripts/tb_1_19_infer.py` runs actual micrograph inference with PyTorch. Stitched montages must be tiled to native `4096×4096` tiles before inference.)*
 
 ---
 
-## Interactive Reviewer Explorer (Zero-CDN)
+## Challenge 1.19 Seven-Output Coverage & Status
 
-- **Online Web Explorer:** [https://www.wong-ziyi.com/z2probe-mic3-tilebac/](https://www.wong-ziyi.com/z2probe-mic3-tilebac/)
-- **Offline Single-File Copy:** [`docs/dashboard/index.html`](docs/dashboard/index.html) (`4.98 MiB < 10 MiB`, zero external CDNs or network calls — open directly in any browser, or regenerate via `make replay`).
+| # | Official Expected Output | Status in `v1.1.1` | Demonstrated Result / Honest Scope |
+|---|---|---|---|
+| 1 | Discontinuity detection & localization | **Feasibility ceiling + artefact localization** | Extended zero-prior OM/IM localization (`6/6` review maps won, `0.7623` primary / `0.6287` strict `BF1@5px`) + 5-category taxonomy (`A1` border, `A2` drift, `A5` noise-limited populated; `A3` single-view & `A4` replicated break candidates inactive because median `D_m(408 nm) < 2.58`). |
+| 2 | Break count, missing length & continuity | **Withheld (`null`, reason-coded)** | Explicitly reported as `null` rather than zero because single-view `D_m(408 nm)` (`1.76 IM / 1.89 OM`) and overlap registration (`4.16 px` dev / `8.29 px` review) remain below feasibility; localization coverage (`80.6%`) is never substituted for biological continuity. |
+| 3 | Polar/lateral & IM–OM break co-localization | **Measured dev null + co-localization N/A** | Development polar-vs-lateral contrast was null (`Δd_peri = 0.02 ± 0.79 nm`, `10` maps); biological IM–OM break co-localization is `null` (`NA_NO_QUALIFIED_DETECTOR`). |
+| 4 | Separation, curvature & heterogeneity | **Demonstrated (apparent CTF fringes)** | Review autonomous apparent `d_peri = 29.60 nm/segment` (IQR `25.81–34.33`; `29.63 nm/run`, `H_d = 0.311`, `124/294 = 42.2%` tiles abstaining; classical cell-level `30.15 nm` with ~`6.0 nm` apparent fringe widths) + multi-scale `|κ|` at `102/204/408 nm`. |
+| 5 | Cryo-EM overlay visualization | **Demonstrated + single-tile CLI export** | Real native cryo-EM overlays in Fig. 1b, online Interactive Reviewer Explorer (`4.98 MiB`), and live `overlay.png` export on any user tile via `scripts/tb_1_19_infer.py`. |
+| 6 | Measurement accuracy & reliability | **Demonstrated** | Dual primary + strict `BF1@5px` (`10.64 nm` tolerance), precision/recall shift, naive detector failure audit (`91.7%` intact alerts; `10.6%` calibrated `S(408)`), overlap registration controls, and dev repeatability bounds (`H_d r = 0.17`, `κ r = 0.24`). |
+| 7 | Optional active learning workflow | **Demonstrated (42 runs)** | Structure-aware acquisition on unlabeled images followed by supervised retraining across `6` paired units (`1,200` updates): no consistent BF1 gain over uniform (`3/6` positive, mean `Δ = -0.0030`); exploratory `2.6×` tighter `K = 40` spacing SD (`0.74 vs 1.95 nm`). |
+
+---
+
+## Headline Quantitative Results
+
+Evaluated in a single pass across six previously reviewed SearchMaps (`235,558` eligible rows, `50` arcs, `90` scored tiles — a prior-exposed comparison against our untouched `v0.1.0` baseline, **not** an unseen blind test). At native `2.128 nm/px` sampling, `5 px` tolerance corresponds to **`10.64 nm`**. Primary `BF1@5px` evaluates corridor-matched reference curves; strict point-wise `BF1@5px` additionally penalizes every unmatched predicted point.
+
+| Method (`6` previously reviewed maps) | Primary BF1@5px | Precision@5px | Recall@5px | Coverage | Strict Point-Wise BF1@5px | Strict Precision@5px | Maps Won |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Frozen baseline (`v0.1.0`, manual contour prior) | `0.6867` | `0.9675` | `0.5322` | `53.88%` | not recorded | not recorded | — |
+| **Autonomous two-stage (`v1.1.0` primary, zero prior)** | **`0.7623`** (`+7.57 pp`) | `0.8451` | `0.6943` | **`80.57%`** | **`0.6287`** | `0.5744` | **`6/6`** |
+
+- **Per-map wins (`6/6`):** `+2.54` to `+18.70 pp` (`OM 0.7754` / `IM 0.7491`), median displacement `1.632 px` (`3.47 nm`) vs `2.000 px`, `0.0%` ordering error, `0` border closures; paired dual-membrane `paired_bf1_5px = 0.5808`.
+- **Pre-declared ablation:** Unconstrained snapping (`B1.1-B`) scored `0.7690` (`6/6`, strict `0.6384`) and was excluded by pre-evaluation protocol ([Protocol Amendment 3c](docs/protocols/protocol_amendment_3c_locked_reread_2026_12_17.md)) rather than substituted.
+- **Evidence receipts:** [`locked_reread_summary.json`](bench/results/2026-12-17-1-19-v11-locked-reread/locked_reread_summary.json) and [`frozen_bundle.json`](bench/results/2026-12-17-1-19-v11-freeze/frozen_bundle.json) (SHA-256 `373eae90d7f8721452eeec55b85497fe88f597b28b8d04872dde8a6daf8b5c87`).
+
+![6/6 autonomous localization gains, detectability ceiling, and closed-loop active learning](docs/assets/fig2_v11_results_ceiling_and_al.png)
+
+---
+
+## Interactive Reviewer Explorer
+
+- **Online Web App:** [https://www.wong-ziyi.com/z2probe-mic3-tilebac/](https://www.wong-ziyi.com/z2probe-mic3-tilebac/)
+- **Offline Single-File Copy:** [`docs/dashboard/index.html`](docs/dashboard/index.html) (`4.98 MiB`, self-contained with zero external network calls — open directly in any browser or rebuild via `make replay`).
+
+---
+
+## What Does Not Work and Scope
+
+- **Sealed test split untouched:** Because overlap registration failed its `2.0 px` accuracy gate (`4.16 px` dev / `8.29 px` review) and single-view modeled detectability stayed below our `2.58` criterion (`1.76 IM / 1.89 OM`), all three sealed test SearchMaps remain permanently untouched and excluded. No script opens a sealed SearchMap.
+- **Not a like-for-like comparison:** The `v0.1.0` baseline starts from an annotated contour prior, whereas `v1.1.0` runs without contours and carries unmatched false positives (primary precision `96.75% -> 84.51%`, strict precision `0.5744`, strict `v0.1.0` baseline unrecorded).
+- **Single-pass ensemble evaluation:** The five-fold `float32` ensemble at fixed median thresholds (`t_int = 0.50`, `t_bnd = 0.35`) was evaluated once on the six review maps.
+- **Apparent CTF fringes & morphometric caveats:** At `2.128 nm/px` (Nyquist `4.26 nm`), the ~`4–6 nm` lipid bilayer is unresolved; ~`30 nm` spacing reflects apparent CTF fringe separation (not bilayer thickness). Autonomous review spacing (`29.60 nm/segment`, `124/294 = 42.2%` tiles abstaining across `n = 6` maps) is uncalibrated and uses run/segment units distinct from cell-level `v0.1.0` (`30.15 nm`); autonomous `102 nm` curvature is `+21%` rougher on dev (`0.00381 vs 0.00315 nm⁻¹`), and paired dev repeatability fails for `H_d` (`r = 0.17`) and `102 nm` curvature (`r = 0.24`).
+- **Active learning outcome:** `42` runs yield measured learning curves only (`3/6` positive `BF1@5px`, mean `-0.0030`); the narrower `K = 40` spacing spread is exploratory.
 
 ---
 
 ## Protocols, Provenance & Data
 
 - **Pre-Frozen Protocols:** [Amendment 3](docs/protocols/protocol_amendment_3_v11_2026_12_16.md), [3a](docs/protocols/protocol_amendment_3a_phase2_2026_12_17.md), [3b](docs/protocols/protocol_amendment_3b_b1_1_2026_12_17.md), and [3c](docs/protocols/protocol_amendment_3c_locked_reread_2026_12_17.md).
-- **Portable Provenance Digest Ledger:** [`portable_provenance_v11.json`](bench/results/2026-12-17-1-19-v11-export-kit/portable_provenance_v11.json) (SHA-256 digests of frozen code, release files, external weights, excluded large prediction archives, and amendments).
-- **Upstream Cryo-EM Dataset (Not Redistributed):** TileBac (*Pantoea* sp. YR343 ultralow-dose cryo-EM montages), ORNL Constellation DOI `10.13139/ORNLNCCS/3025229`, bioRxiv `10.64898/2026.06.08.731030`, MIT mirror `Lynnicia/TileBac-ultralow-dose-montage-tiles@32dcc64671a58d855fd46b29abd45978f7a43f89`. SearchMap-grouped split: [`split_1_19_v2.json`](bench/results/2026-12-16-1-19-rd-m0/split_1_19_v2.json).
+- **Provenance Digest Ledger:** [`portable_provenance_v11.json`](bench/results/2026-12-17-1-19-v11-export-kit/portable_provenance_v11.json) and [`weights_manifest_v11.json`](weights_manifest_v11.json).
+- **Upstream Dataset (Not Redistributed):** TileBac (*Pantoea* sp. YR343 ultralow-dose cryo-EM montages), Madugula, Massenburg, Williams et al. (2026), bioRxiv `10.64898/2026.06.08.731030`, ORNL Constellation DOI `10.13139/ORNLNCCS/3025229` (`LynnMass/tilebac-ULDM-benchmark-dataset`; exact training tile mirror `Lynnicia/TileBac-ultralow-dose-montage-tiles@32dcc64671a58d855fd46b29abd45978f7a43f89`). SearchMap-grouped split: [`split_1_19_v2.json`](bench/results/2026-12-16-1-19-rd-m0/split_1_19_v2.json).
 
 ---
 
-## Pre-Hackathon, External Tooling & AI-Assisted Disclosures
+## Pre-Hackathon, Audio & AI-Assisted Disclosures
 
-- **Hackathon vs. Pre-Hackathon Boundary:** All Challenge 1.19 physics models, 5-fold U-Net geometry code, evidence-gated coupled dynamic programming, step-orthogonal CTF detectability ceiling, 5-class artefact atlas, closed-loop active-learning experiments, interactive Reviewer Explorer, paper figures, and documentation were authored during Machine Learning for Microscopy Hackathon 3 (December 15–17, 2026) after problem release. The generic subprocess-isolation runner shell (`src/mic_agent/evaluator.py`, `episode.py`, `instrument.py`, `tools.py`, `log.py`) comes from our pre-hackathon open MIT benchmark preparation scaffold.
-- **Companion Video Audio Disclosure:** The accompanying 2-minute presentation video uses local `IndexTTS 2.5` speech synthesis in the team leader's voice for audio narration only; zero scientific micrographs, metrics, or plots are generated or modified.
-- **AI-Assisted Development:** Team Z² Probe — **Kun Zhao** (Team Leader; Department of Oral Rehabilitation and Regenerative Medicine) and **Ziyi Wang** (Department of Advanced International and Information Dentistry), Graduate School of Medicine, Dentistry and Pharmaceutical Sciences, **Okayama University, Japan** — directed all scientific hypotheses, protocol freezes, verification audits, and publication decisions, using AI coding and editorial assistants under human verification.
+- **Hackathon vs. Pre-Hackathon Boundary:** All Challenge 1.19 physics models, 5-fold U-Net geometry code, evidence-gated coupled DP, step-orthogonal CTF detectability ceiling, 5-category artefact taxonomy, active-learning harness, standalone inference CLI, interactive Reviewer Explorer, paper figures, and documentation were authored during Machine Learning for Microscopy Hackathon 3 (December 15–17, 2026) after problem release. Only the generic subprocess-isolation shell (`src/mic_agent/evaluator.py`, `episode.py`, `instrument.py`, `tools.py`, `log.py`) comes from our pre-hackathon open benchmark preparation scaffold.
+- **Companion Video Audio:** The accompanying 2-minute video uses local `IndexTTS 2.5` speech synthesis in the team leader's voice for audio narration only; zero scientific micrographs, metrics, or plots are generated or modified.
+- **AI-Assisted Development:** Team Z² Probe — **Kun Zhao** (Team Leader; Department of Oral Rehabilitation and Regenerative Medicine) and **Ziyi Wang** (Department of Advanced International and Information Dentistry), Graduate School of Medicine, Dentistry and Pharmaceutical Sciences, **Okayama University, Japan** — directed all scientific hypotheses, protocol freezes, verification audits, and publication decisions using AI coding and editorial assistants under human verification.
 
 ## License
 
-MIT License (see [`LICENSE`](LICENSE)), `Copyright (c) 2026 Okayama University`. Third-party packages and the upstream ORNL TileBac dataset retain their respective licenses.
+Team-authored code and the five external Stage-1 checkpoints are licensed under the **MIT License** (see [`LICENSE`](LICENSE)), `Copyright (c) 2026 Okayama University`. Third-party packages (`numpy`, `scipy`, `matplotlib`, `jsonschema`, `pyyaml`, `pytest`, optional `torch`) and the upstream ORNL TileBac dataset retain their own licenses.
